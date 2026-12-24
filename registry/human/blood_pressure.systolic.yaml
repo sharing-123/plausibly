@@ -1,0 +1,44 @@
+id: human.blood_pressure.systolic
+title: Systolic arterial pressure, adult
+unit: mm[Hg]
+population: Adults aged 20 and over, any health status.
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: A physical amount cannot be negative.
+  above:
+    limit: 530
+    basis: record
+    extreme: 480
+    why: Above the peak measured inside an artery during a maximal leg press.
+    source: lift
+rare:
+  below: 88.0
+  above: 186.0
+  central: 99
+  n: 7648
+  source: nhanes
+also_seen_in:
+- unit: kPa
+  factor: 7.50062
+aliases:
+- sbp
+- systolic
+- systolic_bp
+- sysbp
+note: The rare band describes seated cuff readings.
+sources:
+  lift:
+    title: Arterial blood pressure response to heavy resistance exercise
+    url: https://doi.org/10.1152/jappl.1985.58.3.785
+    read: '2026-12-24'
+  nist:
+    title: NIST SP 811 appendix B.8, conversion factors
+    url: https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8
+    read: '2026-12-24'
+  nhanes:
+    title: NHANES 2017 to March 2020, BPXO
+    url: https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BPXO.htm
+    read: '2026-12-24'
+reviewed: '2026-12-24'

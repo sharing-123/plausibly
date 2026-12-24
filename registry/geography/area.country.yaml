@@ -1,0 +1,33 @@
+id: geography.area.country
+title: Surface area of a country
+unit: km2
+population: Country years from 1990 to 2023 in the World Bank indicators.
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: A physical amount cannot be negative.
+  above:
+    limit: 510100000
+    basis: physics
+    why: The surface of the whole planet.
+rare:
+  below: 10.0
+  above: 15640000.0
+  central: 99
+  n: 7286
+  source: worldbank
+also_seen_in:
+- unit: ha
+  factor: 0.01
+- unit: '[mi_i]2'
+  factor: 2.589988
+aliases:
+- surface_area
+- country_area
+sources:
+  worldbank:
+    title: World Bank indicator AG.SRF.TOTL.K2
+    url: https://data.worldbank.org/indicator/AG.SRF.TOTL.K2
+    read: '2026-12-24'
+reviewed: '2026-12-24'

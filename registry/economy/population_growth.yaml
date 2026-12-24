@@ -1,0 +1,28 @@
+id: economy.population_growth
+title: Population growth, annual
+unit: '%'
+population: Country years from 1990 to 2023 in the World Bank indicators.
+impossible:
+  below:
+    limit: -100
+    basis: definition
+    why: A population cannot lose more than everyone.
+  above: null
+rare:
+  below: -3.814
+  above: 7.765
+  central: 99
+  n: 7375
+  source: worldbank
+also_seen_in:
+- unit: '1'
+  factor: 100
+aliases:
+- population_growth
+- pop_growth
+sources:
+  worldbank:
+    title: World Bank indicator SP.POP.GROW
+    url: https://data.worldbank.org/indicator/SP.POP.GROW
+    read: '2026-12-24'
+reviewed: '2026-12-24'

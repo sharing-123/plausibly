@@ -1,0 +1,49 @@
+id: geography.elevation.city
+title: Elevation of a populated place
+unit: m
+population: Places with more than 15,000 inhabitants in GeoNames.
+impossible:
+  below:
+    limit: -480
+    basis: record
+    extreme: -439.78
+    why: Below the shore of the Dead Sea.
+    source: dead
+  above:
+    limit: 9300
+    basis: record
+    extreme: 8848.86
+    why: Above the summit of Everest.
+    source: everest
+rare:
+  below: 0.0
+  above: 2575.0
+  central: 99
+  n: 34244
+  source: geonames
+also_seen_in:
+- unit: '[ft_i]'
+  factor: 0.3048
+- unit: km
+  factor: 1000
+aliases:
+- city_elevation
+- town_elevation
+sources:
+  dead:
+    title: Dead Sea
+    url: https://en.wikipedia.org/wiki/Dead_Sea
+    read: '2026-12-24'
+  everest:
+    title: Mount Everest
+    url: https://en.wikipedia.org/wiki/Mount_Everest
+    read: '2026-12-24'
+  nist:
+    title: NIST SP 811 appendix B.8, conversion factors
+    url: https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8
+    read: '2026-12-24'
+  geonames:
+    title: GeoNames cities15000
+    url: https://download.geonames.org/export/dump/cities15000.zip
+    read: '2026-12-24'
+reviewed: '2026-12-24'

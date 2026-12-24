@@ -1,0 +1,35 @@
+id: human.blood.bicarbonate
+title: Bicarbonate, serum
+unit: mmol/L
+population: Adults aged 20 and over, any health status.
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: A concentration cannot be negative.
+  above:
+    limit: 150
+    basis: documented
+    extreme: 72.7
+    why: Twice a level reported in extreme alkalosis.
+    source: hco3
+rare:
+  below: 19.0
+  above: 32.0
+  central: 99
+  n: 7880
+  source: nhanes
+aliases:
+- bicarbonate
+- hco3
+- co2_total
+sources:
+  hco3:
+    title: Extreme metabolic alkalosis caused by temporary jejunostomy
+    url: https://doi.org/10.3390/diagnostics16030443
+    read: '2026-12-24'
+  nhanes:
+    title: NHANES 2017 to March 2020, BIOPRO
+    url: https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BIOPRO.htm
+    read: '2026-12-24'
+reviewed: '2026-12-24'

@@ -1,0 +1,29 @@
+id: human.blood.crp
+title: C-reactive protein, high sensitivity
+unit: mg/L
+population: Adults aged 20 and over, any health status.
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: A concentration cannot be negative.
+  above: null
+rare:
+  below: 0.11
+  above: 44.98
+  central: 99
+  n: 7864
+  source: nhanes
+also_seen_in:
+- unit: mg/dL
+  factor: 10
+aliases:
+- crp
+- hscrp
+- hs_crp
+sources:
+  nhanes:
+    title: NHANES 2017 to March 2020, HSCRP
+    url: https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_HSCRP.htm
+    read: '2026-12-24'
+reviewed: '2026-12-24'

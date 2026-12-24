@@ -1,0 +1,35 @@
+id: human.birth_weight
+title: Weight at birth
+unit: g
+population: Live births at any gestational age.
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: A physical amount cannot be negative.
+  above:
+    limit: 11000
+    basis: record
+    extreme: 9980
+    why: Above the heaviest birth on record.
+    source: birth
+rare: null
+also_seen_in:
+- unit: kg
+  factor: 1000
+- unit: '[lb_av]'
+  factor: 453.59237
+aliases:
+- birth_weight
+- birthweight
+- bw
+sources:
+  birth:
+    title: Guinness World Records, heaviest birth
+    url: https://www.guinnessworldrecords.com/world-records/heaviest-birth
+    read: '2026-12-24'
+  nist:
+    title: NIST SP 811 appendix B.8, conversion factors
+    url: https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8
+    read: '2026-12-24'
+reviewed: '2026-12-24'

@@ -1,0 +1,48 @@
+id: human.weight.adult
+title: Body weight, adult
+unit: kg
+population: Adults aged 20 and over, any health status.
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: A physical amount cannot be negative.
+  above:
+    limit: 700
+    basis: record
+    extreme: 635
+    why: Above the heaviest person on record.
+    source: heavy
+rare:
+  below: 44.42
+  above: 167.6
+  central: 99
+  n: 8402
+  source: nhanes
+also_seen_in:
+- unit: '[lb_av]'
+  factor: 0.45359237
+- unit: g
+  factor: 0.001
+aliases:
+- weight
+- wt
+- body_weight
+- weight_kg
+- mass
+- berat
+note: Pounds and kilograms overlap, so a column in pounds is only noticed when most of it looks heavy.
+sources:
+  heavy:
+    title: List of heaviest people
+    url: https://en.wikipedia.org/wiki/List_of_heaviest_people
+    read: '2026-12-24'
+  nist:
+    title: NIST SP 811 appendix B.8, conversion factors
+    url: https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8
+    read: '2026-12-24'
+  nhanes:
+    title: NHANES 2017 to March 2020, BMX
+    url: https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BMX.htm
+    read: '2026-12-24'
+reviewed: '2026-12-24'

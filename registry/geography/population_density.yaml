@@ -1,0 +1,25 @@
+id: geography.population_density
+title: Population density of a country
+unit: /km2
+population: Country years from 1990 to 2023 in the World Bank indicators.
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: A physical amount cannot be negative.
+  above: null
+rare:
+  below: 1.399
+  above: 17790.0
+  central: 99
+  n: 7129
+  source: worldbank
+aliases:
+- population_density
+- pop_density
+sources:
+  worldbank:
+    title: World Bank indicator EN.POP.DNST
+    url: https://data.worldbank.org/indicator/EN.POP.DNST
+    read: '2026-12-24'
+reviewed: '2026-12-24'

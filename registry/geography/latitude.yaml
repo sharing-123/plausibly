@@ -1,0 +1,19 @@
+id: geography.latitude
+title: Latitude
+unit: deg
+impossible:
+  below:
+    limit: -90
+    basis: definition
+    why: The south pole.
+  above:
+    limit: 90
+    basis: definition
+    why: The north pole.
+rare: null
+aliases:
+- latitude
+- lat
+- lintang
+sources: {}
+reviewed: '2026-12-24'

@@ -1,0 +1,40 @@
+id: human.heart_rate.resting
+title: Heart rate at rest, adult
+unit: /min
+population: Adults aged 20 and over, any health status.
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: Asystole is zero and nothing lies below it.
+  above:
+    limit: 600
+    basis: documented
+    extreme: 300
+    why: Twice a ventricular rate of about 300 seen in a fetus.
+    source: svt
+rare:
+  below: 44.0
+  above: 105.0
+  central: 99
+  n: 6980
+  source: nhanes
+also_seen_in:
+- unit: Hz
+  factor: 60
+aliases:
+- heart_rate
+- hr
+- pulse
+- bpm
+- nadi
+sources:
+  svt:
+    title: Fetal supraventricular tachycardia complicated by hydrops
+    url: https://doi.org/10.7759/cureus.117572
+    read: '2026-12-24'
+  nhanes:
+    title: NHANES 2017 to March 2020, BPXO
+    url: https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BPXO.htm
+    read: '2026-12-24'
+reviewed: '2026-12-24'

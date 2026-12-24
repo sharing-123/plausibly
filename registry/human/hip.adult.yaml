@@ -1,0 +1,36 @@
+id: human.hip.adult
+title: Hip circumference, adult
+unit: cm
+population: Adults aged 20 and over, any health status.
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: A physical amount cannot be negative.
+  above: null
+rare:
+  below: 83.0
+  above: 159.6
+  central: 99
+  n: 8067
+  source: nhanes
+also_seen_in:
+- unit: m
+  factor: 100
+- unit: '[in_i]'
+  factor: 2.54
+- unit: mm
+  factor: 0.1
+aliases:
+- hip
+- hip_circumference
+sources:
+  nist:
+    title: NIST SP 811 appendix B.8, conversion factors
+    url: https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8
+    read: '2026-12-24'
+  nhanes:
+    title: NHANES 2017 to March 2020, BMX
+    url: https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BMX.htm
+    read: '2026-12-24'
+reviewed: '2026-12-24'

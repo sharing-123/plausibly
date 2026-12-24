@@ -1,0 +1,32 @@
+id: human.blood.hematocrit
+title: Haematocrit
+unit: '%'
+population: Adults aged 20 and over, any health status.
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: A share cannot be negative.
+  above:
+    limit: 100
+    basis: definition
+    why: A share of the whole cannot exceed 100 percent.
+rare:
+  below: 28.8
+  above: 51.8
+  central: 99
+  n: 8125
+  source: nhanes
+also_seen_in:
+- unit: L/L
+  factor: 100
+aliases:
+- hematocrit
+- haematocrit
+- hct
+sources:
+  nhanes:
+    title: NHANES 2017 to March 2020, CBC
+    url: https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_CBC.htm
+    read: '2026-12-24'
+reviewed: '2026-12-24'

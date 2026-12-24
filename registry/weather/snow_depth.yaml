@@ -1,0 +1,36 @@
+id: weather.snow_depth
+title: Snow depth on the ground
+unit: cm
+population: Station days with snow reported by NOAA's Global Summary of the Day.
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: A physical amount cannot be negative.
+  above: null
+rare:
+  below: 1.016
+  above: 182.7
+  central: 99
+  n: 28749
+  source: gsod
+also_seen_in:
+- unit: '[in_i]'
+  factor: 2.54
+- unit: m
+  factor: 100
+- unit: mm
+  factor: 0.1
+aliases:
+- snow_depth
+- sndp
+sources:
+  nist:
+    title: NIST SP 811 appendix B.8, conversion factors
+    url: https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8
+    read: '2026-12-24'
+  gsod:
+    title: NOAA Global Summary of the Day 2023, one station in ten
+    url: https://www.ncei.noaa.gov/data/global-summary-of-the-day/archive/2023.tar.gz
+    read: '2026-12-24'
+reviewed: '2026-12-24'

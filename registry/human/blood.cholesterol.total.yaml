@@ -1,0 +1,39 @@
+id: human.blood.cholesterol.total
+title: Cholesterol, total, serum
+unit: mg/dL
+population: Adults aged 20 and over, any health status.
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: A concentration cannot be negative.
+  above:
+    limit: 3500
+    basis: documented
+    extreme: 1730
+    why: Twice a level reported with lipoprotein X.
+    source: chol
+rare:
+  below: 97.51
+  above: 319.7
+  central: 99
+  n: 7921
+  source: nhanes
+also_seen_in:
+- unit: mmol/L
+  factor: 38.665
+aliases:
+- cholesterol
+- total_cholesterol
+- chol
+- tc
+sources:
+  chol:
+    title: Unusual and extremely severe lipoprotein X-mediated hypercholesterolemia
+    url: https://doi.org/10.3389/fped.2022.969081
+    read: '2026-12-24'
+  nhanes:
+    title: NHANES 2017 to March 2020, TCHOL
+    url: https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_TCHOL.htm
+    read: '2026-12-24'
+reviewed: '2026-12-24'

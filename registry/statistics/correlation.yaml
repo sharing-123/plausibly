@@ -1,0 +1,22 @@
+id: statistics.correlation
+title: Correlation coefficient
+unit: '1'
+impossible:
+  below:
+    limit: -1
+    basis: definition
+    why: A perfect inverse line.
+  above:
+    limit: 1
+    basis: definition
+    why: A perfect line.
+rare: null
+also_seen_in:
+- unit: '%'
+  factor: 0.01
+aliases:
+- correlation
+- corr
+- pearson_r
+sources: {}
+reviewed: '2026-12-24'

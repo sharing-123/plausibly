@@ -1,0 +1,45 @@
+id: human.upper_leg_length.adult
+title: Upper leg length, adult
+unit: cm
+population: Adults aged 20 and over, any health status.
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: A physical amount cannot be negative.
+  above:
+    limit: 290
+    basis: record
+    extreme: 272
+    why: A leg is shorter than the tallest person ever verified.
+    source: tall
+rare:
+  below: 30.3
+  above: 48.9
+  central: 99
+  n: 8012
+  source: nhanes
+also_seen_in:
+- unit: m
+  factor: 100
+- unit: '[in_i]'
+  factor: 2.54
+- unit: mm
+  factor: 0.1
+aliases:
+- leg_length
+- upper_leg_length
+sources:
+  tall:
+    title: List of tallest people, citing Guinness World Records
+    url: https://en.wikipedia.org/wiki/List_of_tallest_people
+    read: '2026-12-24'
+  nist:
+    title: NIST SP 811 appendix B.8, conversion factors
+    url: https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8
+    read: '2026-12-24'
+  nhanes:
+    title: NHANES 2017 to March 2020, BMX
+    url: https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BMX.htm
+    read: '2026-12-24'
+reviewed: '2026-12-24'

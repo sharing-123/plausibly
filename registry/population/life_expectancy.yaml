@@ -1,0 +1,33 @@
+id: population.life_expectancy
+title: Life expectancy at birth of a country
+unit: a
+population: Country years from 1990 to 2023 in the World Bank indicators.
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: A lifetime cannot be negative.
+  above:
+    limit: 130
+    basis: record
+    extreme: 122.45
+    why: An average cannot pass the longest verified life.
+    source: old
+rare:
+  below: 43.04
+  above: 84.36
+  central: 99
+  n: 7378
+  source: worldbank
+aliases:
+- life_expectancy
+sources:
+  old:
+    title: List of the verified oldest people
+    url: https://en.wikipedia.org/wiki/Oldest_people
+    read: '2026-12-24'
+  worldbank:
+    title: World Bank indicator SP.DYN.LE00.IN
+    url: https://data.worldbank.org/indicator/SP.DYN.LE00.IN
+    read: '2026-12-24'
+reviewed: '2026-12-24'

@@ -1,0 +1,26 @@
+id: population.fertility_rate
+title: Total fertility rate of a country
+unit: '{births}/{woman}'
+population: Country years from 1990 to 2023 in the World Bank indicators.
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: A count cannot be negative.
+  above: null
+rare:
+  below: 0.9758
+  above: 7.641
+  central: 99
+  n: 7378
+  source: worldbank
+aliases:
+- fertility_rate
+- tfr
+- fertility
+sources:
+  worldbank:
+    title: World Bank indicator SP.DYN.TFRT.IN
+    url: https://data.worldbank.org/indicator/SP.DYN.TFRT.IN
+    read: '2026-12-24'
+reviewed: '2026-12-24'

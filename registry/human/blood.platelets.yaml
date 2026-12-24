@@ -1,0 +1,38 @@
+id: human.blood.platelets
+title: Platelet count
+unit: 10*3/uL
+population: Adults aged 20 and over, any health status.
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: A concentration cannot be negative.
+  above:
+    limit: 10000
+    basis: documented
+    extreme: 4000
+    why: More than twice a count of over four million per microlitre.
+    source: plt
+rare:
+  below: 111.0
+  above: 466.9
+  central: 99
+  n: 8125
+  source: nhanes
+also_seen_in:
+- unit: /uL
+  factor: 0.001
+aliases:
+- platelets
+- plt
+- trombosit
+sources:
+  plt:
+    title: Benign familial thrombocytosis
+    url: https://doi.org/10.1002/ajh.2830370211
+    read: '2026-12-24'
+  nhanes:
+    title: NHANES 2017 to March 2020, CBC
+    url: https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_CBC.htm
+    read: '2026-12-24'
+reviewed: '2026-12-24'

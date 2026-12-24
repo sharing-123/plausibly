@@ -1,0 +1,47 @@
+id: weather.wind_gust
+title: Wind gust, non-tornadic
+unit: m/s
+population: Station days in the NOAA Global Summary of the Day.
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: A speed cannot be negative.
+  above:
+    limit: 125
+    basis: record
+    extreme: 113.33
+    why: Above the 408 km/h gust of Cyclone Olivia.
+    source: wx
+rare:
+  below: 4.99
+  above: 26.29
+  central: 99
+  n: 104427
+  source: gsod
+also_seen_in:
+- unit: km/h
+  factor: 0.2777777777777778
+- unit: '[mi_i]/h'
+  factor: 0.44704
+- unit: '[kn_i]'
+  factor: 0.5144444444444445
+aliases:
+- wind_gust
+- gust
+- wgust
+note: Radar has estimated 484 km/h inside a tornado, which this limit leaves out on purpose.
+sources:
+  wx:
+    title: List of weather records
+    url: https://en.wikipedia.org/wiki/List_of_weather_records
+    read: '2026-12-24'
+  nist:
+    title: NIST SP 811 appendix B.8, conversion factors
+    url: https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8
+    read: '2026-12-24'
+  gsod:
+    title: NOAA Global Summary of the Day 2023, one station in ten
+    url: https://www.ncei.noaa.gov/data/global-summary-of-the-day/archive/2023.tar.gz
+    read: '2026-12-24'
+reviewed: '2026-12-24'

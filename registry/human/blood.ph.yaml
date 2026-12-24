@@ -1,0 +1,35 @@
+id: human.blood.ph
+title: Arterial blood pH
+unit: '[pH]'
+population: People of any age, arterial sample.
+impossible:
+  below:
+    limit: 6.2
+    basis: documented
+    extreme: 6.54
+    why: Just over twice the acidity of a patient who survived.
+    source: ph_lo
+    margin: The scale is logarithmic, so doubling the hydrogen ion concentration moves it by 0.3.
+  above:
+    limit: 8.2
+    basis: documented
+    extreme: 7.81
+    why: Less than half the acidity of a reported patient.
+    source: ph_hi
+    margin: The scale is logarithmic, so halving the hydrogen ion concentration moves it by 0.3.
+rare: null
+aliases:
+- ph
+- blood_ph
+- arterial_ph
+note: No rare band is given because none of the sources read so far reports its percentiles.
+sources:
+  ph_lo:
+    title: Survival after cardiac arrest and severe acidosis (pH 6.54)
+    url: https://pubmed.ncbi.nlm.nih.gov/9201536/
+    read: '2026-12-24'
+  ph_hi:
+    title: Extreme alkalaemia with mixed alkalosis
+    url: https://doi.org/10.1136/bcr-2022-251421
+    read: '2026-12-24'
+reviewed: '2026-12-24'

@@ -1,0 +1,31 @@
+id: human.blood.chloride
+title: Chloride, serum
+unit: mmol/L
+population: Adults aged 20 and over, any health status.
+impossible:
+  below:
+    limit: 20
+    basis: documented
+    extreme: 44
+    why: Less than half of a reported 44.
+    source: cl
+  above: null
+rare:
+  below: 92.0
+  above: 108.0
+  central: 99
+  n: 7883
+  source: nhanes
+aliases:
+- chloride
+- cl
+sources:
+  cl:
+    title: Cardiac arrest in chronic metabolic alkalosis due to sodium bicarbonate abuse
+    url: https://pubmed.ncbi.nlm.nih.gov/19469119/
+    read: '2026-12-24'
+  nhanes:
+    title: NHANES 2017 to March 2020, BIOPRO
+    url: https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BIOPRO.htm
+    read: '2026-12-24'
+reviewed: '2026-12-24'

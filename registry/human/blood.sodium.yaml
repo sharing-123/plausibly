@@ -1,0 +1,42 @@
+id: human.blood.sodium
+title: Sodium, serum
+unit: mmol/L
+population: Adults aged 20 and over, any health status.
+impossible:
+  below:
+    limit: 45
+    basis: documented
+    extreme: 98
+    why: Less than half of a value called the lowest in the literature.
+    source: na_lo
+  above:
+    limit: 420
+    basis: documented
+    extreme: 209
+    why: Twice the level measured after a fatal salt ingestion.
+    source: na_hi
+rare:
+  below: 132.2
+  above: 147.0
+  central: 99
+  n: 7883
+  source: nhanes
+aliases:
+- sodium
+- na
+- serum_sodium
+- natrium
+sources:
+  na_lo:
+    title: Therapeutic approach to the management of severe asymptomatic hyponatremia
+    url: https://doi.org/10.1155/2017/1371804
+    read: '2026-12-24'
+  na_hi:
+    title: Fatal hypernatremia from exogenous salt intake
+    url: https://doi.org/10.1016/s0025-6196(12)62194-6
+    read: '2026-12-24'
+  nhanes:
+    title: NHANES 2017 to March 2020, BIOPRO
+    url: https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BIOPRO.htm
+    read: '2026-12-24'
+reviewed: '2026-12-24'

@@ -1,0 +1,24 @@
+id: human.blood.mcv
+title: Mean corpuscular volume
+unit: fL
+population: Adults aged 20 and over, any health status.
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: A physical amount cannot be negative.
+  above: null
+rare:
+  below: 65.95
+  above: 102.3
+  central: 99
+  n: 8125
+  source: nhanes
+aliases:
+- mcv
+sources:
+  nhanes:
+    title: NHANES 2017 to March 2020, CBC
+    url: https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_CBC.htm
+    read: '2026-12-24'
+reviewed: '2026-12-24'

@@ -1,0 +1,43 @@
+id: human.blood.potassium
+title: Potassium, serum
+unit: mmol/L
+population: Adults aged 20 and over, any health status.
+impossible:
+  below:
+    limit: 0.5
+    basis: documented
+    extreme: 1.1
+    why: Less than half of a reported 1.1.
+    source: k_lo
+  above:
+    limit: 21
+    basis: documented
+    extreme: 10.2
+    why: Twice a level that a patient walked in with.
+    source: k_hi
+rare:
+  below: 3.2
+  above: 5.2
+  central: 99
+  n: 7875
+  source: nhanes
+aliases:
+- potassium
+- k
+- serum_potassium
+- kalium
+note: Haemolysed samples can read high without being impossible.
+sources:
+  k_lo:
+    title: Furosemide-induced severe hypokalemia with rhabdomyolysis
+    url: https://doi.org/10.1186/1472-6874-13-30
+    read: '2026-12-24'
+  k_hi:
+    title: Surprising hyperkalemia of 10.2 mmol/L in a patient with hyperglycemia
+    url: https://doi.org/10.1159/000512590
+    read: '2026-12-24'
+  nhanes:
+    title: NHANES 2017 to March 2020, BIOPRO
+    url: https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BIOPRO.htm
+    read: '2026-12-24'
+reviewed: '2026-12-24'

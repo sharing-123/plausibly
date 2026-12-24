@@ -1,0 +1,34 @@
+id: human.bmi.adult
+title: Body mass index, adult
+unit: kg/m2
+population: Adults aged 20 and over, any health status.
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: A physical amount cannot be negative.
+  above:
+    limit: 280
+    basis: record
+    extreme: 251.1
+    why: Above the highest peak index in the list.
+    source: heavy
+rare:
+  below: 17.3
+  above: 57.35
+  central: 99
+  n: 8381
+  source: nhanes
+aliases:
+- bmi
+- body_mass_index
+sources:
+  heavy:
+    title: List of heaviest people
+    url: https://en.wikipedia.org/wiki/List_of_heaviest_people
+    read: '2026-12-24'
+  nhanes:
+    title: NHANES 2017 to March 2020, BMX
+    url: https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BMX.htm
+    read: '2026-12-24'
+reviewed: '2026-12-24'

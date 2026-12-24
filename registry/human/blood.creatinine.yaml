@@ -1,0 +1,39 @@
+id: human.blood.creatinine
+title: Creatinine, serum
+unit: mg/dL
+population: Adults aged 20 and over, any health status.
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: A concentration cannot be negative.
+  above:
+    limit: 150
+    basis: documented
+    extreme: 37
+    why: Four times a level reported in a walking patient.
+    source: creat
+rare:
+  below: 0.43
+  above: 2.0
+  central: 99
+  n: 7882
+  source: nhanes
+also_seen_in:
+- unit: umol/L
+  factor: 0.011309658448314861
+aliases:
+- creatinine
+- creat
+- scr
+- kreatinin
+sources:
+  creat:
+    title: Extraordinary creatinine level, a case report
+    url: https://doi.org/10.7759/cureus.9076
+    read: '2026-12-24'
+  nhanes:
+    title: NHANES 2017 to March 2020, BIOPRO
+    url: https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BIOPRO.htm
+    read: '2026-12-24'
+reviewed: '2026-12-24'

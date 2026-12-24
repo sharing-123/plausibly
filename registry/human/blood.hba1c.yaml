@@ -1,0 +1,37 @@
+id: human.blood.hba1c
+title: Glycated haemoglobin, NGSP
+unit: '%'
+population: Adults aged 20 and over, any health status.
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: A concentration cannot be negative.
+  above:
+    limit: 100
+    basis: definition
+    why: A share of the whole cannot exceed 100 percent.
+rare:
+  below: 4.3
+  above: 11.3
+  central: 99
+  n: 8081
+  source: nhanes
+also_seen_in:
+- unit: mmol/mol
+  factor: 0.09148
+  offset: 2.152
+aliases:
+- hba1c
+- a1c
+- glycated_hemoglobin
+sources:
+  ngsp:
+    title: NGSP, IFCC standardization of HbA1c
+    url: https://ngsp.org/ifccngsp.asp
+    read: '2026-12-24'
+  nhanes:
+    title: NHANES 2017 to March 2020, GHB
+    url: https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_GHB.htm
+    read: '2026-12-24'
+reviewed: '2026-12-24'

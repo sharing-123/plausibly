@@ -1,0 +1,38 @@
+id: human.blood.glucose.fasting
+title: Glucose, plasma, fasting
+unit: mg/dL
+population: Adults aged 20 and over, any health status.
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: A concentration cannot be negative.
+  above:
+    limit: 4800
+    basis: documented
+    extreme: 2375
+    why: Twice a level reported in hyperosmolar crisis.
+    source: glu
+rare:
+  below: 75.0
+  above: 339.2
+  central: 99
+  n: 4004
+  source: nhanes
+also_seen_in:
+- unit: mmol/L
+  factor: 18.0156
+aliases:
+- fasting_glucose
+- fpg
+- gdp_puasa
+sources:
+  glu:
+    title: Severe hyperglycemia in hyperosmolar hyperglycemic state
+    url: https://doi.org/10.1016/j.aed.2025.11.013
+    read: '2026-12-24'
+  nhanes:
+    title: NHANES 2017 to March 2020, GLU
+    url: https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_GLU.htm
+    read: '2026-12-24'
+reviewed: '2026-12-24'

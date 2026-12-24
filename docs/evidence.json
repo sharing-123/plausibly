@@ -1,0 +1,3406 @@
+{
+ "seed": 20261224,
+ "registry": {
+  "quantities": 80,
+  "domains": {
+   "economy": 8,
+   "geography": 9,
+   "human": 49,
+   "population": 3,
+   "statistics": 2,
+   "weather": 9
+  },
+  "limits": 131,
+  "limits_by_basis": {
+   "definition": 79,
+   "physics": 2,
+   "record": 26,
+   "documented": 24
+  },
+  "limits_with_a_publication": 52,
+  "rare_bands": 67,
+  "open_ends": 29,
+  "sources": 62
+ },
+ "people": {
+  "data": "NHANES August 2021 to August 2023",
+  "total": {
+   "values": 220814,
+   "impossible": 0,
+   "questioned": 4,
+   "rare": 2297,
+   "quantities": 43
+  },
+  "each": [
+   {
+    "quantity": "human.height.adult",
+    "values": 5997,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 65
+   },
+   {
+    "quantity": "human.height.child",
+    "values": 2502,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 25
+   },
+   {
+    "quantity": "human.weight.adult",
+    "values": 5983,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 62
+   },
+   {
+    "quantity": "human.weight.child",
+    "values": 2525,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 32
+   },
+   {
+    "quantity": "human.bmi.adult",
+    "values": 5970,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 54
+   },
+   {
+    "quantity": "human.bmi.child",
+    "values": 2501,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 25
+   },
+   {
+    "quantity": "human.waist.adult",
+    "values": 5762,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 54
+   },
+   {
+    "quantity": "human.hip.adult",
+    "values": 5701,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 54
+   },
+   {
+    "quantity": "human.arm_circumference.adult",
+    "values": 5890,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 59
+   },
+   {
+    "quantity": "human.upper_leg_length.adult",
+    "values": 5675,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 77
+   },
+   {
+    "quantity": "human.blood_pressure.systolic",
+    "values": 5863,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 89
+   },
+   {
+    "quantity": "human.blood_pressure.diastolic",
+    "values": 5863,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 71
+   },
+   {
+    "quantity": "human.heart_rate.resting",
+    "values": 5863,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 66
+   },
+   {
+    "quantity": "human.blood.sodium",
+    "values": 5478,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 78
+   },
+   {
+    "quantity": "human.blood.potassium",
+    "values": 5407,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 39
+   },
+   {
+    "quantity": "human.blood.chloride",
+    "values": 5446,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 67
+   },
+   {
+    "quantity": "human.blood.bicarbonate",
+    "values": 5443,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 66
+   },
+   {
+    "quantity": "human.blood.urea_nitrogen",
+    "values": 5444,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 45
+   },
+   {
+    "quantity": "human.blood.creatinine",
+    "values": 5443,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 48
+   },
+   {
+    "quantity": "human.blood.calcium",
+    "values": 5475,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 99
+   },
+   {
+    "quantity": "human.blood.phosphate",
+    "values": 5438,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 44
+   },
+   {
+    "quantity": "human.blood.glucose.random",
+    "values": 5471,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 60
+   },
+   {
+    "quantity": "human.blood.glucose.fasting",
+    "values": 3210,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 28
+   },
+   {
+    "quantity": "human.blood.albumin",
+    "values": 5478,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 45
+   },
+   {
+    "quantity": "human.blood.protein.total",
+    "values": 5477,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 48
+   },
+   {
+    "quantity": "human.blood.bilirubin.total",
+    "values": 5443,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 3,
+    "rare": 28
+   },
+   {
+    "quantity": "human.blood.alt",
+    "values": 5438,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 44
+   },
+   {
+    "quantity": "human.blood.ast",
+    "values": 5426,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 38
+   },
+   {
+    "quantity": "human.blood.alkaline_phosphatase",
+    "values": 5444,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 63
+   },
+   {
+    "quantity": "human.blood.uric_acid",
+    "values": 5446,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 45
+   },
+   {
+    "quantity": "human.blood.cholesterol.total",
+    "values": 5498,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 68
+   },
+   {
+    "quantity": "human.blood.cholesterol.hdl",
+    "values": 5498,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 33
+   },
+   {
+    "quantity": "human.blood.cholesterol.ldl",
+    "values": 3042,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 1,
+    "rare": 41
+   },
+   {
+    "quantity": "human.blood.triglycerides",
+    "values": 3079,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 21
+   },
+   {
+    "quantity": "human.blood.hba1c",
+    "values": 5767,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 62
+   },
+   {
+    "quantity": "human.blood.hemoglobin",
+    "values": 5768,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 39
+   },
+   {
+    "quantity": "human.blood.hematocrit",
+    "values": 5768,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 50
+   },
+   {
+    "quantity": "human.blood.leukocytes",
+    "values": 5768,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 68
+   },
+   {
+    "quantity": "human.blood.platelets",
+    "values": 5768,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 96
+   },
+   {
+    "quantity": "human.blood.erythrocytes",
+    "values": 5768,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 81
+   },
+   {
+    "quantity": "human.blood.mcv",
+    "values": 5768,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 74
+   },
+   {
+    "quantity": "human.blood.ferritin",
+    "values": 1226,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 12
+   },
+   {
+    "quantity": "human.blood.crp",
+    "values": 5594,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 34
+   }
+  ]
+ },
+ "shifted": {
+  "children aged 2 to 19 held against the adult bands": {
+   "total": {
+    "values": 52381,
+    "impossible": 0,
+    "questioned": 1,
+    "rare": 6428,
+    "quantities": 40
+   },
+   "each": [
+    {
+     "quantity": "human.height.adult",
+     "values": 2502,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 1180
+    },
+    {
+     "quantity": "human.weight.adult",
+     "values": 2525,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 1308
+    },
+    {
+     "quantity": "human.bmi.adult",
+     "values": 2501,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 845
+    },
+    {
+     "quantity": "human.waist.adult",
+     "values": 2428,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 1165
+    },
+    {
+     "quantity": "human.hip.adult",
+     "values": 1075,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 83
+    },
+    {
+     "quantity": "human.arm_circumference.adult",
+     "values": 2465,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 1086
+    },
+    {
+     "quantity": "human.upper_leg_length.adult",
+     "values": 1660,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 114
+    },
+    {
+     "quantity": "human.blood_pressure.systolic",
+     "values": 1654,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 52
+    },
+    {
+     "quantity": "human.blood_pressure.diastolic",
+     "values": 1654,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 24
+    },
+    {
+     "quantity": "human.heart_rate.resting",
+     "values": 1654,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 39
+    },
+    {
+     "quantity": "human.blood.sodium",
+     "values": 888,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 2
+    },
+    {
+     "quantity": "human.blood.potassium",
+     "values": 874,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 1
+    },
+    {
+     "quantity": "human.blood.chloride",
+     "values": 883,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 6
+    },
+    {
+     "quantity": "human.blood.bicarbonate",
+     "values": 882,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 6
+    },
+    {
+     "quantity": "human.blood.urea_nitrogen",
+     "values": 882,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 3
+    },
+    {
+     "quantity": "human.blood.creatinine",
+     "values": 883,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 7
+    },
+    {
+     "quantity": "human.blood.calcium",
+     "values": 887,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 11
+    },
+    {
+     "quantity": "human.blood.phosphate",
+     "values": 884,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 62
+    },
+    {
+     "quantity": "human.blood.glucose.random",
+     "values": 886,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 3
+    },
+    {
+     "quantity": "human.blood.glucose.fasting",
+     "values": 462,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 2
+    },
+    {
+     "quantity": "human.blood.albumin",
+     "values": 888,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 16
+    },
+    {
+     "quantity": "human.blood.protein.total",
+     "values": 887,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 8
+    },
+    {
+     "quantity": "human.blood.bilirubin.total",
+     "values": 882,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 1,
+     "rare": 9
+    },
+    {
+     "quantity": "human.blood.alt",
+     "values": 883,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 15
+    },
+    {
+     "quantity": "human.blood.ast",
+     "values": 882,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 8
+    },
+    {
+     "quantity": "human.blood.alkaline_phosphatase",
+     "values": 883,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 248
+    },
+    {
+     "quantity": "human.blood.uric_acid",
+     "values": 883,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 6
+    },
+    {
+     "quantity": "human.blood.cholesterol.total",
+     "values": 1392,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 10
+    },
+    {
+     "quantity": "human.blood.cholesterol.hdl",
+     "values": 1392,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 0
+    },
+    {
+     "quantity": "human.blood.cholesterol.ldl",
+     "values": 438,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 3
+    },
+    {
+     "quantity": "human.blood.triglycerides",
+     "values": 438,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 0
+    },
+    {
+     "quantity": "human.blood.hba1c",
+     "values": 948,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 4
+    },
+    {
+     "quantity": "human.blood.hemoglobin",
+     "values": 1783,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 3
+    },
+    {
+     "quantity": "human.blood.hematocrit",
+     "values": 1783,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 3
+    },
+    {
+     "quantity": "human.blood.leukocytes",
+     "values": 1783,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 17
+    },
+    {
+     "quantity": "human.blood.platelets",
+     "values": 1783,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 38
+    },
+    {
+     "quantity": "human.blood.erythrocytes",
+     "values": 1783,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 6
+    },
+    {
+     "quantity": "human.blood.mcv",
+     "values": 1783,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 18
+    },
+    {
+     "quantity": "human.blood.ferritin",
+     "values": 695,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 12
+    },
+    {
+     "quantity": "human.blood.crp",
+     "values": 1663,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 5
+    }
+   ]
+  },
+  "people aged 75 and over": {
+   "total": {
+    "values": 24389,
+    "impossible": 0,
+    "questioned": 2,
+    "rare": 347,
+    "quantities": 40
+   },
+   "each": [
+    {
+     "quantity": "human.height.adult",
+     "values": 688,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 22
+    },
+    {
+     "quantity": "human.weight.adult",
+     "values": 688,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 7
+    },
+    {
+     "quantity": "human.bmi.adult",
+     "values": 680,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 4
+    },
+    {
+     "quantity": "human.waist.adult",
+     "values": 632,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 1
+    },
+    {
+     "quantity": "human.hip.adult",
+     "values": 619,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 2
+    },
+    {
+     "quantity": "human.arm_circumference.adult",
+     "values": 665,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 12
+    },
+    {
+     "quantity": "human.upper_leg_length.adult",
+     "values": 621,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 15
+    },
+    {
+     "quantity": "human.blood_pressure.systolic",
+     "values": 668,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 19
+    },
+    {
+     "quantity": "human.blood_pressure.diastolic",
+     "values": 668,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 14
+    },
+    {
+     "quantity": "human.heart_rate.resting",
+     "values": 668,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 10
+    },
+    {
+     "quantity": "human.blood.sodium",
+     "values": 631,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 22
+    },
+    {
+     "quantity": "human.blood.potassium",
+     "values": 627,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 10
+    },
+    {
+     "quantity": "human.blood.chloride",
+     "values": 631,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 17
+    },
+    {
+     "quantity": "human.blood.bicarbonate",
+     "values": 631,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 7
+    },
+    {
+     "quantity": "human.blood.urea_nitrogen",
+     "values": 631,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 14
+    },
+    {
+     "quantity": "human.blood.creatinine",
+     "values": 631,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 14
+    },
+    {
+     "quantity": "human.blood.calcium",
+     "values": 631,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 21
+    },
+    {
+     "quantity": "human.blood.phosphate",
+     "values": 630,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 4
+    },
+    {
+     "quantity": "human.blood.glucose.random",
+     "values": 630,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 5
+    },
+    {
+     "quantity": "human.blood.glucose.fasting",
+     "values": 379,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 2
+    },
+    {
+     "quantity": "human.blood.albumin",
+     "values": 631,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 3
+    },
+    {
+     "quantity": "human.blood.protein.total",
+     "values": 631,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 5
+    },
+    {
+     "quantity": "human.blood.bilirubin.total",
+     "values": 631,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 1,
+     "rare": 2
+    },
+    {
+     "quantity": "human.blood.alt",
+     "values": 630,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 4
+    },
+    {
+     "quantity": "human.blood.ast",
+     "values": 630,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 2
+    },
+    {
+     "quantity": "human.blood.alkaline_phosphatase",
+     "values": 631,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 6
+    },
+    {
+     "quantity": "human.blood.uric_acid",
+     "values": 631,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 8
+    },
+    {
+     "quantity": "human.blood.cholesterol.total",
+     "values": 634,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 7
+    },
+    {
+     "quantity": "human.blood.cholesterol.hdl",
+     "values": 634,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 4
+    },
+    {
+     "quantity": "human.blood.cholesterol.ldl",
+     "values": 360,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 1,
+     "rare": 5
+    },
+    {
+     "quantity": "human.blood.triglycerides",
+     "values": 363,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 2
+    },
+    {
+     "quantity": "human.blood.hba1c",
+     "values": 669,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 0
+    },
+    {
+     "quantity": "human.blood.hemoglobin",
+     "values": 670,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 3
+    },
+    {
+     "quantity": "human.blood.hematocrit",
+     "values": 670,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 7
+    },
+    {
+     "quantity": "human.blood.leukocytes",
+     "values": 670,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 7
+    },
+    {
+     "quantity": "human.blood.platelets",
+     "values": 670,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 15
+    },
+    {
+     "quantity": "human.blood.erythrocytes",
+     "values": 670,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 26
+    },
+    {
+     "quantity": "human.blood.mcv",
+     "values": 670,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 16
+    },
+    {
+     "quantity": "human.blood.ferritin",
+     "values": 0,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 0
+    },
+    {
+     "quantity": "human.blood.crp",
+     "values": 645,
+     "impossible": 0,
+     "impossible_values": [],
+     "questioned": 0,
+     "rare": 3
+    }
+   ]
+  }
+ },
+ "weather": {
+  "data": "NOAA GSOD 2023, stations not used for the bands",
+  "total": {
+   "values": 2625801,
+   "impossible": 0,
+   "questioned": 19,
+   "rare": 28863,
+   "quantities": 9
+  },
+  "each": [
+   {
+    "quantity": "weather.air_temperature",
+    "values": 401199,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 3735
+   },
+   {
+    "quantity": "weather.dew_point",
+    "values": 383200,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 3909
+   },
+   {
+    "quantity": "weather.pressure.sea_level",
+    "values": 272923,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 2011
+   },
+   {
+    "quantity": "weather.wind_speed",
+    "values": 386129,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 2093
+   },
+   {
+    "quantity": "weather.wind_gust",
+    "values": 107372,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 631
+   },
+   {
+    "quantity": "weather.precipitation.daily",
+    "values": 367034,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 1945
+   },
+   {
+    "quantity": "weather.visibility",
+    "values": 296524,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 10756
+   },
+   {
+    "quantity": "weather.snow_depth",
+    "values": 28220,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 24
+   },
+   {
+    "quantity": "weather.relative_humidity",
+    "values": 383200,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 19,
+    "rare": 3759
+   }
+  ]
+ },
+ "countries": {
+  "data": "World Bank and GeoNames, also used for the bands",
+  "total": {
+   "values": 106380,
+   "impossible": 0,
+   "questioned": 23,
+   "rare": 1021,
+   "quantities": 13
+  },
+  "each": [
+   {
+    "quantity": "economy.inflation.annual",
+    "values": 5848,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 58
+   },
+   {
+    "quantity": "economy.unemployment",
+    "values": 6167,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 11,
+    "rare": 62
+   },
+   {
+    "quantity": "economy.gini",
+    "values": 2215,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 21
+   },
+   {
+    "quantity": "economy.gdp_per_capita",
+    "values": 7015,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 70
+   },
+   {
+    "quantity": "economy.lending_rate",
+    "values": 3892,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 5,
+    "rare": 39
+   },
+   {
+    "quantity": "economy.population_growth",
+    "values": 7375,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 74
+   },
+   {
+    "quantity": "economy.tax_revenue",
+    "values": 3789,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 7,
+    "rare": 38
+   },
+   {
+    "quantity": "population.life_expectancy",
+    "values": 7378,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 73
+   },
+   {
+    "quantity": "population.fertility_rate",
+    "values": 7378,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 73
+   },
+   {
+    "quantity": "population.infant_mortality",
+    "values": 6664,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 51
+   },
+   {
+    "quantity": "geography.population_density",
+    "values": 7129,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 71
+   },
+   {
+    "quantity": "geography.area.country",
+    "values": 7286,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 82
+   },
+   {
+    "quantity": "geography.elevation.city",
+    "values": 34244,
+    "impossible": 0,
+    "impossible_values": [],
+    "questioned": 0,
+    "rare": 309
+   }
+  ]
+ },
+ "planted": {
+  "each_kind": 200,
+  "kinds": 73,
+  "planted": 14600,
+  "noticed": 10673,
+  "named": 10671,
+  "each": [
+   {
+    "quantity": "human.height.adult",
+    "unit": "m",
+    "planted": 200,
+    "noticed": 200,
+    "named": 200
+   },
+   {
+    "quantity": "human.height.adult",
+    "unit": "[in_i]",
+    "planted": 200,
+    "noticed": 197,
+    "named": 197
+   },
+   {
+    "quantity": "human.height.adult",
+    "unit": "mm",
+    "planted": 200,
+    "noticed": 200,
+    "named": 200
+   },
+   {
+    "quantity": "human.height.child",
+    "unit": "m",
+    "planted": 200,
+    "noticed": 196,
+    "named": 196
+   },
+   {
+    "quantity": "human.height.child",
+    "unit": "[in_i]",
+    "planted": 200,
+    "noticed": 199,
+    "named": 199
+   },
+   {
+    "quantity": "human.height.child",
+    "unit": "mm",
+    "planted": 200,
+    "noticed": 200,
+    "named": 200
+   },
+   {
+    "quantity": "human.weight.adult",
+    "unit": "[lb_av]",
+    "planted": 200,
+    "noticed": 0,
+    "named": 0
+   },
+   {
+    "quantity": "human.weight.adult",
+    "unit": "g",
+    "planted": 200,
+    "noticed": 200,
+    "named": 200
+   },
+   {
+    "quantity": "human.weight.child",
+    "unit": "[lb_av]",
+    "planted": 200,
+    "noticed": 0,
+    "named": 0
+   },
+   {
+    "quantity": "human.weight.child",
+    "unit": "g",
+    "planted": 200,
+    "noticed": 200,
+    "named": 200
+   },
+   {
+    "quantity": "human.waist.adult",
+    "unit": "m",
+    "planted": 200,
+    "noticed": 198,
+    "named": 198
+   },
+   {
+    "quantity": "human.waist.adult",
+    "unit": "[in_i]",
+    "planted": 200,
+    "noticed": 199,
+    "named": 199
+   },
+   {
+    "quantity": "human.waist.adult",
+    "unit": "mm",
+    "planted": 200,
+    "noticed": 197,
+    "named": 197
+   },
+   {
+    "quantity": "human.hip.adult",
+    "unit": "m",
+    "planted": 200,
+    "noticed": 198,
+    "named": 198
+   },
+   {
+    "quantity": "human.hip.adult",
+    "unit": "[in_i]",
+    "planted": 200,
+    "noticed": 197,
+    "named": 197
+   },
+   {
+    "quantity": "human.hip.adult",
+    "unit": "mm",
+    "planted": 200,
+    "noticed": 198,
+    "named": 198
+   },
+   {
+    "quantity": "human.arm_circumference.adult",
+    "unit": "m",
+    "planted": 200,
+    "noticed": 200,
+    "named": 200
+   },
+   {
+    "quantity": "human.arm_circumference.adult",
+    "unit": "[in_i]",
+    "planted": 200,
+    "noticed": 197,
+    "named": 197
+   },
+   {
+    "quantity": "human.arm_circumference.adult",
+    "unit": "mm",
+    "planted": 200,
+    "noticed": 199,
+    "named": 199
+   },
+   {
+    "quantity": "human.upper_leg_length.adult",
+    "unit": "m",
+    "planted": 200,
+    "noticed": 194,
+    "named": 194
+   },
+   {
+    "quantity": "human.upper_leg_length.adult",
+    "unit": "[in_i]",
+    "planted": 200,
+    "noticed": 0,
+    "named": 0
+   },
+   {
+    "quantity": "human.upper_leg_length.adult",
+    "unit": "mm",
+    "planted": 200,
+    "noticed": 199,
+    "named": 199
+   },
+   {
+    "quantity": "human.blood_pressure.systolic",
+    "unit": "kPa",
+    "planted": 200,
+    "noticed": 194,
+    "named": 194
+   },
+   {
+    "quantity": "human.blood_pressure.diastolic",
+    "unit": "kPa",
+    "planted": 200,
+    "noticed": 197,
+    "named": 197
+   },
+   {
+    "quantity": "human.heart_rate.resting",
+    "unit": "Hz",
+    "planted": 200,
+    "noticed": 198,
+    "named": 198
+   },
+   {
+    "quantity": "human.blood.urea_nitrogen",
+    "unit": "mmol/L",
+    "planted": 200,
+    "noticed": 0,
+    "named": 0
+   },
+   {
+    "quantity": "human.blood.creatinine",
+    "unit": "umol/L",
+    "planted": 200,
+    "noticed": 199,
+    "named": 199
+   },
+   {
+    "quantity": "human.blood.calcium",
+    "unit": "mmol/L",
+    "planted": 200,
+    "noticed": 194,
+    "named": 194
+   },
+   {
+    "quantity": "human.blood.phosphate",
+    "unit": "mmol/L",
+    "planted": 200,
+    "noticed": 197,
+    "named": 197
+   },
+   {
+    "quantity": "human.blood.glucose.random",
+    "unit": "mmol/L",
+    "planted": 200,
+    "noticed": 197,
+    "named": 197
+   },
+   {
+    "quantity": "human.blood.glucose.fasting",
+    "unit": "mmol/L",
+    "planted": 200,
+    "noticed": 198,
+    "named": 198
+   },
+   {
+    "quantity": "human.blood.albumin",
+    "unit": "g/L",
+    "planted": 200,
+    "noticed": 198,
+    "named": 198
+   },
+   {
+    "quantity": "human.blood.protein.total",
+    "unit": "g/L",
+    "planted": 200,
+    "noticed": 196,
+    "named": 196
+   },
+   {
+    "quantity": "human.blood.bilirubin.total",
+    "unit": "umol/L",
+    "planted": 200,
+    "noticed": 199,
+    "named": 199
+   },
+   {
+    "quantity": "human.blood.alt",
+    "unit": "ukat/L",
+    "planted": 200,
+    "noticed": 198,
+    "named": 198
+   },
+   {
+    "quantity": "human.blood.ast",
+    "unit": "ukat/L",
+    "planted": 200,
+    "noticed": 195,
+    "named": 195
+   },
+   {
+    "quantity": "human.blood.alkaline_phosphatase",
+    "unit": "ukat/L",
+    "planted": 200,
+    "noticed": 197,
+    "named": 197
+   },
+   {
+    "quantity": "human.blood.uric_acid",
+    "unit": "umol/L",
+    "planted": 200,
+    "noticed": 199,
+    "named": 199
+   },
+   {
+    "quantity": "human.blood.cholesterol.total",
+    "unit": "mmol/L",
+    "planted": 200,
+    "noticed": 198,
+    "named": 198
+   },
+   {
+    "quantity": "human.blood.cholesterol.hdl",
+    "unit": "mmol/L",
+    "planted": 200,
+    "noticed": 196,
+    "named": 196
+   },
+   {
+    "quantity": "human.blood.cholesterol.ldl",
+    "unit": "mmol/L",
+    "planted": 200,
+    "noticed": 198,
+    "named": 198
+   },
+   {
+    "quantity": "human.blood.triglycerides",
+    "unit": "mmol/L",
+    "planted": 200,
+    "noticed": 198,
+    "named": 198
+   },
+   {
+    "quantity": "human.blood.hba1c",
+    "unit": "mmol/mol",
+    "planted": 200,
+    "noticed": 159,
+    "named": 159
+   },
+   {
+    "quantity": "human.blood.hemoglobin",
+    "unit": "g/L",
+    "planted": 200,
+    "noticed": 200,
+    "named": 200
+   },
+   {
+    "quantity": "human.blood.hemoglobin",
+    "unit": "mmol/L",
+    "planted": 200,
+    "noticed": 0,
+    "named": 0
+   },
+   {
+    "quantity": "human.blood.hematocrit",
+    "unit": "L/L",
+    "planted": 200,
+    "noticed": 197,
+    "named": 197
+   },
+   {
+    "quantity": "human.blood.leukocytes",
+    "unit": "/uL",
+    "planted": 200,
+    "noticed": 200,
+    "named": 200
+   },
+   {
+    "quantity": "human.blood.platelets",
+    "unit": "/uL",
+    "planted": 200,
+    "noticed": 200,
+    "named": 200
+   },
+   {
+    "quantity": "human.blood.erythrocytes",
+    "unit": "/uL",
+    "planted": 200,
+    "noticed": 200,
+    "named": 200
+   },
+   {
+    "quantity": "human.blood.crp",
+    "unit": "mg/dL",
+    "planted": 200,
+    "noticed": 21,
+    "named": 21
+   },
+   {
+    "quantity": "weather.air_temperature",
+    "unit": "[degF]",
+    "planted": 200,
+    "noticed": 100,
+    "named": 100
+   },
+   {
+    "quantity": "weather.air_temperature",
+    "unit": "K",
+    "planted": 200,
+    "noticed": 200,
+    "named": 200
+   },
+   {
+    "quantity": "weather.dew_point",
+    "unit": "[degF]",
+    "planted": 200,
+    "noticed": 129,
+    "named": 128
+   },
+   {
+    "quantity": "weather.dew_point",
+    "unit": "K",
+    "planted": 200,
+    "noticed": 200,
+    "named": 200
+   },
+   {
+    "quantity": "weather.pressure.sea_level",
+    "unit": "kPa",
+    "planted": 200,
+    "noticed": 200,
+    "named": 200
+   },
+   {
+    "quantity": "weather.pressure.sea_level",
+    "unit": "Pa",
+    "planted": 200,
+    "noticed": 200,
+    "named": 200
+   },
+   {
+    "quantity": "weather.pressure.sea_level",
+    "unit": "[in_i'Hg]",
+    "planted": 200,
+    "noticed": 200,
+    "named": 200
+   },
+   {
+    "quantity": "weather.pressure.sea_level",
+    "unit": "mm[Hg]",
+    "planted": 200,
+    "noticed": 200,
+    "named": 200
+   },
+   {
+    "quantity": "weather.wind_speed",
+    "unit": "km/h",
+    "planted": 200,
+    "noticed": 1,
+    "named": 0
+   },
+   {
+    "quantity": "weather.wind_speed",
+    "unit": "[mi_i]/h",
+    "planted": 200,
+    "noticed": 0,
+    "named": 0
+   },
+   {
+    "quantity": "weather.wind_speed",
+    "unit": "[kn_i]",
+    "planted": 200,
+    "noticed": 0,
+    "named": 0
+   },
+   {
+    "quantity": "weather.wind_gust",
+    "unit": "km/h",
+    "planted": 200,
+    "noticed": 6,
+    "named": 6
+   },
+   {
+    "quantity": "weather.wind_gust",
+    "unit": "[mi_i]/h",
+    "planted": 200,
+    "noticed": 0,
+    "named": 0
+   },
+   {
+    "quantity": "weather.wind_gust",
+    "unit": "[kn_i]",
+    "planted": 200,
+    "noticed": 0,
+    "named": 0
+   },
+   {
+    "quantity": "weather.precipitation.daily",
+    "unit": "[in_i]",
+    "planted": 200,
+    "noticed": 0,
+    "named": 0
+   },
+   {
+    "quantity": "weather.precipitation.daily",
+    "unit": "cm",
+    "planted": 200,
+    "noticed": 0,
+    "named": 0
+   },
+   {
+    "quantity": "weather.precipitation.daily",
+    "unit": "m",
+    "planted": 200,
+    "noticed": 0,
+    "named": 0
+   },
+   {
+    "quantity": "weather.visibility",
+    "unit": "[mi_i]",
+    "planted": 200,
+    "noticed": 0,
+    "named": 0
+   },
+   {
+    "quantity": "weather.visibility",
+    "unit": "m",
+    "planted": 200,
+    "noticed": 196,
+    "named": 196
+   },
+   {
+    "quantity": "weather.snow_depth",
+    "unit": "[in_i]",
+    "planted": 200,
+    "noticed": 0,
+    "named": 0
+   },
+   {
+    "quantity": "weather.snow_depth",
+    "unit": "m",
+    "planted": 200,
+    "noticed": 140,
+    "named": 140
+   },
+   {
+    "quantity": "weather.snow_depth",
+    "unit": "mm",
+    "planted": 200,
+    "noticed": 14,
+    "named": 14
+   },
+   {
+    "quantity": "weather.relative_humidity",
+    "unit": "1",
+    "planted": 200,
+    "noticed": 196,
+    "named": 196
+   }
+  ]
+ },
+ "demo": {
+  "ok": false,
+  "columns": [
+   {
+    "column": "height",
+    "quantity": "human.height.adult",
+    "unit": "cm",
+    "count": 7,
+    "unreadable": [],
+    "impossible": [
+     {
+      "row": 1,
+      "value": 1.72
+     },
+     {
+      "row": 3,
+      "value": 1.58
+     },
+     {
+      "row": 6,
+      "value": 17.8
+     }
+    ],
+    "rare": [
+     {
+      "row": 5,
+      "value": 203.0
+     }
+    ],
+    "whole_column_unit": null,
+    "guesses": [
+     {
+      "unit": "m",
+      "slipped_decimal": false,
+      "rows": [
+       1,
+       3
+      ],
+      "values": [
+       1.72,
+       1.58
+      ],
+      "readings": [
+       172.0,
+       158.0
+      ]
+     },
+     {
+      "unit": null,
+      "slipped_decimal": true,
+      "rows": [
+       6
+      ],
+      "values": [
+       17.8
+      ],
+      "readings": [
+       178.0
+      ]
+     }
+    ]
+   },
+   {
+    "column": "temperature",
+    "quantity": "human.temperature.body",
+    "unit": "Cel",
+    "count": 7,
+    "unreadable": [],
+    "impossible": [
+     {
+      "row": 2,
+      "value": 98.6
+     },
+     {
+      "row": 4,
+      "value": 99.1
+     }
+    ],
+    "rare": [
+     {
+      "row": 5,
+      "value": 39.9
+     }
+    ],
+    "whole_column_unit": null,
+    "guesses": [
+     {
+      "unit": "[degF]",
+      "slipped_decimal": false,
+      "rows": [
+       2,
+       4
+      ],
+      "values": [
+       98.6,
+       99.1
+      ],
+      "readings": [
+       37.0,
+       37.27777777777778
+      ]
+     }
+    ]
+   },
+   {
+    "column": "ph",
+    "quantity": "human.blood.ph",
+    "unit": "[pH]",
+    "count": 7,
+    "unreadable": [],
+    "impossible": [
+     {
+      "row": 6,
+      "value": 74.1
+     }
+    ],
+    "rare": [],
+    "whole_column_unit": null,
+    "guesses": []
+   },
+   {
+    "column": "glucose",
+    "quantity": "human.blood.glucose.random",
+    "unit": "mg/dL",
+    "count": 7,
+    "unreadable": [],
+    "impossible": [],
+    "rare": [
+     {
+      "row": 2,
+      "value": 5.4
+     },
+     {
+      "row": 4,
+      "value": 5.9
+     },
+     {
+      "row": 5,
+      "value": 310.0
+     }
+    ],
+    "whole_column_unit": null,
+    "guesses": [
+     {
+      "unit": "mmol/L",
+      "slipped_decimal": false,
+      "rows": [
+       2,
+       4
+      ],
+      "values": [
+       5.4,
+       5.9
+      ],
+      "readings": [
+       97.28424,
+       106.29204
+      ]
+     }
+    ]
+   }
+  ],
+  "text": "height  (Standing height, adult, cm)\n  3 of 7 values are impossible, meaning below 50 or above 290 cm\n    rows 1, 3  1.72, 1.58 would be 172, 158 cm if written in m\n    row 6  17.8 would be 178 cm if the decimal point slipped\n    limit from https://en.wikipedia.org/wiki/Chandra_Bahadur_Dangi\n    limit from https://en.wikipedia.org/wiki/List_of_tallest_people\n\ntemperature  (Core body temperature, °C)\n  2 of 7 values are impossible, meaning below 0 or above 50 °C\n    rows 2, 4  98.6, 99.1 would be 37, 37.28 °C if written in °F\n    limit from https://doi.org/10.1016/j.wem.2020.02.003\n    limit from https://en.wikipedia.org/wiki/Hyperthermia\n\nph  (Arterial blood pH, pH)\n  1 of 7 values is impossible, meaning below 6.2 or above 8.2 pH\n    row 6  74.1, no unit explains it\n    limit from https://pubmed.ncbi.nlm.nih.gov/9201536/\n    limit from https://doi.org/10.1136/bcr-2022-251421\n\nglucose  (Glucose, serum, any time of day, mg/dL)\n  2 of 7 values are possible, but the unit looks wrong\n    rows 2, 4  5.4, 5.9 would be 97.28, 106.3 mg/dL if written in mmol/L\n\nRare but possible, so not counted as errors: 1 in height, 1 in temperature, 1 in glucose."
+ },
+ "clinops": {
+  "version": "0.7.1",
+  "height_before": [
+   172.0,
+   1.72,
+   165.0,
+   1.58,
+   181.0,
+   203.0,
+   17.8
+  ],
+  "height_after": [
+   172.0,
+   30.0,
+   165.0,
+   30.0,
+   181.0,
+   203.0,
+   30.0
+  ],
+  "glucose_changed": 0
+ },
+ "seconds_per_million": 0.205,
+ "bands": {
+  "economy.fico_score": {
+   "title": "Base FICO score",
+   "unit": "points",
+   "low": 300,
+   "rare_low": null,
+   "rare_high": null,
+   "high": 850
+  },
+  "economy.gdp_per_capita": {
+   "title": "GDP per person, current US dollars",
+   "unit": "[USD]/{person}",
+   "low": 0,
+   "rare_low": 129.9,
+   "rare_high": 133100.0,
+   "high": null
+  },
+  "economy.gini": {
+   "title": "Gini index",
+   "unit": "%",
+   "low": 0,
+   "rare_low": 23.8,
+   "rare_high": 60.67,
+   "high": 100
+  },
+  "economy.inflation.annual": {
+   "title": "Consumer price inflation, annual",
+   "unit": "%",
+   "low": -100,
+   "rare_low": -3.955,
+   "rare_high": 950.3,
+   "high": null
+  },
+  "economy.lending_rate": {
+   "title": "Bank lending rate, annual",
+   "unit": "%",
+   "low": null,
+   "rare_low": 1.624,
+   "rare_high": 113.3,
+   "high": null
+  },
+  "economy.population_growth": {
+   "title": "Population growth, annual",
+   "unit": "%",
+   "low": -100,
+   "rare_low": -3.814,
+   "rare_high": 7.765,
+   "high": null
+  },
+  "economy.tax_revenue": {
+   "title": "Tax revenue as a share of GDP",
+   "unit": "%",
+   "low": 0,
+   "rare_low": 0.9492,
+   "rare_high": 38.84,
+   "high": null
+  },
+  "economy.unemployment": {
+   "title": "Unemployment rate",
+   "unit": "%",
+   "low": 0,
+   "rare_low": 0.4884,
+   "rare_high": 30.38,
+   "high": 100
+  },
+  "geography.area.country": {
+   "title": "Surface area of a country",
+   "unit": "km2",
+   "low": 0,
+   "rare_low": 10.0,
+   "rare_high": 15640000.0,
+   "high": 510100000
+  },
+  "geography.bearing": {
+   "title": "Compass bearing",
+   "unit": "deg",
+   "low": 0,
+   "rare_low": null,
+   "rare_high": null,
+   "high": 360
+  },
+  "geography.depth.ocean": {
+   "title": "Ocean depth",
+   "unit": "m",
+   "low": 0,
+   "rare_low": null,
+   "rare_high": null,
+   "high": 11500
+  },
+  "geography.elevation.city": {
+   "title": "Elevation of a populated place",
+   "unit": "m",
+   "low": -480,
+   "rare_low": 0.0,
+   "rare_high": 2575.0,
+   "high": 9300
+  },
+  "geography.elevation.land": {
+   "title": "Elevation of dry land",
+   "unit": "m",
+   "low": -480,
+   "rare_low": null,
+   "rare_high": null,
+   "high": 9300
+  },
+  "geography.latitude": {
+   "title": "Latitude",
+   "unit": "deg",
+   "low": -90,
+   "rare_low": null,
+   "rare_high": null,
+   "high": 90
+  },
+  "geography.longitude": {
+   "title": "Longitude",
+   "unit": "deg",
+   "low": -180,
+   "rare_low": null,
+   "rare_high": null,
+   "high": 180
+  },
+  "geography.population_density": {
+   "title": "Population density of a country",
+   "unit": "/km2",
+   "low": 0,
+   "rare_low": 1.399,
+   "rare_high": 17790.0,
+   "high": null
+  },
+  "geography.slope": {
+   "title": "Terrain slope",
+   "unit": "deg",
+   "low": 0,
+   "rare_low": null,
+   "rare_high": null,
+   "high": 90
+  },
+  "human.age": {
+   "title": "Age in completed years",
+   "unit": "years",
+   "low": 0,
+   "rare_low": null,
+   "rare_high": null,
+   "high": 130
+  },
+  "human.arm_circumference.adult": {
+   "title": "Mid upper arm circumference, adult",
+   "unit": "cm",
+   "low": 0,
+   "rare_low": 22.53,
+   "rare_high": 50.69,
+   "high": null
+  },
+  "human.birth_weight": {
+   "title": "Weight at birth",
+   "unit": "g",
+   "low": 0,
+   "rare_low": null,
+   "rare_high": null,
+   "high": 11000
+  },
+  "human.blood.albumin": {
+   "title": "Albumin, serum",
+   "unit": "g/dL",
+   "low": 0,
+   "rare_low": 3.0,
+   "rare_high": 4.9,
+   "high": null
+  },
+  "human.blood.alkaline_phosphatase": {
+   "title": "Alkaline phosphatase, serum",
+   "unit": "U/L",
+   "low": 0,
+   "rare_low": 31.0,
+   "rare_high": 177.9,
+   "high": null
+  },
+  "human.blood.alt": {
+   "title": "Alanine aminotransferase, serum",
+   "unit": "U/L",
+   "low": 0,
+   "rare_low": 6.0,
+   "rare_high": 118.3,
+   "high": null
+  },
+  "human.blood.ast": {
+   "title": "Aspartate aminotransferase, serum",
+   "unit": "U/L",
+   "low": 0,
+   "rare_low": 10.0,
+   "rare_high": 96.09,
+   "high": null
+  },
+  "human.blood.bicarbonate": {
+   "title": "Bicarbonate, serum",
+   "unit": "mmol/L",
+   "low": 0,
+   "rare_low": 19.0,
+   "rare_high": 32.0,
+   "high": 150
+  },
+  "human.blood.bilirubin.total": {
+   "title": "Bilirubin, total, serum",
+   "unit": "mg/dL",
+   "low": 0,
+   "rare_low": 0.1,
+   "rare_high": 1.8,
+   "high": 150
+  },
+  "human.blood.calcium": {
+   "title": "Calcium, total, serum",
+   "unit": "mg/dL",
+   "low": 1.1,
+   "rare_low": 8.4,
+   "rare_high": 10.38,
+   "high": 75
+  },
+  "human.blood.chloride": {
+   "title": "Chloride, serum",
+   "unit": "mmol/L",
+   "low": 20,
+   "rare_low": 92.0,
+   "rare_high": 108.0,
+   "high": null
+  },
+  "human.blood.cholesterol.hdl": {
+   "title": "HDL cholesterol, serum",
+   "unit": "mg/dL",
+   "low": 0,
+   "rare_low": 26.0,
+   "rare_high": 111.9,
+   "high": null
+  },
+  "human.blood.cholesterol.ldl": {
+   "title": "LDL cholesterol, calculated",
+   "unit": "mg/dL",
+   "low": null,
+   "rare_low": 32.78,
+   "rare_high": 219.0,
+   "high": null
+  },
+  "human.blood.cholesterol.total": {
+   "title": "Cholesterol, total, serum",
+   "unit": "mg/dL",
+   "low": 0,
+   "rare_low": 97.51,
+   "rare_high": 319.7,
+   "high": 3500
+  },
+  "human.blood.creatinine": {
+   "title": "Creatinine, serum",
+   "unit": "mg/dL",
+   "low": 0,
+   "rare_low": 0.43,
+   "rare_high": 2.0,
+   "high": 150
+  },
+  "human.blood.crp": {
+   "title": "C-reactive protein, high sensitivity",
+   "unit": "mg/L",
+   "low": 0,
+   "rare_low": 0.11,
+   "rare_high": 44.98,
+   "high": null
+  },
+  "human.blood.erythrocytes": {
+   "title": "Red blood cell count",
+   "unit": "10*6/uL",
+   "low": 0,
+   "rare_low": 3.45,
+   "rare_high": 6.08,
+   "high": 24
+  },
+  "human.blood.ferritin": {
+   "title": "Ferritin, serum",
+   "unit": "ng/mL",
+   "low": 0,
+   "rare_low": 4.907,
+   "rare_high": 956.6,
+   "high": null
+  },
+  "human.blood.glucose.fasting": {
+   "title": "Glucose, plasma, fasting",
+   "unit": "mg/dL",
+   "low": 0,
+   "rare_low": 75.0,
+   "rare_high": 339.2,
+   "high": 4800
+  },
+  "human.blood.glucose.random": {
+   "title": "Glucose, serum, any time of day",
+   "unit": "mg/dL",
+   "low": 0,
+   "rare_low": 65.0,
+   "rare_high": 297.9,
+   "high": 4800
+  },
+  "human.blood.hba1c": {
+   "title": "Glycated haemoglobin, NGSP",
+   "unit": "%",
+   "low": 0,
+   "rare_low": 4.3,
+   "rare_high": 11.3,
+   "high": 100
+  },
+  "human.blood.hematocrit": {
+   "title": "Haematocrit",
+   "unit": "%",
+   "low": 0,
+   "rare_low": 28.8,
+   "rare_high": 51.8,
+   "high": 100
+  },
+  "human.blood.hemoglobin": {
+   "title": "Haemoglobin",
+   "unit": "g/dL",
+   "low": 0,
+   "rare_low": 9.0,
+   "rare_high": 17.6,
+   "high": 52
+  },
+  "human.blood.leukocytes": {
+   "title": "White blood cell count",
+   "unit": "10*3/uL",
+   "low": 0,
+   "rare_low": 3.2,
+   "rare_high": 14.5,
+   "high": 2600
+  },
+  "human.blood.mcv": {
+   "title": "Mean corpuscular volume",
+   "unit": "fL",
+   "low": 0,
+   "rare_low": 65.95,
+   "rare_high": 102.3,
+   "high": null
+  },
+  "human.blood.ph": {
+   "title": "Arterial blood pH",
+   "unit": "pH",
+   "low": 6.2,
+   "rare_low": null,
+   "rare_high": null,
+   "high": 8.2
+  },
+  "human.blood.phosphate": {
+   "title": "Phosphorus, inorganic, serum",
+   "unit": "mg/dL",
+   "low": 0,
+   "rare_low": 2.3,
+   "rare_high": 5.1,
+   "high": 110
+  },
+  "human.blood.platelets": {
+   "title": "Platelet count",
+   "unit": "10*3/uL",
+   "low": 0,
+   "rare_low": 111.0,
+   "rare_high": 466.9,
+   "high": 10000
+  },
+  "human.blood.potassium": {
+   "title": "Potassium, serum",
+   "unit": "mmol/L",
+   "low": 0.5,
+   "rare_low": 3.2,
+   "rare_high": 5.2,
+   "high": 21
+  },
+  "human.blood.protein.total": {
+   "title": "Total protein, serum",
+   "unit": "g/dL",
+   "low": 0,
+   "rare_low": 5.9,
+   "rare_high": 8.3,
+   "high": null
+  },
+  "human.blood.sodium": {
+   "title": "Sodium, serum",
+   "unit": "mmol/L",
+   "low": 45,
+   "rare_low": 132.2,
+   "rare_high": 147.0,
+   "high": 420
+  },
+  "human.blood.triglycerides": {
+   "title": "Triglycerides, fasting, serum",
+   "unit": "mg/dL",
+   "low": 0,
+   "rare_low": 23.0,
+   "rare_high": 509.2,
+   "high": 40000
+  },
+  "human.blood.urea_nitrogen": {
+   "title": "Urea nitrogen, serum",
+   "unit": "mg/dL",
+   "low": 0,
+   "rare_low": 5.0,
+   "rare_high": 39.0,
+   "high": null
+  },
+  "human.blood.uric_acid": {
+   "title": "Uric acid, serum",
+   "unit": "mg/dL",
+   "low": 0,
+   "rare_low": 2.2,
+   "rare_high": 9.7,
+   "high": null
+  },
+  "human.blood_pressure.diastolic": {
+   "title": "Diastolic arterial pressure, adult",
+   "unit": "mmHg",
+   "low": 0,
+   "rare_low": 48.0,
+   "rare_high": 109.0,
+   "high": 385
+  },
+  "human.blood_pressure.systolic": {
+   "title": "Systolic arterial pressure, adult",
+   "unit": "mmHg",
+   "low": 0,
+   "rare_low": 88.0,
+   "rare_high": 186.0,
+   "high": 530
+  },
+  "human.bmi.adult": {
+   "title": "Body mass index, adult",
+   "unit": "kg/m2",
+   "low": 0,
+   "rare_low": 17.3,
+   "rare_high": 57.35,
+   "high": 280
+  },
+  "human.bmi.child": {
+   "title": "Body mass index, ages 2 to 19",
+   "unit": "kg/m2",
+   "low": 0,
+   "rare_low": 13.3,
+   "rare_high": 45.6,
+   "high": 280
+  },
+  "human.heart_rate.resting": {
+   "title": "Heart rate at rest, adult",
+   "unit": "per minute",
+   "low": 0,
+   "rare_low": 44.0,
+   "rare_high": 105.0,
+   "high": 600
+  },
+  "human.height.adult": {
+   "title": "Standing height, adult",
+   "unit": "cm",
+   "low": 50,
+   "rare_low": 144.8,
+   "rare_high": 193.0,
+   "high": 290
+  },
+  "human.height.child": {
+   "title": "Standing height, ages 2 to 19",
+   "unit": "cm",
+   "low": 0,
+   "rare_low": 85.42,
+   "rare_high": 189.6,
+   "high": 290
+  },
+  "human.hip.adult": {
+   "title": "Hip circumference, adult",
+   "unit": "cm",
+   "low": 0,
+   "rare_low": 83.0,
+   "rare_high": 159.6,
+   "high": null
+  },
+  "human.respiratory_rate.resting": {
+   "title": "Respiratory rate at rest, adult",
+   "unit": "per minute",
+   "low": 0,
+   "rare_low": 11.8,
+   "rare_high": 19.2,
+   "high": null
+  },
+  "human.spo2": {
+   "title": "Oxygen saturation by pulse oximetry",
+   "unit": "%",
+   "low": 0,
+   "rare_low": null,
+   "rare_high": null,
+   "high": 100
+  },
+  "human.temperature.body": {
+   "title": "Core body temperature",
+   "unit": "°C",
+   "low": 0,
+   "rare_low": 35.3,
+   "rare_high": 37.7,
+   "high": 50
+  },
+  "human.upper_leg_length.adult": {
+   "title": "Upper leg length, adult",
+   "unit": "cm",
+   "low": 0,
+   "rare_low": 30.3,
+   "rare_high": 48.9,
+   "high": 290
+  },
+  "human.waist.adult": {
+   "title": "Waist circumference, adult",
+   "unit": "cm",
+   "low": 0,
+   "rare_low": 67.45,
+   "rare_high": 153.2,
+   "high": null
+  },
+  "human.weight.adult": {
+   "title": "Body weight, adult",
+   "unit": "kg",
+   "low": 0,
+   "rare_low": 44.42,
+   "rare_high": 167.6,
+   "high": 700
+  },
+  "human.weight.child": {
+   "title": "Body weight, ages 2 to 19",
+   "unit": "kg",
+   "low": 0,
+   "rare_low": 11.3,
+   "rare_high": 126.6,
+   "high": 700
+  },
+  "population.fertility_rate": {
+   "title": "Total fertility rate of a country",
+   "unit": "{births}/{woman}",
+   "low": 0,
+   "rare_low": 0.9758,
+   "rare_high": 7.641,
+   "high": null
+  },
+  "population.infant_mortality": {
+   "title": "Infant deaths per 1,000 live births",
+   "unit": "/1000",
+   "low": 0,
+   "rare_low": 1.9,
+   "rare_high": 145.3,
+   "high": 1000
+  },
+  "population.life_expectancy": {
+   "title": "Life expectancy at birth of a country",
+   "unit": "years",
+   "low": 0,
+   "rare_low": 43.04,
+   "rare_high": 84.36,
+   "high": 130
+  },
+  "statistics.correlation": {
+   "title": "Correlation coefficient",
+   "unit": "a fraction",
+   "low": -1,
+   "rare_low": null,
+   "rare_high": null,
+   "high": 1
+  },
+  "statistics.probability": {
+   "title": "Probability",
+   "unit": "a fraction",
+   "low": 0,
+   "rare_low": null,
+   "rare_high": null,
+   "high": 1
+  },
+  "weather.air_temperature": {
+   "title": "Air temperature near the ground, daily mean",
+   "unit": "°C",
+   "low": -95,
+   "rare_low": -30.28,
+   "rare_high": 35.11,
+   "high": 60
+  },
+  "weather.dew_point": {
+   "title": "Dew point near the ground, daily mean",
+   "unit": "°C",
+   "low": -273.15,
+   "rare_low": -34.44,
+   "rare_high": 26.39,
+   "high": 38
+  },
+  "weather.precipitation.daily": {
+   "title": "Precipitation in 24 hours",
+   "unit": "mm",
+   "low": 0,
+   "rare_low": 0.0,
+   "rare_high": 45.97,
+   "high": 2000
+  },
+  "weather.pressure.sea_level": {
+   "title": "Air pressure reduced to sea level",
+   "unit": "hPa",
+   "low": 850,
+   "rare_low": 981.3,
+   "rare_high": 1044.0,
+   "high": 1100
+  },
+  "weather.relative_humidity": {
+   "title": "Relative humidity, from daily mean temperature and dew point",
+   "unit": "%",
+   "low": 0,
+   "rare_low": 14.15,
+   "rare_high": 99.6,
+   "high": null
+  },
+  "weather.snow_depth": {
+   "title": "Snow depth on the ground",
+   "unit": "cm",
+   "low": 0,
+   "rare_low": 1.016,
+   "rare_high": 182.7,
+   "high": null
+  },
+  "weather.visibility": {
+   "title": "Horizontal visibility, daily mean",
+   "unit": "km",
+   "low": 0,
+   "rare_low": 1.77,
+   "rare_high": 50.05,
+   "high": null
+  },
+  "weather.wind_gust": {
+   "title": "Wind gust, non-tornadic",
+   "unit": "m/s",
+   "low": 0,
+   "rare_low": 4.99,
+   "rare_high": 26.29,
+   "high": 125
+  },
+  "weather.wind_speed": {
+   "title": "Wind speed, daily mean",
+   "unit": "m/s",
+   "low": 0,
+   "rare_low": 0.0,
+   "rare_high": 12.76,
+   "high": 55
+  }
+ },
+ "beads": {
+  "human.height.adult": [
+   174.3,
+   180.9,
+   172.2,
+   150.4,
+   159.5,
+   168.9,
+   152.8,
+   162.4,
+   158.7,
+   180.3,
+   161.5,
+   171.2,
+   184.4,
+   162.2,
+   154.6,
+   168.0,
+   168.0,
+   175.2,
+   159.1,
+   182.0,
+   164.9,
+   160.0,
+   161.7,
+   159.2,
+   158.5,
+   180.8,
+   173.2,
+   172.7,
+   154.9,
+   150.2,
+   160.4,
+   158.0,
+   161.2,
+   153.8,
+   150.4,
+   182.3,
+   160.7,
+   158.7,
+   171.6,
+   159.9,
+   179.1,
+   167.1,
+   158.7,
+   193.3,
+   172.2,
+   149.7,
+   146.1,
+   181.9,
+   172.5,
+   160.5,
+   181.8,
+   173.8,
+   176.4,
+   163.0,
+   163.7,
+   163.4,
+   181.4,
+   157.1,
+   171.8,
+   165.6,
+   171.1,
+   177.2,
+   167.1,
+   163.3,
+   164.5,
+   159.7,
+   172.7,
+   163.2,
+   169.2,
+   165.7,
+   157.5,
+   160.2,
+   161.5,
+   153.4,
+   191.7,
+   169.9,
+   161.7,
+   160.6,
+   166.3,
+   156.4,
+   176.2,
+   152.7,
+   166.0,
+   159.2,
+   173.3,
+   164.8,
+   160.4,
+   184.3,
+   171.8,
+   158.0,
+   157.6,
+   186.1,
+   167.0,
+   167.7,
+   181.1,
+   177.6,
+   162.7,
+   144.5,
+   166.9,
+   172.2,
+   167.5,
+   158.5,
+   174.0,
+   159.9,
+   175.0,
+   162.7,
+   164.6,
+   175.1,
+   164.6,
+   153.1,
+   181.9,
+   160.0,
+   159.0,
+   166.6,
+   147.3,
+   186.6,
+   154.6,
+   159.8,
+   178.8,
+   153.3,
+   160.9,
+   179.1,
+   181.1,
+   172.7,
+   168.6,
+   169.6,
+   159.7,
+   168.8,
+   180.6,
+   156.8,
+   153.7,
+   155.0,
+   180.6,
+   186.1,
+   162.7,
+   167.6,
+   191.0,
+   162.5,
+   178.8,
+   155.8,
+   174.4,
+   154.1,
+   181.3,
+   182.2,
+   151.5,
+   173.7,
+   166.3,
+   162.9,
+   178.0,
+   181.6,
+   153.5,
+   163.7,
+   179.7,
+   150.5,
+   166.5,
+   158.9,
+   169.6,
+   168.7,
+   167.3,
+   166.9
+  ],
+  "human.blood.sodium": [
+   137.0,
+   139.0,
+   140.0,
+   137.0,
+   136.0,
+   143.0,
+   132.0,
+   141.0,
+   142.0,
+   139.0,
+   137.0,
+   141.0,
+   141.0,
+   143.0,
+   131.0,
+   142.0,
+   139.0,
+   144.0,
+   139.0,
+   137.0,
+   137.0,
+   139.0,
+   131.0,
+   139.0,
+   138.0,
+   142.0,
+   140.0,
+   138.0,
+   142.0,
+   141.0,
+   139.0,
+   135.0,
+   138.0,
+   133.0,
+   141.0,
+   137.0,
+   139.0,
+   140.0,
+   141.0,
+   141.0,
+   139.0,
+   142.0,
+   140.0,
+   140.0,
+   140.0,
+   140.0,
+   140.0,
+   142.0,
+   141.0,
+   139.0,
+   141.0,
+   140.0,
+   138.0,
+   139.0,
+   137.0,
+   142.0,
+   138.0,
+   138.0,
+   139.0,
+   137.0,
+   138.0,
+   140.0,
+   139.0,
+   141.0,
+   138.0,
+   139.0,
+   139.0,
+   139.0,
+   138.0,
+   137.0,
+   136.0,
+   135.0,
+   141.0,
+   138.0,
+   143.0,
+   134.0,
+   139.0,
+   139.0,
+   143.0,
+   144.0,
+   139.0,
+   143.0,
+   139.0,
+   142.0,
+   144.0,
+   145.0,
+   139.0,
+   139.0,
+   142.0,
+   136.0,
+   139.0,
+   142.0,
+   136.0,
+   139.0,
+   144.0,
+   136.0,
+   138.0,
+   139.0,
+   140.0,
+   141.0,
+   142.0,
+   137.0,
+   135.0,
+   141.0,
+   142.0,
+   142.0,
+   140.0,
+   140.0,
+   138.0,
+   141.0,
+   143.0,
+   139.0,
+   137.0,
+   143.0,
+   140.0,
+   139.0,
+   141.0,
+   135.0,
+   139.0,
+   133.0,
+   141.0,
+   139.0,
+   141.0,
+   139.0,
+   137.0,
+   139.0,
+   139.0,
+   141.0,
+   140.0,
+   137.0,
+   141.0,
+   138.0,
+   142.0,
+   141.0,
+   139.0,
+   140.0,
+   141.0,
+   140.0,
+   137.0,
+   143.0,
+   142.0,
+   140.0,
+   141.0,
+   139.0,
+   145.0,
+   139.0,
+   140.0,
+   140.0,
+   140.0,
+   139.0,
+   141.0,
+   140.0,
+   139.0,
+   138.0,
+   142.0,
+   142.0,
+   140.0,
+   139.0,
+   141.0,
+   143.0
+  ],
+  "human.blood.glucose.random": [
+   97.0,
+   83.0,
+   88.0,
+   93.0,
+   98.0,
+   78.0,
+   136.0,
+   92.0,
+   88.0,
+   110.0,
+   99.0,
+   105.0,
+   97.0,
+   87.0,
+   92.0,
+   116.0,
+   118.0,
+   78.0,
+   99.0,
+   90.0,
+   79.0,
+   87.0,
+   109.0,
+   84.0,
+   83.0,
+   157.0,
+   91.0,
+   88.0,
+   96.0,
+   383.0,
+   96.0,
+   93.0,
+   115.0,
+   90.0,
+   104.0,
+   89.0,
+   80.0,
+   90.0,
+   76.0,
+   76.0,
+   106.0,
+   95.0,
+   82.0,
+   94.0,
+   96.0,
+   88.0,
+   87.0,
+   100.0,
+   95.0,
+   86.0,
+   116.0,
+   93.0,
+   102.0,
+   95.0,
+   107.0,
+   101.0,
+   318.0,
+   133.0,
+   94.0,
+   101.0,
+   100.0,
+   102.0,
+   99.0,
+   101.0,
+   86.0,
+   96.0,
+   89.0,
+   134.0,
+   86.0,
+   101.0,
+   94.0,
+   70.0,
+   156.0,
+   87.0,
+   87.0,
+   92.0,
+   107.0,
+   101.0,
+   95.0,
+   100.0,
+   89.0,
+   87.0,
+   318.0,
+   100.0,
+   82.0,
+   85.0,
+   104.0,
+   108.0,
+   89.0,
+   94.0,
+   104.0,
+   119.0,
+   90.0,
+   103.0,
+   90.0,
+   898.0,
+   97.0,
+   87.0,
+   84.0,
+   91.0,
+   115.0,
+   102.0,
+   79.0,
+   104.0,
+   122.0,
+   81.0,
+   101.0,
+   94.0,
+   95.0,
+   87.0,
+   98.0,
+   97.0,
+   107.0,
+   90.0,
+   93.0,
+   100.0,
+   93.0,
+   97.0,
+   96.0,
+   92.0,
+   101.0,
+   95.0,
+   86.0,
+   94.0,
+   120.0,
+   86.0,
+   84.0,
+   83.0,
+   94.0,
+   87.0,
+   95.0,
+   118.0,
+   103.0,
+   102.0,
+   94.0,
+   118.0,
+   93.0,
+   105.0,
+   93.0,
+   110.0,
+   295.0,
+   105.0,
+   134.0,
+   102.0,
+   86.0,
+   102.0,
+   93.0,
+   88.0,
+   91.0,
+   108.0,
+   126.0,
+   82.0,
+   104.0,
+   75.0,
+   83.0,
+   110.0,
+   99.0,
+   78.0,
+   154.0,
+   98.0
+  ],
+  "human.blood_pressure.systolic": [
+   147.0,
+   121.0,
+   148.0,
+   120.0,
+   111.0,
+   136.0,
+   99.0,
+   115.0,
+   135.0,
+   123.0,
+   127.0,
+   134.0,
+   102.0,
+   121.0,
+   129.0,
+   121.0,
+   130.0,
+   110.0,
+   112.0,
+   106.0,
+   121.0,
+   126.0,
+   125.0,
+   143.0,
+   122.0,
+   108.0,
+   129.0,
+   123.0,
+   105.0,
+   110.0,
+   106.0,
+   211.0,
+   113.0,
+   114.0,
+   127.0,
+   121.0,
+   134.0,
+   116.0,
+   96.0,
+   104.0,
+   139.0,
+   105.0,
+   139.0,
+   96.0,
+   131.0,
+   192.0,
+   125.0,
+   110.0,
+   118.0,
+   100.0,
+   143.0,
+   95.0,
+   141.0,
+   154.0,
+   111.0,
+   122.0,
+   103.0,
+   112.0,
+   110.0,
+   162.0,
+   131.0,
+   122.0,
+   147.0,
+   116.0,
+   168.0,
+   108.0,
+   92.0,
+   103.0,
+   105.0,
+   120.0,
+   131.0,
+   130.0,
+   202.0,
+   118.0,
+   136.0,
+   139.0,
+   113.0,
+   141.0,
+   126.0,
+   89.0,
+   110.0,
+   111.0,
+   133.0,
+   144.0,
+   133.0,
+   109.0,
+   117.0,
+   131.0,
+   127.0,
+   114.0,
+   153.0,
+   104.0,
+   151.0,
+   114.0,
+   121.0,
+   152.0,
+   107.0,
+   138.0,
+   116.0,
+   134.0,
+   122.0,
+   154.0,
+   115.0,
+   97.0,
+   108.0,
+   119.0,
+   111.0,
+   126.0,
+   87.0,
+   140.0,
+   130.0,
+   124.0,
+   108.0,
+   138.0,
+   116.0,
+   98.0,
+   129.0,
+   132.0,
+   126.0,
+   131.0,
+   115.0,
+   121.0,
+   125.0,
+   122.0,
+   109.0,
+   116.0,
+   115.0,
+   129.0,
+   141.0,
+   156.0,
+   110.0,
+   111.0,
+   129.0,
+   110.0,
+   127.0,
+   100.0,
+   105.0,
+   153.0,
+   134.0,
+   128.0,
+   143.0,
+   137.0,
+   133.0,
+   125.0,
+   120.0,
+   130.0,
+   125.0,
+   102.0,
+   108.0,
+   106.0,
+   105.0,
+   138.0,
+   133.0,
+   136.0,
+   142.0,
+   131.0,
+   98.0,
+   109.0,
+   130.0,
+   104.0
+  ],
+  "weather.pressure.sea_level": [
+   1016.8,
+   1014.2,
+   1021.7,
+   1011.8,
+   1005.8,
+   1017.8,
+   1007.7,
+   1012.9,
+   1014.5,
+   1011.0,
+   1006.8,
+   1010.4,
+   1021.3,
+   1011.6,
+   1005.3,
+   1018.9,
+   1011.3,
+   1011.5,
+   1017.3,
+   1003.6,
+   1016.7,
+   1020.3,
+   1013.0,
+   1018.9,
+   1027.1,
+   1015.5,
+   1004.3,
+   998.9,
+   1016.4,
+   1012.9,
+   1021.7,
+   1019.0,
+   1010.8,
+   1022.5,
+   1011.5,
+   1017.5,
+   1022.3,
+   1004.3,
+   1022.3,
+   1022.0,
+   999.7,
+   1016.1,
+   1019.4,
+   1015.6,
+   1014.2,
+   1021.6,
+   1023.0,
+   1039.0,
+   1021.2,
+   1016.2,
+   1009.1,
+   1015.0,
+   1023.7,
+   1011.8,
+   1032.3,
+   1029.4,
+   1002.8,
+   1015.4,
+   1019.6,
+   1010.9,
+   1023.9,
+   1019.0,
+   1042.5,
+   1013.9,
+   1013.3,
+   1014.2,
+   1027.8,
+   1022.2,
+   1034.9,
+   1008.7,
+   1023.6,
+   1017.7,
+   1020.1,
+   1012.1,
+   1013.7,
+   1013.8,
+   1029.5,
+   1022.0,
+   1013.1,
+   1006.3,
+   1023.5,
+   1022.6,
+   1027.0,
+   1011.1,
+   1021.0,
+   1012.2,
+   1012.7,
+   1014.0,
+   1012.4,
+   1023.2,
+   1027.1,
+   1015.4,
+   1002.3,
+   1013.0,
+   1010.2,
+   1010.6,
+   1026.1,
+   1017.0,
+   1014.9,
+   972.2,
+   999.0,
+   1001.4,
+   1016.1,
+   1012.5,
+   1018.8,
+   1010.3,
+   1010.9,
+   1004.8,
+   999.8,
+   991.8,
+   1011.6,
+   1010.8,
+   1031.8,
+   1015.0,
+   1020.2,
+   1018.6,
+   1013.7,
+   1022.5,
+   1003.0,
+   1012.5,
+   1022.1,
+   1027.5,
+   1008.2,
+   1017.1,
+   1015.0,
+   1000.3,
+   1020.0,
+   1030.4,
+   1013.4,
+   1015.2,
+   1010.5,
+   1011.5,
+   997.4,
+   1009.7,
+   1015.9,
+   1011.3,
+   1017.6,
+   1018.4,
+   1008.4,
+   1007.6,
+   1016.7,
+   1021.1,
+   1016.9,
+   1020.7,
+   1004.5,
+   1000.9,
+   1009.2,
+   1013.2,
+   1019.1,
+   1006.0,
+   1026.9,
+   1009.1,
+   1005.5,
+   1010.9,
+   1018.8,
+   1023.8,
+   1016.5,
+   1026.5,
+   1006.4,
+   1006.2
+  ]
+ }
+}

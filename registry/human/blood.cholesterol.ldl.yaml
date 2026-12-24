@@ -1,0 +1,26 @@
+id: human.blood.cholesterol.ldl
+title: LDL cholesterol, calculated
+unit: mg/dL
+population: Adults aged 20 and over, any health status.
+impossible:
+  below: null
+  above: null
+rare:
+  below: 32.78
+  above: 219.0
+  central: 99
+  n: 3902
+  source: nhanes
+also_seen_in:
+- unit: mmol/L
+  factor: 38.665
+aliases:
+- ldl
+- ldl_c
+note: The Friedewald formula can return a negative number, so there is no lower limit.
+sources:
+  nhanes:
+    title: NHANES 2017 to March 2020, TRIGLY
+    url: https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_TRIGLY.htm
+    read: '2026-12-24'
+reviewed: '2026-12-24'

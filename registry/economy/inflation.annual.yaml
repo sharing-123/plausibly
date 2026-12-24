@@ -1,0 +1,30 @@
+id: economy.inflation.annual
+title: Consumer price inflation, annual
+unit: '%'
+population: Country years from 1990 to 2023 in the World Bank indicators.
+impossible:
+  below:
+    limit: -100
+    basis: definition
+    why: Prices cannot lose more than all of their value.
+  above: null
+rare:
+  below: -3.955
+  above: 950.3
+  central: 99
+  n: 5848
+  source: worldbank
+also_seen_in:
+- unit: '1'
+  factor: 100
+aliases:
+- inflation
+- cpi_yoy
+- inflasi
+note: Hyperinflation is real, so there is no upper limit.
+sources:
+  worldbank:
+    title: World Bank indicator FP.CPI.TOTL.ZG
+    url: https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG
+    read: '2026-12-24'
+reviewed: '2026-12-24'

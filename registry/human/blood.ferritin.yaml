@@ -1,0 +1,24 @@
+id: human.blood.ferritin
+title: Ferritin, serum
+unit: ng/mL
+population: Adults aged 20 and over, any health status.
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: A concentration cannot be negative.
+  above: null
+rare:
+  below: 4.907
+  above: 956.6
+  central: 99
+  n: 7978
+  source: nhanes
+aliases:
+- ferritin
+sources:
+  nhanes:
+    title: NHANES 2017 to March 2020, FERTIN
+    url: https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_FERTIN.htm
+    read: '2026-12-24'
+reviewed: '2026-12-24'

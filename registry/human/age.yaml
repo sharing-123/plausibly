@@ -1,0 +1,30 @@
+id: human.age
+title: Age in completed years
+unit: a
+population: People of any age.
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: Age counts from birth.
+  above:
+    limit: 130
+    basis: record
+    extreme: 122.45
+    why: Above the longest verified human life.
+    source: old
+rare: null
+also_seen_in:
+- unit: mo
+  factor: 0.08333333333333333
+aliases:
+- age
+- age_years
+- umur
+- usia
+sources:
+  old:
+    title: List of the verified oldest people
+    url: https://en.wikipedia.org/wiki/Oldest_people
+    read: '2026-12-24'
+reviewed: '2026-12-24'

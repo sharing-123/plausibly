@@ -1,0 +1,38 @@
+id: human.blood.bilirubin.total
+title: Bilirubin, total, serum
+unit: mg/dL
+population: Adults aged 20 and over, any health status.
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: A concentration cannot be negative.
+  above:
+    limit: 150
+    basis: documented
+    extreme: 70.47
+    why: Twice a level reported after surgery.
+    source: bili
+rare:
+  below: 0.1
+  above: 1.8
+  central: 99
+  n: 7882
+  source: nhanes
+also_seen_in:
+- unit: umol/L
+  factor: 0.05846585594013096
+aliases:
+- bilirubin
+- total_bilirubin
+- tbil
+sources:
+  bili:
+    title: Post-operative severe hyperbilirubinemia, a case report
+    url: https://pubmed.ncbi.nlm.nih.gov/35383780/
+    read: '2026-12-24'
+  nhanes:
+    title: NHANES 2017 to March 2020, BIOPRO
+    url: https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BIOPRO.htm
+    read: '2026-12-24'
+reviewed: '2026-12-24'

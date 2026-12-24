@@ -1,0 +1,25 @@
+id: human.respiratory_rate.resting
+title: Respiratory rate at rest, adult
+unit: /min
+population: Healthy adults wearing a sensor during sleep.
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: A rate cannot be negative.
+  above: null
+rare:
+  below: 11.8
+  above: 19.2
+  central: 90
+  source: resp
+aliases:
+- respiratory_rate
+- resp_rate
+- rr
+sources:
+  resp:
+    title: Measurement of respiratory rate using wearable devices
+    url: https://doi.org/10.1038/s41746-021-00493-6
+    read: '2026-12-24'
+reviewed: '2026-12-24'

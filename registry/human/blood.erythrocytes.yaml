@@ -1,0 +1,38 @@
+id: human.blood.erythrocytes
+title: Red blood cell count
+unit: 10*6/uL
+population: Adults aged 20 and over, any health status.
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: A concentration cannot be negative.
+  above:
+    limit: 24
+    basis: documented
+    extreme: 11.65
+    why: Twice a count reported in extreme erythrocytosis.
+    source: hgb
+rare:
+  below: 3.45
+  above: 6.08
+  central: 99
+  n: 8125
+  source: nhanes
+also_seen_in:
+- unit: /uL
+  factor: 1.0e-06
+aliases:
+- rbc
+- erythrocytes
+- red_cells
+sources:
+  hgb:
+    title: Iron deficiency in a patient with extreme erythrocytosis
+    url: https://doi.org/10.1016/j.ijcard.2006.07.222
+    read: '2026-12-24'
+  nhanes:
+    title: NHANES 2017 to March 2020, CBC
+    url: https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_CBC.htm
+    read: '2026-12-24'
+reviewed: '2026-12-24'

@@ -1,0 +1,31 @@
+id: population.infant_mortality
+title: Infant deaths per 1,000 live births
+unit: /1000
+population: Country years from 1990 to 2023 in the World Bank indicators.
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: A count cannot be negative.
+  above:
+    limit: 1000
+    basis: definition
+    why: Every infant.
+rare:
+  below: 1.9
+  above: 145.3
+  central: 99
+  n: 6664
+  source: worldbank
+also_seen_in:
+- unit: '%'
+  factor: 10
+aliases:
+- infant_mortality
+- imr
+sources:
+  worldbank:
+    title: World Bank indicator SP.DYN.IMRT.IN
+    url: https://data.worldbank.org/indicator/SP.DYN.IMRT.IN
+    read: '2026-12-24'
+reviewed: '2026-12-24'

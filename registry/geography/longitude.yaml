@@ -1,0 +1,22 @@
+id: geography.longitude
+title: Longitude
+unit: deg
+impossible:
+  below:
+    limit: -180
+    basis: definition
+    why: The antimeridian.
+  above:
+    limit: 180
+    basis: definition
+    why: The antimeridian.
+rare: null
+aliases:
+- longitude
+- lon
+- lng
+- long
+- bujur
+note: Some datasets count from 0 to 360 instead.
+sources: {}
+reviewed: '2026-12-24'

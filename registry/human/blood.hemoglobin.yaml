@@ -1,0 +1,41 @@
+id: human.blood.hemoglobin
+title: Haemoglobin
+unit: g/dL
+population: Adults aged 20 and over, any health status.
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: A concentration cannot be negative.
+  above:
+    limit: 52
+    basis: documented
+    extreme: 25.7
+    why: Twice a level reported in extreme erythrocytosis.
+    source: hgb
+rare:
+  below: 9.0
+  above: 17.6
+  central: 99
+  n: 8125
+  source: nhanes
+also_seen_in:
+- unit: g/L
+  factor: 0.1
+- unit: mmol/L
+  factor: 1.6114
+aliases:
+- hemoglobin
+- haemoglobin
+- hgb
+- hb
+sources:
+  hgb:
+    title: Iron deficiency in a patient with extreme erythrocytosis
+    url: https://doi.org/10.1016/j.ijcard.2006.07.222
+    read: '2026-12-24'
+  nhanes:
+    title: NHANES 2017 to March 2020, CBC
+    url: https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_CBC.htm
+    read: '2026-12-24'
+reviewed: '2026-12-24'

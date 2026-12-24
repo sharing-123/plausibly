@@ -1,0 +1,47 @@
+id: weather.wind_speed
+title: Wind speed, daily mean
+unit: m/s
+population: Station days in the NOAA Global Summary of the Day.
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: A speed cannot be negative.
+  above:
+    limit: 55
+    basis: record
+    extreme: 48.33
+    why: Above the windiest day measured, 174 km/h in Antarctica.
+    source: wx
+rare:
+  below: 0.0
+  above: 12.76
+  central: 99
+  n: 392215
+  source: gsod
+also_seen_in:
+- unit: km/h
+  factor: 0.2777777777777778
+- unit: '[mi_i]/h'
+  factor: 0.44704
+- unit: '[kn_i]'
+  factor: 0.5144444444444445
+aliases:
+- wind_speed
+- wind
+- wspd
+- ws
+sources:
+  wx:
+    title: List of weather records
+    url: https://en.wikipedia.org/wiki/List_of_weather_records
+    read: '2026-12-24'
+  nist:
+    title: NIST SP 811 appendix B.8, conversion factors
+    url: https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8
+    read: '2026-12-24'
+  gsod:
+    title: NOAA Global Summary of the Day 2023, one station in ten
+    url: https://www.ncei.noaa.gov/data/global-summary-of-the-day/archive/2023.tar.gz
+    read: '2026-12-24'
+reviewed: '2026-12-24'

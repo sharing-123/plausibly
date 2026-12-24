@@ -1,0 +1,46 @@
+id: weather.dew_point
+title: Dew point near the ground, daily mean
+unit: Cel
+population: Station days in the NOAA Global Summary of the Day.
+impossible:
+  below:
+    limit: -273.15
+    basis: physics
+    why: Absolute zero.
+  above:
+    limit: 38
+    basis: record
+    extreme: 35
+    why: Above the highest dew point observed.
+    source: wx
+rare:
+  below: -34.44
+  above: 26.39
+  central: 99
+  n: 389162
+  source: gsod
+also_seen_in:
+- unit: '[degF]'
+  factor: 0.5555555555555556
+  offset: -17.77777777777778
+- unit: K
+  factor: 1
+  offset: -273.15
+aliases:
+- dew_point
+- dewpoint
+- dewp
+sources:
+  wx:
+    title: List of weather records
+    url: https://en.wikipedia.org/wiki/List_of_weather_records
+    read: '2026-12-24'
+  nist:
+    title: NIST SP 811 appendix B.8, conversion factors
+    url: https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8
+    read: '2026-12-24'
+  gsod:
+    title: NOAA Global Summary of the Day 2023, one station in ten
+    url: https://www.ncei.noaa.gov/data/global-summary-of-the-day/archive/2023.tar.gz
+    read: '2026-12-24'
+reviewed: '2026-12-24'

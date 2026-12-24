@@ -1,0 +1,38 @@
+id: human.blood.phosphate
+title: Phosphorus, inorganic, serum
+unit: mg/dL
+population: Adults aged 20 and over, any health status.
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: A concentration cannot be negative.
+  above:
+    limit: 110
+    basis: documented
+    extreme: 54.98
+    why: Twice 17.75 mmol/L, measured in a child after a phosphate enema.
+    source: phos
+rare:
+  below: 2.3
+  above: 5.1
+  central: 99
+  n: 7880
+  source: nhanes
+also_seen_in:
+- unit: mmol/L
+  factor: 3.09738
+aliases:
+- phosphate
+- phosphorus
+- phos
+sources:
+  phos:
+    title: Enema-induced severe hyperphosphatemia in children
+    url: https://doi.org/10.1007/s00431-008-0705-2
+    read: '2026-12-24'
+  nhanes:
+    title: NHANES 2017 to March 2020, BIOPRO
+    url: https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BIOPRO.htm
+    read: '2026-12-24'
+reviewed: '2026-12-24'

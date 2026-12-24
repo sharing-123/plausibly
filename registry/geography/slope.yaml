@@ -1,0 +1,20 @@
+id: geography.slope
+title: Terrain slope
+unit: deg
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: Flat ground.
+  above:
+    limit: 90
+    basis: definition
+    why: A vertical face.
+rare: null
+also_seen_in:
+- unit: rad
+  factor: 57.29577951
+aliases:
+- slope
+sources: {}
+reviewed: '2026-12-24'

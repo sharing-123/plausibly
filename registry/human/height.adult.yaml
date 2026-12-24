@@ -1,0 +1,55 @@
+id: human.height.adult
+title: Standing height, adult
+unit: cm
+population: Adults aged 20 and over, any health status.
+impossible:
+  below:
+    limit: 50
+    basis: record
+    extreme: 54.6
+    why: Just below the shortest adult ever verified.
+    source: dangi
+  above:
+    limit: 290
+    basis: record
+    extreme: 272
+    why: Above the tallest person ever verified.
+    source: tall
+rare:
+  below: 144.8
+  above: 193.0
+  central: 99
+  n: 8395
+  source: nhanes
+also_seen_in:
+- unit: m
+  factor: 100
+- unit: '[in_i]'
+  factor: 2.54
+- unit: mm
+  factor: 0.1
+aliases:
+- height
+- ht
+- stature
+- height_cm
+- tinggi
+note: Children belong under human.height.child. A child in an adult column is reported as rare, not impossible.
+sources:
+  dangi:
+    title: Chandra Bahadur Dangi, shortest verified adult
+    url: https://en.wikipedia.org/wiki/Chandra_Bahadur_Dangi
+    read: '2026-12-24'
+  tall:
+    title: List of tallest people, citing Guinness World Records
+    url: https://en.wikipedia.org/wiki/List_of_tallest_people
+    read: '2026-12-24'
+  nist:
+    title: NIST SP 811 appendix B.8, conversion factors
+    url: https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8
+    read: '2026-12-24'
+  nhanes:
+    title: NHANES 2017 to March 2020, BMX
+    url: https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BMX.htm
+    read: '2026-12-24'
+reviewed: '2026-12-24'

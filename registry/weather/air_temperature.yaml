@@ -1,0 +1,50 @@
+id: weather.air_temperature
+title: Air temperature near the ground, daily mean
+unit: Cel
+population: Station days in the NOAA Global Summary of the Day.
+impossible:
+  below:
+    limit: -95
+    basis: record
+    extreme: -89.2
+    why: Below the coldest reading at a weather station.
+    source: wx
+  above:
+    limit: 60
+    basis: record
+    extreme: 56.7
+    why: Above the hottest reading accepted by the WMO.
+    source: wx
+rare:
+  below: -30.28
+  above: 35.11
+  central: 99
+  n: 408370
+  source: gsod
+also_seen_in:
+- unit: '[degF]'
+  factor: 0.5555555555555556
+  offset: -17.77777777777778
+- unit: K
+  factor: 1
+  offset: -273.15
+aliases:
+- air_temperature
+- air_temp
+- temperature_2m
+- t2m
+- tavg
+sources:
+  wx:
+    title: List of weather records
+    url: https://en.wikipedia.org/wiki/List_of_weather_records
+    read: '2026-12-24'
+  nist:
+    title: NIST SP 811 appendix B.8, conversion factors
+    url: https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8
+    read: '2026-12-24'
+  gsod:
+    title: NOAA Global Summary of the Day 2023, one station in ten
+    url: https://www.ncei.noaa.gov/data/global-summary-of-the-day/archive/2023.tar.gz
+    read: '2026-12-24'
+reviewed: '2026-12-24'

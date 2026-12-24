@@ -1,0 +1,49 @@
+id: weather.precipitation.daily
+title: Precipitation in 24 hours
+unit: mm
+population: Station days in the NOAA Global Summary of the Day.
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: Rainfall cannot be negative.
+  above:
+    limit: 2000
+    basis: record
+    extreme: 1825
+    why: Above the wettest day measured, on Réunion.
+    source: wx
+rare:
+  below: 0.0
+  above: 45.97
+  central: 99
+  n: 374137
+  source: gsod
+also_seen_in:
+- unit: '[in_i]'
+  factor: 25.4
+- unit: cm
+  factor: 10
+- unit: m
+  factor: 1000
+aliases:
+- precipitation
+- precip
+- rain
+- rainfall
+- prcp
+- curah_hujan
+sources:
+  wx:
+    title: List of weather records
+    url: https://en.wikipedia.org/wiki/List_of_weather_records
+    read: '2026-12-24'
+  nist:
+    title: NIST SP 811 appendix B.8, conversion factors
+    url: https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8
+    read: '2026-12-24'
+  gsod:
+    title: NOAA Global Summary of the Day 2023, one station in ten
+    url: https://www.ncei.noaa.gov/data/global-summary-of-the-day/archive/2023.tar.gz
+    read: '2026-12-24'
+reviewed: '2026-12-24'

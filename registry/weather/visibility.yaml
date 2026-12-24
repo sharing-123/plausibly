@@ -1,0 +1,35 @@
+id: weather.visibility
+title: Horizontal visibility, daily mean
+unit: km
+population: Station days in the NOAA Global Summary of the Day.
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: A physical amount cannot be negative.
+  above: null
+rare:
+  below: 1.77
+  above: 50.05
+  central: 99
+  n: 296835
+  source: gsod
+also_seen_in:
+- unit: '[mi_i]'
+  factor: 1.609344
+- unit: m
+  factor: 0.001
+aliases:
+- visibility
+- visib
+note: Stations cap what they report, so the upper end reflects the instrument.
+sources:
+  nist:
+    title: NIST SP 811 appendix B.8, conversion factors
+    url: https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8
+    read: '2026-12-24'
+  gsod:
+    title: NOAA Global Summary of the Day 2023, one station in ten
+    url: https://www.ncei.noaa.gov/data/global-summary-of-the-day/archive/2023.tar.gz
+    read: '2026-12-24'
+reviewed: '2026-12-24'

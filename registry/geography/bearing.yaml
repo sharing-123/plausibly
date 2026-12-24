@@ -1,0 +1,23 @@
+id: geography.bearing
+title: Compass bearing
+unit: deg
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: North.
+  above:
+    limit: 360
+    basis: definition
+    why: North again.
+rare: null
+also_seen_in:
+- unit: rad
+  factor: 57.29577951
+aliases:
+- bearing
+- heading
+- azimuth
+- wind_direction
+sources: {}
+reviewed: '2026-12-24'

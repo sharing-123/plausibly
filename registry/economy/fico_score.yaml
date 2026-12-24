@@ -1,0 +1,25 @@
+id: economy.fico_score
+title: Base FICO score
+unit: '{score}'
+impossible:
+  below:
+    limit: 300
+    basis: definition
+    why: The scale starts here.
+    source: fico
+  above:
+    limit: 850
+    basis: definition
+    why: The scale ends here.
+    source: fico
+rare: null
+aliases:
+- fico
+- fico_score
+- credit_score
+sources:
+  fico:
+    title: myFICO, what is a FICO score
+    url: https://www.myfico.com/credit-education/what-is-a-fico-score
+    read: '2026-12-24'
+reviewed: '2026-12-24'

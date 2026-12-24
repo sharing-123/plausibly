@@ -1,0 +1,25 @@
+id: economy.gdp_per_capita
+title: GDP per person, current US dollars
+unit: '[USD]/{person}'
+population: Country years from 1990 to 2023 in the World Bank indicators.
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: Output per person cannot be negative.
+  above: null
+rare:
+  below: 129.9
+  above: 133100.0
+  central: 99
+  n: 7015
+  source: worldbank
+aliases:
+- gdp_per_capita
+- gdppc
+sources:
+  worldbank:
+    title: World Bank indicator NY.GDP.PCAP.CD
+    url: https://data.worldbank.org/indicator/NY.GDP.PCAP.CD
+    read: '2026-12-24'
+reviewed: '2026-12-24'

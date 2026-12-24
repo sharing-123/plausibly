@@ -1,0 +1,30 @@
+id: economy.tax_revenue
+title: Tax revenue as a share of GDP
+unit: '%'
+population: Country years from 1990 to 2023 in the World Bank indicators.
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: A share cannot be negative.
+  above: null
+rare:
+  below: 0.9492
+  above: 38.84
+  central: 99
+  n: 3789
+  source: worldbank
+also_seen_in:
+- unit: '1'
+  factor: 100
+aliases:
+- tax_revenue
+- tax_gdp
+note: The World Bank series holds values above 50,000 percent for Somalia, which look like a currency
+  mismatch in the source.
+sources:
+  worldbank:
+    title: World Bank indicator GC.TAX.TOTL.GD.ZS
+    url: https://data.worldbank.org/indicator/GC.TAX.TOTL.GD.ZS
+    read: '2026-12-24'
+reviewed: '2026-12-24'

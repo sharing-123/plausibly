@@ -1,0 +1,3780 @@
+{
+ "economy.fico_score": {
+  "id": "economy.fico_score",
+  "title": "Base FICO score",
+  "unit": "{score}",
+  "impossible": {
+   "below": {
+    "limit": 300,
+    "basis": "definition",
+    "why": "The scale starts here.",
+    "source": "fico"
+   },
+   "above": {
+    "limit": 850,
+    "basis": "definition",
+    "why": "The scale ends here.",
+    "source": "fico"
+   }
+  },
+  "rare": null,
+  "aliases": [
+   "fico",
+   "fico_score",
+   "credit_score"
+  ],
+  "sources": {
+   "fico": {
+    "title": "myFICO, what is a FICO score",
+    "url": "https://www.myfico.com/credit-education/what-is-a-fico-score",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "economy.gdp_per_capita": {
+  "id": "economy.gdp_per_capita",
+  "title": "GDP per person, current US dollars",
+  "unit": "[USD]/{person}",
+  "population": "Country years from 1990 to 2023 in the World Bank indicators.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "Output per person cannot be negative."
+   },
+   "above": null
+  },
+  "rare": {
+   "below": 129.9,
+   "above": 133100.0,
+   "central": 99,
+   "n": 7015,
+   "source": "worldbank"
+  },
+  "aliases": [
+   "gdp_per_capita",
+   "gdppc"
+  ],
+  "sources": {
+   "worldbank": {
+    "title": "World Bank indicator NY.GDP.PCAP.CD",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "economy.gini": {
+  "id": "economy.gini",
+  "title": "Gini index",
+  "unit": "%",
+  "population": "Country years from 1990 to 2023 in the World Bank indicators.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "Everyone earns the same."
+   },
+   "above": {
+    "limit": 100,
+    "basis": "definition",
+    "why": "One person earns everything."
+   }
+  },
+  "rare": {
+   "below": 23.8,
+   "above": 60.67,
+   "central": 99,
+   "n": 2215,
+   "source": "worldbank"
+  },
+  "also_seen_in": [
+   {
+    "unit": "1",
+    "factor": 100
+   }
+  ],
+  "aliases": [
+   "gini",
+   "gini_index"
+  ],
+  "sources": {
+   "worldbank": {
+    "title": "World Bank indicator SI.POV.GINI",
+    "url": "https://data.worldbank.org/indicator/SI.POV.GINI",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "economy.inflation.annual": {
+  "id": "economy.inflation.annual",
+  "title": "Consumer price inflation, annual",
+  "unit": "%",
+  "population": "Country years from 1990 to 2023 in the World Bank indicators.",
+  "impossible": {
+   "below": {
+    "limit": -100,
+    "basis": "definition",
+    "why": "Prices cannot lose more than all of their value."
+   },
+   "above": null
+  },
+  "rare": {
+   "below": -3.955,
+   "above": 950.3,
+   "central": 99,
+   "n": 5848,
+   "source": "worldbank"
+  },
+  "also_seen_in": [
+   {
+    "unit": "1",
+    "factor": 100
+   }
+  ],
+  "aliases": [
+   "inflation",
+   "cpi_yoy",
+   "inflasi"
+  ],
+  "note": "Hyperinflation is real, so there is no upper limit.",
+  "sources": {
+   "worldbank": {
+    "title": "World Bank indicator FP.CPI.TOTL.ZG",
+    "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "economy.lending_rate": {
+  "id": "economy.lending_rate",
+  "title": "Bank lending rate, annual",
+  "unit": "%",
+  "population": "Country years from 1990 to 2023 in the World Bank indicators.",
+  "impossible": {
+   "below": null,
+   "above": null
+  },
+  "rare": {
+   "below": 1.624,
+   "above": 113.3,
+   "central": 99,
+   "n": 3892,
+   "source": "worldbank"
+  },
+  "also_seen_in": [
+   {
+    "unit": "1",
+    "factor": 100
+   }
+  ],
+  "aliases": [
+   "lending_rate",
+   "interest_rate"
+  ],
+  "note": "Neither side has a limit we can defend. Peru reported 4,260 percent in 1990.",
+  "sources": {
+   "worldbank": {
+    "title": "World Bank indicator FR.INR.LEND",
+    "url": "https://data.worldbank.org/indicator/FR.INR.LEND",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "economy.population_growth": {
+  "id": "economy.population_growth",
+  "title": "Population growth, annual",
+  "unit": "%",
+  "population": "Country years from 1990 to 2023 in the World Bank indicators.",
+  "impossible": {
+   "below": {
+    "limit": -100,
+    "basis": "definition",
+    "why": "A population cannot lose more than everyone."
+   },
+   "above": null
+  },
+  "rare": {
+   "below": -3.814,
+   "above": 7.765,
+   "central": 99,
+   "n": 7375,
+   "source": "worldbank"
+  },
+  "also_seen_in": [
+   {
+    "unit": "1",
+    "factor": 100
+   }
+  ],
+  "aliases": [
+   "population_growth",
+   "pop_growth"
+  ],
+  "sources": {
+   "worldbank": {
+    "title": "World Bank indicator SP.POP.GROW",
+    "url": "https://data.worldbank.org/indicator/SP.POP.GROW",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "economy.tax_revenue": {
+  "id": "economy.tax_revenue",
+  "title": "Tax revenue as a share of GDP",
+  "unit": "%",
+  "population": "Country years from 1990 to 2023 in the World Bank indicators.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A share cannot be negative."
+   },
+   "above": null
+  },
+  "rare": {
+   "below": 0.9492,
+   "above": 38.84,
+   "central": 99,
+   "n": 3789,
+   "source": "worldbank"
+  },
+  "also_seen_in": [
+   {
+    "unit": "1",
+    "factor": 100
+   }
+  ],
+  "aliases": [
+   "tax_revenue",
+   "tax_gdp"
+  ],
+  "note": "The World Bank series holds values above 50,000 percent for Somalia, which look like a currency mismatch in the source.",
+  "sources": {
+   "worldbank": {
+    "title": "World Bank indicator GC.TAX.TOTL.GD.ZS",
+    "url": "https://data.worldbank.org/indicator/GC.TAX.TOTL.GD.ZS",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "economy.unemployment": {
+  "id": "economy.unemployment",
+  "title": "Unemployment rate",
+  "unit": "%",
+  "population": "Country years from 1990 to 2023 in the World Bank indicators.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A share cannot be negative."
+   },
+   "above": {
+    "limit": 100,
+    "basis": "definition",
+    "why": "A share of the whole cannot exceed 100 percent."
+   }
+  },
+  "rare": {
+   "below": 0.4884,
+   "above": 30.38,
+   "central": 99,
+   "n": 6167,
+   "source": "worldbank"
+  },
+  "also_seen_in": [
+   {
+    "unit": "1",
+    "factor": 100
+   }
+  ],
+  "aliases": [
+   "unemployment",
+   "unemployment_rate"
+  ],
+  "sources": {
+   "worldbank": {
+    "title": "World Bank indicator SL.UEM.TOTL.ZS",
+    "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "geography.area.country": {
+  "id": "geography.area.country",
+  "title": "Surface area of a country",
+  "unit": "km2",
+  "population": "Country years from 1990 to 2023 in the World Bank indicators.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A physical amount cannot be negative."
+   },
+   "above": {
+    "limit": 510100000,
+    "basis": "physics",
+    "why": "The surface of the whole planet."
+   }
+  },
+  "rare": {
+   "below": 10.0,
+   "above": 15640000.0,
+   "central": 99,
+   "n": 7286,
+   "source": "worldbank"
+  },
+  "also_seen_in": [
+   {
+    "unit": "ha",
+    "factor": 0.01
+   },
+   {
+    "unit": "[mi_i]2",
+    "factor": 2.589988
+   }
+  ],
+  "aliases": [
+   "surface_area",
+   "country_area"
+  ],
+  "sources": {
+   "worldbank": {
+    "title": "World Bank indicator AG.SRF.TOTL.K2",
+    "url": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "geography.bearing": {
+  "id": "geography.bearing",
+  "title": "Compass bearing",
+  "unit": "deg",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "North."
+   },
+   "above": {
+    "limit": 360,
+    "basis": "definition",
+    "why": "North again."
+   }
+  },
+  "rare": null,
+  "also_seen_in": [
+   {
+    "unit": "rad",
+    "factor": 57.29577951
+   }
+  ],
+  "aliases": [
+   "bearing",
+   "heading",
+   "azimuth",
+   "wind_direction"
+  ],
+  "sources": {},
+  "reviewed": "2026-12-24"
+ },
+ "geography.depth.ocean": {
+  "id": "geography.depth.ocean",
+  "title": "Ocean depth",
+  "unit": "m",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "Depth counts down from the surface."
+   },
+   "above": {
+    "limit": 11500,
+    "basis": "record",
+    "extreme": 10935,
+    "why": "Below the Challenger Deep.",
+    "source": "deep"
+   }
+  },
+  "rare": null,
+  "also_seen_in": [
+   {
+    "unit": "[ft_i]",
+    "factor": 0.3048
+   },
+   {
+    "unit": "km",
+    "factor": 1000
+   }
+  ],
+  "aliases": [
+   "depth",
+   "ocean_depth",
+   "water_depth"
+  ],
+  "sources": {
+   "deep": {
+    "title": "NOAA Ocean Service, how deep is the ocean",
+    "url": "https://oceanservice.noaa.gov/facts/oceandepth.html",
+    "read": "2026-12-24"
+   },
+   "nist": {
+    "title": "NIST SP 811 appendix B.8, conversion factors",
+    "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "geography.elevation.city": {
+  "id": "geography.elevation.city",
+  "title": "Elevation of a populated place",
+  "unit": "m",
+  "population": "Places with more than 15,000 inhabitants in GeoNames.",
+  "impossible": {
+   "below": {
+    "limit": -480,
+    "basis": "record",
+    "extreme": -439.78,
+    "why": "Below the shore of the Dead Sea.",
+    "source": "dead"
+   },
+   "above": {
+    "limit": 9300,
+    "basis": "record",
+    "extreme": 8848.86,
+    "why": "Above the summit of Everest.",
+    "source": "everest"
+   }
+  },
+  "rare": {
+   "below": 0.0,
+   "above": 2575.0,
+   "central": 99,
+   "n": 34244,
+   "source": "geonames"
+  },
+  "also_seen_in": [
+   {
+    "unit": "[ft_i]",
+    "factor": 0.3048
+   },
+   {
+    "unit": "km",
+    "factor": 1000
+   }
+  ],
+  "aliases": [
+   "city_elevation",
+   "town_elevation"
+  ],
+  "sources": {
+   "dead": {
+    "title": "Dead Sea",
+    "url": "https://en.wikipedia.org/wiki/Dead_Sea",
+    "read": "2026-12-24"
+   },
+   "everest": {
+    "title": "Mount Everest",
+    "url": "https://en.wikipedia.org/wiki/Mount_Everest",
+    "read": "2026-12-24"
+   },
+   "nist": {
+    "title": "NIST SP 811 appendix B.8, conversion factors",
+    "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+    "read": "2026-12-24"
+   },
+   "geonames": {
+    "title": "GeoNames cities15000",
+    "url": "https://download.geonames.org/export/dump/cities15000.zip",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "geography.elevation.land": {
+  "id": "geography.elevation.land",
+  "title": "Elevation of dry land",
+  "unit": "m",
+  "impossible": {
+   "below": {
+    "limit": -480,
+    "basis": "record",
+    "extreme": -439.78,
+    "why": "Below the shore of the Dead Sea.",
+    "source": "dead"
+   },
+   "above": {
+    "limit": 9300,
+    "basis": "record",
+    "extreme": 8848.86,
+    "why": "Above the summit of Everest.",
+    "source": "everest"
+   }
+  },
+  "rare": null,
+  "also_seen_in": [
+   {
+    "unit": "[ft_i]",
+    "factor": 0.3048
+   },
+   {
+    "unit": "km",
+    "factor": 1000
+   }
+  ],
+  "aliases": [
+   "elevation",
+   "altitude",
+   "elev",
+   "dem"
+  ],
+  "note": "Mines and drained excavations can sit lower.",
+  "sources": {
+   "dead": {
+    "title": "Dead Sea",
+    "url": "https://en.wikipedia.org/wiki/Dead_Sea",
+    "read": "2026-12-24"
+   },
+   "everest": {
+    "title": "Mount Everest",
+    "url": "https://en.wikipedia.org/wiki/Mount_Everest",
+    "read": "2026-12-24"
+   },
+   "nist": {
+    "title": "NIST SP 811 appendix B.8, conversion factors",
+    "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "geography.latitude": {
+  "id": "geography.latitude",
+  "title": "Latitude",
+  "unit": "deg",
+  "impossible": {
+   "below": {
+    "limit": -90,
+    "basis": "definition",
+    "why": "The south pole."
+   },
+   "above": {
+    "limit": 90,
+    "basis": "definition",
+    "why": "The north pole."
+   }
+  },
+  "rare": null,
+  "aliases": [
+   "latitude",
+   "lat",
+   "lintang"
+  ],
+  "sources": {},
+  "reviewed": "2026-12-24"
+ },
+ "geography.longitude": {
+  "id": "geography.longitude",
+  "title": "Longitude",
+  "unit": "deg",
+  "impossible": {
+   "below": {
+    "limit": -180,
+    "basis": "definition",
+    "why": "The antimeridian."
+   },
+   "above": {
+    "limit": 180,
+    "basis": "definition",
+    "why": "The antimeridian."
+   }
+  },
+  "rare": null,
+  "aliases": [
+   "longitude",
+   "lon",
+   "lng",
+   "long",
+   "bujur"
+  ],
+  "note": "Some datasets count from 0 to 360 instead.",
+  "sources": {},
+  "reviewed": "2026-12-24"
+ },
+ "geography.population_density": {
+  "id": "geography.population_density",
+  "title": "Population density of a country",
+  "unit": "/km2",
+  "population": "Country years from 1990 to 2023 in the World Bank indicators.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A physical amount cannot be negative."
+   },
+   "above": null
+  },
+  "rare": {
+   "below": 1.399,
+   "above": 17790.0,
+   "central": 99,
+   "n": 7129,
+   "source": "worldbank"
+  },
+  "aliases": [
+   "population_density",
+   "pop_density"
+  ],
+  "sources": {
+   "worldbank": {
+    "title": "World Bank indicator EN.POP.DNST",
+    "url": "https://data.worldbank.org/indicator/EN.POP.DNST",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "geography.slope": {
+  "id": "geography.slope",
+  "title": "Terrain slope",
+  "unit": "deg",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "Flat ground."
+   },
+   "above": {
+    "limit": 90,
+    "basis": "definition",
+    "why": "A vertical face."
+   }
+  },
+  "rare": null,
+  "also_seen_in": [
+   {
+    "unit": "rad",
+    "factor": 57.29577951
+   }
+  ],
+  "aliases": [
+   "slope"
+  ],
+  "sources": {},
+  "reviewed": "2026-12-24"
+ },
+ "human.age": {
+  "id": "human.age",
+  "title": "Age in completed years",
+  "unit": "a",
+  "population": "People of any age.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "Age counts from birth."
+   },
+   "above": {
+    "limit": 130,
+    "basis": "record",
+    "extreme": 122.45,
+    "why": "Above the longest verified human life.",
+    "source": "old"
+   }
+  },
+  "rare": null,
+  "also_seen_in": [
+   {
+    "unit": "mo",
+    "factor": 0.08333333333333333
+   }
+  ],
+  "aliases": [
+   "age",
+   "age_years",
+   "umur",
+   "usia"
+  ],
+  "sources": {
+   "old": {
+    "title": "List of the verified oldest people",
+    "url": "https://en.wikipedia.org/wiki/Oldest_people",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.arm_circumference.adult": {
+  "id": "human.arm_circumference.adult",
+  "title": "Mid upper arm circumference, adult",
+  "unit": "cm",
+  "population": "Adults aged 20 and over, any health status.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A physical amount cannot be negative."
+   },
+   "above": null
+  },
+  "rare": {
+   "below": 22.53,
+   "above": 50.69,
+   "central": 99,
+   "n": 8146,
+   "source": "nhanes"
+  },
+  "also_seen_in": [
+   {
+    "unit": "m",
+    "factor": 100
+   },
+   {
+    "unit": "[in_i]",
+    "factor": 2.54
+   },
+   {
+    "unit": "mm",
+    "factor": 0.1
+   }
+  ],
+  "aliases": [
+   "muac",
+   "arm_circumference"
+  ],
+  "sources": {
+   "nist": {
+    "title": "NIST SP 811 appendix B.8, conversion factors",
+    "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+    "read": "2026-12-24"
+   },
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, BMX",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BMX.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.birth_weight": {
+  "id": "human.birth_weight",
+  "title": "Weight at birth",
+  "unit": "g",
+  "population": "Live births at any gestational age.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A physical amount cannot be negative."
+   },
+   "above": {
+    "limit": 11000,
+    "basis": "record",
+    "extreme": 9980,
+    "why": "Above the heaviest birth on record.",
+    "source": "birth"
+   }
+  },
+  "rare": null,
+  "also_seen_in": [
+   {
+    "unit": "kg",
+    "factor": 1000
+   },
+   {
+    "unit": "[lb_av]",
+    "factor": 453.59237
+   }
+  ],
+  "aliases": [
+   "birth_weight",
+   "birthweight",
+   "bw"
+  ],
+  "sources": {
+   "birth": {
+    "title": "Guinness World Records, heaviest birth",
+    "url": "https://www.guinnessworldrecords.com/world-records/heaviest-birth",
+    "read": "2026-12-24"
+   },
+   "nist": {
+    "title": "NIST SP 811 appendix B.8, conversion factors",
+    "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.blood.albumin": {
+  "id": "human.blood.albumin",
+  "title": "Albumin, serum",
+  "unit": "g/dL",
+  "population": "Adults aged 20 and over, any health status.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A concentration cannot be negative."
+   },
+   "above": null
+  },
+  "rare": {
+   "below": 3.0,
+   "above": 4.9,
+   "central": 99,
+   "n": 7883,
+   "source": "nhanes"
+  },
+  "also_seen_in": [
+   {
+    "unit": "g/L",
+    "factor": 0.1
+   }
+  ],
+  "aliases": [
+   "albumin",
+   "alb"
+  ],
+  "sources": {
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, BIOPRO",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BIOPRO.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.blood.alkaline_phosphatase": {
+  "id": "human.blood.alkaline_phosphatase",
+  "title": "Alkaline phosphatase, serum",
+  "unit": "U/L",
+  "population": "Adults aged 20 and over, any health status.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "An activity cannot be negative."
+   },
+   "above": null
+  },
+  "rare": {
+   "below": 31.0,
+   "above": 177.9,
+   "central": 99,
+   "n": 7880,
+   "source": "nhanes"
+  },
+  "also_seen_in": [
+   {
+    "unit": "ukat/L",
+    "factor": 60
+   }
+  ],
+  "aliases": [
+   "alp",
+   "alk_phos",
+   "alkaline_phosphatase"
+  ],
+  "sources": {
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, BIOPRO",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BIOPRO.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.blood.alt": {
+  "id": "human.blood.alt",
+  "title": "Alanine aminotransferase, serum",
+  "unit": "U/L",
+  "population": "Adults aged 20 and over, any health status.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "An activity cannot be negative."
+   },
+   "above": null
+  },
+  "rare": {
+   "below": 6.0,
+   "above": 118.3,
+   "central": 99,
+   "n": 7880,
+   "source": "nhanes"
+  },
+  "also_seen_in": [
+   {
+    "unit": "ukat/L",
+    "factor": 60
+   }
+  ],
+  "aliases": [
+   "alt",
+   "sgpt"
+  ],
+  "sources": {
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, BIOPRO",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BIOPRO.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.blood.ast": {
+  "id": "human.blood.ast",
+  "title": "Aspartate aminotransferase, serum",
+  "unit": "U/L",
+  "population": "Adults aged 20 and over, any health status.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "An activity cannot be negative."
+   },
+   "above": null
+  },
+  "rare": {
+   "below": 10.0,
+   "above": 96.09,
+   "central": 99,
+   "n": 7849,
+   "source": "nhanes"
+  },
+  "also_seen_in": [
+   {
+    "unit": "ukat/L",
+    "factor": 60
+   }
+  ],
+  "aliases": [
+   "ast",
+   "sgot"
+  ],
+  "sources": {
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, BIOPRO",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BIOPRO.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.blood.bicarbonate": {
+  "id": "human.blood.bicarbonate",
+  "title": "Bicarbonate, serum",
+  "unit": "mmol/L",
+  "population": "Adults aged 20 and over, any health status.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A concentration cannot be negative."
+   },
+   "above": {
+    "limit": 150,
+    "basis": "documented",
+    "extreme": 72.7,
+    "why": "Twice a level reported in extreme alkalosis.",
+    "source": "hco3"
+   }
+  },
+  "rare": {
+   "below": 19.0,
+   "above": 32.0,
+   "central": 99,
+   "n": 7880,
+   "source": "nhanes"
+  },
+  "aliases": [
+   "bicarbonate",
+   "hco3",
+   "co2_total"
+  ],
+  "sources": {
+   "hco3": {
+    "title": "Extreme metabolic alkalosis caused by temporary jejunostomy",
+    "url": "https://doi.org/10.3390/diagnostics16030443",
+    "read": "2026-12-24"
+   },
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, BIOPRO",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BIOPRO.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.blood.bilirubin.total": {
+  "id": "human.blood.bilirubin.total",
+  "title": "Bilirubin, total, serum",
+  "unit": "mg/dL",
+  "population": "Adults aged 20 and over, any health status.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A concentration cannot be negative."
+   },
+   "above": {
+    "limit": 150,
+    "basis": "documented",
+    "extreme": 70.47,
+    "why": "Twice a level reported after surgery.",
+    "source": "bili"
+   }
+  },
+  "rare": {
+   "below": 0.1,
+   "above": 1.8,
+   "central": 99,
+   "n": 7882,
+   "source": "nhanes"
+  },
+  "also_seen_in": [
+   {
+    "unit": "umol/L",
+    "factor": 0.05846585594013096
+   }
+  ],
+  "aliases": [
+   "bilirubin",
+   "total_bilirubin",
+   "tbil"
+  ],
+  "sources": {
+   "bili": {
+    "title": "Post-operative severe hyperbilirubinemia, a case report",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35383780/",
+    "read": "2026-12-24"
+   },
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, BIOPRO",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BIOPRO.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.blood.calcium": {
+  "id": "human.blood.calcium",
+  "title": "Calcium, total, serum",
+  "unit": "mg/dL",
+  "population": "Adults aged 20 and over, any health status.",
+  "impossible": {
+   "below": {
+    "limit": 1.1,
+    "basis": "documented",
+    "extreme": 2.24,
+    "why": "Half of 0.56 mmol/L, measured in a child after a phosphate enema.",
+    "source": "phos"
+   },
+   "above": {
+    "limit": 75,
+    "basis": "documented",
+    "extreme": 36.8,
+    "why": "Twice the level reported in a newborn.",
+    "source": "ca_hi"
+   }
+  },
+  "rare": {
+   "below": 8.4,
+   "above": 10.38,
+   "central": 99,
+   "n": 7880,
+   "source": "nhanes"
+  },
+  "also_seen_in": [
+   {
+    "unit": "mmol/L",
+    "factor": 4.0078
+   }
+  ],
+  "aliases": [
+   "calcium",
+   "ca",
+   "serum_calcium"
+  ],
+  "sources": {
+   "phos": {
+    "title": "Enema-induced severe hyperphosphatemia in children",
+    "url": "https://doi.org/10.1007/s00431-008-0705-2",
+    "read": "2026-12-24"
+   },
+   "ca_hi": {
+    "title": "Neonatal severe hyperparathyroidism caused by homozygous mutation in CASR",
+    "url": "https://doi.org/10.1016/j.ejmg.2016.02.001",
+    "read": "2026-12-24"
+   },
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, BIOPRO",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BIOPRO.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.blood.chloride": {
+  "id": "human.blood.chloride",
+  "title": "Chloride, serum",
+  "unit": "mmol/L",
+  "population": "Adults aged 20 and over, any health status.",
+  "impossible": {
+   "below": {
+    "limit": 20,
+    "basis": "documented",
+    "extreme": 44,
+    "why": "Less than half of a reported 44.",
+    "source": "cl"
+   },
+   "above": null
+  },
+  "rare": {
+   "below": 92.0,
+   "above": 108.0,
+   "central": 99,
+   "n": 7883,
+   "source": "nhanes"
+  },
+  "aliases": [
+   "chloride",
+   "cl"
+  ],
+  "sources": {
+   "cl": {
+    "title": "Cardiac arrest in chronic metabolic alkalosis due to sodium bicarbonate abuse",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19469119/",
+    "read": "2026-12-24"
+   },
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, BIOPRO",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BIOPRO.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.blood.cholesterol.hdl": {
+  "id": "human.blood.cholesterol.hdl",
+  "title": "HDL cholesterol, serum",
+  "unit": "mg/dL",
+  "population": "Adults aged 20 and over, any health status.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A concentration cannot be negative."
+   },
+   "above": null
+  },
+  "rare": {
+   "below": 26.0,
+   "above": 111.9,
+   "central": 99,
+   "n": 7921,
+   "source": "nhanes"
+  },
+  "also_seen_in": [
+   {
+    "unit": "mmol/L",
+    "factor": 38.665
+   }
+  ],
+  "aliases": [
+   "hdl",
+   "hdl_c"
+  ],
+  "sources": {
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, HDL",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_HDL.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.blood.cholesterol.ldl": {
+  "id": "human.blood.cholesterol.ldl",
+  "title": "LDL cholesterol, calculated",
+  "unit": "mg/dL",
+  "population": "Adults aged 20 and over, any health status.",
+  "impossible": {
+   "below": null,
+   "above": null
+  },
+  "rare": {
+   "below": 32.78,
+   "above": 219.0,
+   "central": 99,
+   "n": 3902,
+   "source": "nhanes"
+  },
+  "also_seen_in": [
+   {
+    "unit": "mmol/L",
+    "factor": 38.665
+   }
+  ],
+  "aliases": [
+   "ldl",
+   "ldl_c"
+  ],
+  "note": "The Friedewald formula can return a negative number, so there is no lower limit.",
+  "sources": {
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, TRIGLY",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_TRIGLY.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.blood.cholesterol.total": {
+  "id": "human.blood.cholesterol.total",
+  "title": "Cholesterol, total, serum",
+  "unit": "mg/dL",
+  "population": "Adults aged 20 and over, any health status.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A concentration cannot be negative."
+   },
+   "above": {
+    "limit": 3500,
+    "basis": "documented",
+    "extreme": 1730,
+    "why": "Twice a level reported with lipoprotein X.",
+    "source": "chol"
+   }
+  },
+  "rare": {
+   "below": 97.51,
+   "above": 319.7,
+   "central": 99,
+   "n": 7921,
+   "source": "nhanes"
+  },
+  "also_seen_in": [
+   {
+    "unit": "mmol/L",
+    "factor": 38.665
+   }
+  ],
+  "aliases": [
+   "cholesterol",
+   "total_cholesterol",
+   "chol",
+   "tc"
+  ],
+  "sources": {
+   "chol": {
+    "title": "Unusual and extremely severe lipoprotein X-mediated hypercholesterolemia",
+    "url": "https://doi.org/10.3389/fped.2022.969081",
+    "read": "2026-12-24"
+   },
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, TCHOL",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_TCHOL.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.blood.creatinine": {
+  "id": "human.blood.creatinine",
+  "title": "Creatinine, serum",
+  "unit": "mg/dL",
+  "population": "Adults aged 20 and over, any health status.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A concentration cannot be negative."
+   },
+   "above": {
+    "limit": 150,
+    "basis": "documented",
+    "extreme": 37,
+    "why": "Four times a level reported in a walking patient.",
+    "source": "creat"
+   }
+  },
+  "rare": {
+   "below": 0.43,
+   "above": 2.0,
+   "central": 99,
+   "n": 7882,
+   "source": "nhanes"
+  },
+  "also_seen_in": [
+   {
+    "unit": "umol/L",
+    "factor": 0.011309658448314861
+   }
+  ],
+  "aliases": [
+   "creatinine",
+   "creat",
+   "scr",
+   "kreatinin"
+  ],
+  "sources": {
+   "creat": {
+    "title": "Extraordinary creatinine level, a case report",
+    "url": "https://doi.org/10.7759/cureus.9076",
+    "read": "2026-12-24"
+   },
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, BIOPRO",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BIOPRO.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.blood.crp": {
+  "id": "human.blood.crp",
+  "title": "C-reactive protein, high sensitivity",
+  "unit": "mg/L",
+  "population": "Adults aged 20 and over, any health status.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A concentration cannot be negative."
+   },
+   "above": null
+  },
+  "rare": {
+   "below": 0.11,
+   "above": 44.98,
+   "central": 99,
+   "n": 7864,
+   "source": "nhanes"
+  },
+  "also_seen_in": [
+   {
+    "unit": "mg/dL",
+    "factor": 10
+   }
+  ],
+  "aliases": [
+   "crp",
+   "hscrp",
+   "hs_crp"
+  ],
+  "sources": {
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, HSCRP",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_HSCRP.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.blood.erythrocytes": {
+  "id": "human.blood.erythrocytes",
+  "title": "Red blood cell count",
+  "unit": "10*6/uL",
+  "population": "Adults aged 20 and over, any health status.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A concentration cannot be negative."
+   },
+   "above": {
+    "limit": 24,
+    "basis": "documented",
+    "extreme": 11.65,
+    "why": "Twice a count reported in extreme erythrocytosis.",
+    "source": "hgb"
+   }
+  },
+  "rare": {
+   "below": 3.45,
+   "above": 6.08,
+   "central": 99,
+   "n": 8125,
+   "source": "nhanes"
+  },
+  "also_seen_in": [
+   {
+    "unit": "/uL",
+    "factor": 1e-06
+   }
+  ],
+  "aliases": [
+   "rbc",
+   "erythrocytes",
+   "red_cells"
+  ],
+  "sources": {
+   "hgb": {
+    "title": "Iron deficiency in a patient with extreme erythrocytosis",
+    "url": "https://doi.org/10.1016/j.ijcard.2006.07.222",
+    "read": "2026-12-24"
+   },
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, CBC",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_CBC.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.blood.ferritin": {
+  "id": "human.blood.ferritin",
+  "title": "Ferritin, serum",
+  "unit": "ng/mL",
+  "population": "Adults aged 20 and over, any health status.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A concentration cannot be negative."
+   },
+   "above": null
+  },
+  "rare": {
+   "below": 4.907,
+   "above": 956.6,
+   "central": 99,
+   "n": 7978,
+   "source": "nhanes"
+  },
+  "aliases": [
+   "ferritin"
+  ],
+  "sources": {
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, FERTIN",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_FERTIN.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.blood.glucose.fasting": {
+  "id": "human.blood.glucose.fasting",
+  "title": "Glucose, plasma, fasting",
+  "unit": "mg/dL",
+  "population": "Adults aged 20 and over, any health status.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A concentration cannot be negative."
+   },
+   "above": {
+    "limit": 4800,
+    "basis": "documented",
+    "extreme": 2375,
+    "why": "Twice a level reported in hyperosmolar crisis.",
+    "source": "glu"
+   }
+  },
+  "rare": {
+   "below": 75.0,
+   "above": 339.2,
+   "central": 99,
+   "n": 4004,
+   "source": "nhanes"
+  },
+  "also_seen_in": [
+   {
+    "unit": "mmol/L",
+    "factor": 18.0156
+   }
+  ],
+  "aliases": [
+   "fasting_glucose",
+   "fpg",
+   "gdp_puasa"
+  ],
+  "sources": {
+   "glu": {
+    "title": "Severe hyperglycemia in hyperosmolar hyperglycemic state",
+    "url": "https://doi.org/10.1016/j.aed.2025.11.013",
+    "read": "2026-12-24"
+   },
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, GLU",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_GLU.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.blood.glucose.random": {
+  "id": "human.blood.glucose.random",
+  "title": "Glucose, serum, any time of day",
+  "unit": "mg/dL",
+  "population": "Adults aged 20 and over, any health status.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A concentration cannot be negative."
+   },
+   "above": {
+    "limit": 4800,
+    "basis": "documented",
+    "extreme": 2375,
+    "why": "Twice a level reported in hyperosmolar crisis.",
+    "source": "glu"
+   }
+  },
+  "rare": {
+   "below": 65.0,
+   "above": 297.9,
+   "central": 99,
+   "n": 7880,
+   "source": "nhanes"
+  },
+  "also_seen_in": [
+   {
+    "unit": "mmol/L",
+    "factor": 18.0156
+   }
+  ],
+  "aliases": [
+   "glucose",
+   "blood_glucose",
+   "gds",
+   "sugar"
+  ],
+  "sources": {
+   "glu": {
+    "title": "Severe hyperglycemia in hyperosmolar hyperglycemic state",
+    "url": "https://doi.org/10.1016/j.aed.2025.11.013",
+    "read": "2026-12-24"
+   },
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, BIOPRO",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BIOPRO.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.blood.hba1c": {
+  "id": "human.blood.hba1c",
+  "title": "Glycated haemoglobin, NGSP",
+  "unit": "%",
+  "population": "Adults aged 20 and over, any health status.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A concentration cannot be negative."
+   },
+   "above": {
+    "limit": 100,
+    "basis": "definition",
+    "why": "A share of the whole cannot exceed 100 percent."
+   }
+  },
+  "rare": {
+   "below": 4.3,
+   "above": 11.3,
+   "central": 99,
+   "n": 8081,
+   "source": "nhanes"
+  },
+  "also_seen_in": [
+   {
+    "unit": "mmol/mol",
+    "factor": 0.09148,
+    "offset": 2.152
+   }
+  ],
+  "aliases": [
+   "hba1c",
+   "a1c",
+   "glycated_hemoglobin"
+  ],
+  "sources": {
+   "ngsp": {
+    "title": "NGSP, IFCC standardization of HbA1c",
+    "url": "https://ngsp.org/ifccngsp.asp",
+    "read": "2026-12-24"
+   },
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, GHB",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_GHB.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.blood.hematocrit": {
+  "id": "human.blood.hematocrit",
+  "title": "Haematocrit",
+  "unit": "%",
+  "population": "Adults aged 20 and over, any health status.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A share cannot be negative."
+   },
+   "above": {
+    "limit": 100,
+    "basis": "definition",
+    "why": "A share of the whole cannot exceed 100 percent."
+   }
+  },
+  "rare": {
+   "below": 28.8,
+   "above": 51.8,
+   "central": 99,
+   "n": 8125,
+   "source": "nhanes"
+  },
+  "also_seen_in": [
+   {
+    "unit": "L/L",
+    "factor": 100
+   }
+  ],
+  "aliases": [
+   "hematocrit",
+   "haematocrit",
+   "hct"
+  ],
+  "sources": {
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, CBC",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_CBC.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.blood.hemoglobin": {
+  "id": "human.blood.hemoglobin",
+  "title": "Haemoglobin",
+  "unit": "g/dL",
+  "population": "Adults aged 20 and over, any health status.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A concentration cannot be negative."
+   },
+   "above": {
+    "limit": 52,
+    "basis": "documented",
+    "extreme": 25.7,
+    "why": "Twice a level reported in extreme erythrocytosis.",
+    "source": "hgb"
+   }
+  },
+  "rare": {
+   "below": 9.0,
+   "above": 17.6,
+   "central": 99,
+   "n": 8125,
+   "source": "nhanes"
+  },
+  "also_seen_in": [
+   {
+    "unit": "g/L",
+    "factor": 0.1
+   },
+   {
+    "unit": "mmol/L",
+    "factor": 1.6114
+   }
+  ],
+  "aliases": [
+   "hemoglobin",
+   "haemoglobin",
+   "hgb",
+   "hb"
+  ],
+  "sources": {
+   "hgb": {
+    "title": "Iron deficiency in a patient with extreme erythrocytosis",
+    "url": "https://doi.org/10.1016/j.ijcard.2006.07.222",
+    "read": "2026-12-24"
+   },
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, CBC",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_CBC.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.blood.leukocytes": {
+  "id": "human.blood.leukocytes",
+  "title": "White blood cell count",
+  "unit": "10*3/uL",
+  "population": "Adults aged 20 and over, any health status.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A concentration cannot be negative."
+   },
+   "above": {
+    "limit": 2600,
+    "basis": "documented",
+    "extreme": 1262,
+    "why": "Twice a count reported in leukaemia.",
+    "source": "wbc"
+   }
+  },
+  "rare": {
+   "below": 3.2,
+   "above": 14.5,
+   "central": 99,
+   "n": 8125,
+   "source": "nhanes"
+  },
+  "also_seen_in": [
+   {
+    "unit": "/uL",
+    "factor": 0.001
+   }
+  ],
+  "aliases": [
+   "wbc",
+   "leukocytes",
+   "white_cells",
+   "leukosit"
+  ],
+  "sources": {
+   "wbc": {
+    "title": "Therapeutic leukocytapheresis for leukostasis in chronic lymphocytic leukemia",
+    "url": "https://doi.org/10.1002/jca.22082",
+    "read": "2026-12-24"
+   },
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, CBC",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_CBC.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.blood.mcv": {
+  "id": "human.blood.mcv",
+  "title": "Mean corpuscular volume",
+  "unit": "fL",
+  "population": "Adults aged 20 and over, any health status.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A physical amount cannot be negative."
+   },
+   "above": null
+  },
+  "rare": {
+   "below": 65.95,
+   "above": 102.3,
+   "central": 99,
+   "n": 8125,
+   "source": "nhanes"
+  },
+  "aliases": [
+   "mcv"
+  ],
+  "sources": {
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, CBC",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_CBC.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.blood.ph": {
+  "id": "human.blood.ph",
+  "title": "Arterial blood pH",
+  "unit": "[pH]",
+  "population": "People of any age, arterial sample.",
+  "impossible": {
+   "below": {
+    "limit": 6.2,
+    "basis": "documented",
+    "extreme": 6.54,
+    "why": "Just over twice the acidity of a patient who survived.",
+    "source": "ph_lo",
+    "margin": "The scale is logarithmic, so doubling the hydrogen ion concentration moves it by 0.3."
+   },
+   "above": {
+    "limit": 8.2,
+    "basis": "documented",
+    "extreme": 7.81,
+    "why": "Less than half the acidity of a reported patient.",
+    "source": "ph_hi",
+    "margin": "The scale is logarithmic, so halving the hydrogen ion concentration moves it by 0.3."
+   }
+  },
+  "rare": null,
+  "aliases": [
+   "ph",
+   "blood_ph",
+   "arterial_ph"
+  ],
+  "note": "No rare band is given because none of the sources read so far reports its percentiles.",
+  "sources": {
+   "ph_lo": {
+    "title": "Survival after cardiac arrest and severe acidosis (pH 6.54)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9201536/",
+    "read": "2026-12-24"
+   },
+   "ph_hi": {
+    "title": "Extreme alkalaemia with mixed alkalosis",
+    "url": "https://doi.org/10.1136/bcr-2022-251421",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.blood.phosphate": {
+  "id": "human.blood.phosphate",
+  "title": "Phosphorus, inorganic, serum",
+  "unit": "mg/dL",
+  "population": "Adults aged 20 and over, any health status.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A concentration cannot be negative."
+   },
+   "above": {
+    "limit": 110,
+    "basis": "documented",
+    "extreme": 54.98,
+    "why": "Twice 17.75 mmol/L, measured in a child after a phosphate enema.",
+    "source": "phos"
+   }
+  },
+  "rare": {
+   "below": 2.3,
+   "above": 5.1,
+   "central": 99,
+   "n": 7880,
+   "source": "nhanes"
+  },
+  "also_seen_in": [
+   {
+    "unit": "mmol/L",
+    "factor": 3.09738
+   }
+  ],
+  "aliases": [
+   "phosphate",
+   "phosphorus",
+   "phos"
+  ],
+  "sources": {
+   "phos": {
+    "title": "Enema-induced severe hyperphosphatemia in children",
+    "url": "https://doi.org/10.1007/s00431-008-0705-2",
+    "read": "2026-12-24"
+   },
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, BIOPRO",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BIOPRO.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.blood.platelets": {
+  "id": "human.blood.platelets",
+  "title": "Platelet count",
+  "unit": "10*3/uL",
+  "population": "Adults aged 20 and over, any health status.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A concentration cannot be negative."
+   },
+   "above": {
+    "limit": 10000,
+    "basis": "documented",
+    "extreme": 4000,
+    "why": "More than twice a count of over four million per microlitre.",
+    "source": "plt"
+   }
+  },
+  "rare": {
+   "below": 111.0,
+   "above": 466.9,
+   "central": 99,
+   "n": 8125,
+   "source": "nhanes"
+  },
+  "also_seen_in": [
+   {
+    "unit": "/uL",
+    "factor": 0.001
+   }
+  ],
+  "aliases": [
+   "platelets",
+   "plt",
+   "trombosit"
+  ],
+  "sources": {
+   "plt": {
+    "title": "Benign familial thrombocytosis",
+    "url": "https://doi.org/10.1002/ajh.2830370211",
+    "read": "2026-12-24"
+   },
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, CBC",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_CBC.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.blood.potassium": {
+  "id": "human.blood.potassium",
+  "title": "Potassium, serum",
+  "unit": "mmol/L",
+  "population": "Adults aged 20 and over, any health status.",
+  "impossible": {
+   "below": {
+    "limit": 0.5,
+    "basis": "documented",
+    "extreme": 1.1,
+    "why": "Less than half of a reported 1.1.",
+    "source": "k_lo"
+   },
+   "above": {
+    "limit": 21,
+    "basis": "documented",
+    "extreme": 10.2,
+    "why": "Twice a level that a patient walked in with.",
+    "source": "k_hi"
+   }
+  },
+  "rare": {
+   "below": 3.2,
+   "above": 5.2,
+   "central": 99,
+   "n": 7875,
+   "source": "nhanes"
+  },
+  "aliases": [
+   "potassium",
+   "k",
+   "serum_potassium",
+   "kalium"
+  ],
+  "note": "Haemolysed samples can read high without being impossible.",
+  "sources": {
+   "k_lo": {
+    "title": "Furosemide-induced severe hypokalemia with rhabdomyolysis",
+    "url": "https://doi.org/10.1186/1472-6874-13-30",
+    "read": "2026-12-24"
+   },
+   "k_hi": {
+    "title": "Surprising hyperkalemia of 10.2 mmol/L in a patient with hyperglycemia",
+    "url": "https://doi.org/10.1159/000512590",
+    "read": "2026-12-24"
+   },
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, BIOPRO",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BIOPRO.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.blood.protein.total": {
+  "id": "human.blood.protein.total",
+  "title": "Total protein, serum",
+  "unit": "g/dL",
+  "population": "Adults aged 20 and over, any health status.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A concentration cannot be negative."
+   },
+   "above": null
+  },
+  "rare": {
+   "below": 5.9,
+   "above": 8.3,
+   "central": 99,
+   "n": 7880,
+   "source": "nhanes"
+  },
+  "also_seen_in": [
+   {
+    "unit": "g/L",
+    "factor": 0.1
+   }
+  ],
+  "aliases": [
+   "total_protein",
+   "protein"
+  ],
+  "sources": {
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, BIOPRO",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BIOPRO.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.blood.sodium": {
+  "id": "human.blood.sodium",
+  "title": "Sodium, serum",
+  "unit": "mmol/L",
+  "population": "Adults aged 20 and over, any health status.",
+  "impossible": {
+   "below": {
+    "limit": 45,
+    "basis": "documented",
+    "extreme": 98,
+    "why": "Less than half of a value called the lowest in the literature.",
+    "source": "na_lo"
+   },
+   "above": {
+    "limit": 420,
+    "basis": "documented",
+    "extreme": 209,
+    "why": "Twice the level measured after a fatal salt ingestion.",
+    "source": "na_hi"
+   }
+  },
+  "rare": {
+   "below": 132.2,
+   "above": 147.0,
+   "central": 99,
+   "n": 7883,
+   "source": "nhanes"
+  },
+  "aliases": [
+   "sodium",
+   "na",
+   "serum_sodium",
+   "natrium"
+  ],
+  "sources": {
+   "na_lo": {
+    "title": "Therapeutic approach to the management of severe asymptomatic hyponatremia",
+    "url": "https://doi.org/10.1155/2017/1371804",
+    "read": "2026-12-24"
+   },
+   "na_hi": {
+    "title": "Fatal hypernatremia from exogenous salt intake",
+    "url": "https://doi.org/10.1016/s0025-6196(12)62194-6",
+    "read": "2026-12-24"
+   },
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, BIOPRO",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BIOPRO.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.blood.triglycerides": {
+  "id": "human.blood.triglycerides",
+  "title": "Triglycerides, fasting, serum",
+  "unit": "mg/dL",
+  "population": "Adults aged 20 and over, any health status.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A concentration cannot be negative."
+   },
+   "above": {
+    "limit": 40000,
+    "basis": "documented",
+    "extreme": 7157,
+    "why": "More than five times a level reported in one patient, since higher ones have probably gone unread by us.",
+    "source": "tg"
+   }
+  },
+  "rare": {
+   "below": 23.0,
+   "above": 509.2,
+   "central": 99,
+   "n": 3934,
+   "source": "nhanes"
+  },
+  "also_seen_in": [
+   {
+    "unit": "mmol/L",
+    "factor": 88.574
+   }
+  ],
+  "aliases": [
+   "triglycerides",
+   "tg",
+   "trig"
+  ],
+  "sources": {
+   "tg": {
+    "title": "Severe hypertriglyceridemia presenting as eruptive xanthomatosis",
+    "url": "https://doi.org/10.4103/jfmpc.jfmpc_270_17",
+    "read": "2026-12-24"
+   },
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, TRIGLY",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_TRIGLY.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.blood.urea_nitrogen": {
+  "id": "human.blood.urea_nitrogen",
+  "title": "Urea nitrogen, serum",
+  "unit": "mg/dL",
+  "population": "Adults aged 20 and over, any health status.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A concentration cannot be negative."
+   },
+   "above": null
+  },
+  "rare": {
+   "below": 5.0,
+   "above": 39.0,
+   "central": 99,
+   "n": 7880,
+   "source": "nhanes"
+  },
+  "also_seen_in": [
+   {
+    "unit": "mmol/L",
+    "factor": 2.8014
+   }
+  ],
+  "aliases": [
+   "bun",
+   "urea_nitrogen"
+  ],
+  "sources": {
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, BIOPRO",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BIOPRO.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.blood.uric_acid": {
+  "id": "human.blood.uric_acid",
+  "title": "Uric acid, serum",
+  "unit": "mg/dL",
+  "population": "Adults aged 20 and over, any health status.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A concentration cannot be negative."
+   },
+   "above": null
+  },
+  "rare": {
+   "below": 2.2,
+   "above": 9.7,
+   "central": 99,
+   "n": 7880,
+   "source": "nhanes"
+  },
+  "also_seen_in": [
+   {
+    "unit": "umol/L",
+    "factor": 0.01681096074640666
+   }
+  ],
+  "aliases": [
+   "uric_acid",
+   "urate"
+  ],
+  "sources": {
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, BIOPRO",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BIOPRO.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.blood_pressure.diastolic": {
+  "id": "human.blood_pressure.diastolic",
+  "title": "Diastolic arterial pressure, adult",
+  "unit": "mm[Hg]",
+  "population": "Adults aged 20 and over, any health status.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A physical amount cannot be negative."
+   },
+   "above": {
+    "limit": 385,
+    "basis": "record",
+    "extreme": 350,
+    "why": "Above the peak measured inside an artery during a maximal leg press.",
+    "source": "lift"
+   }
+  },
+  "rare": {
+   "below": 48.0,
+   "above": 109.0,
+   "central": 99,
+   "n": 7648,
+   "source": "nhanes"
+  },
+  "also_seen_in": [
+   {
+    "unit": "kPa",
+    "factor": 7.50062
+   }
+  ],
+  "aliases": [
+   "dbp",
+   "diastolic",
+   "diastolic_bp",
+   "diabp"
+  ],
+  "note": "The rare band describes seated cuff readings.",
+  "sources": {
+   "lift": {
+    "title": "Arterial blood pressure response to heavy resistance exercise",
+    "url": "https://doi.org/10.1152/jappl.1985.58.3.785",
+    "read": "2026-12-24"
+   },
+   "nist": {
+    "title": "NIST SP 811 appendix B.8, conversion factors",
+    "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+    "read": "2026-12-24"
+   },
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, BPXO",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BPXO.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.blood_pressure.systolic": {
+  "id": "human.blood_pressure.systolic",
+  "title": "Systolic arterial pressure, adult",
+  "unit": "mm[Hg]",
+  "population": "Adults aged 20 and over, any health status.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A physical amount cannot be negative."
+   },
+   "above": {
+    "limit": 530,
+    "basis": "record",
+    "extreme": 480,
+    "why": "Above the peak measured inside an artery during a maximal leg press.",
+    "source": "lift"
+   }
+  },
+  "rare": {
+   "below": 88.0,
+   "above": 186.0,
+   "central": 99,
+   "n": 7648,
+   "source": "nhanes"
+  },
+  "also_seen_in": [
+   {
+    "unit": "kPa",
+    "factor": 7.50062
+   }
+  ],
+  "aliases": [
+   "sbp",
+   "systolic",
+   "systolic_bp",
+   "sysbp"
+  ],
+  "note": "The rare band describes seated cuff readings.",
+  "sources": {
+   "lift": {
+    "title": "Arterial blood pressure response to heavy resistance exercise",
+    "url": "https://doi.org/10.1152/jappl.1985.58.3.785",
+    "read": "2026-12-24"
+   },
+   "nist": {
+    "title": "NIST SP 811 appendix B.8, conversion factors",
+    "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+    "read": "2026-12-24"
+   },
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, BPXO",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BPXO.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.bmi.adult": {
+  "id": "human.bmi.adult",
+  "title": "Body mass index, adult",
+  "unit": "kg/m2",
+  "population": "Adults aged 20 and over, any health status.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A physical amount cannot be negative."
+   },
+   "above": {
+    "limit": 280,
+    "basis": "record",
+    "extreme": 251.1,
+    "why": "Above the highest peak index in the list.",
+    "source": "heavy"
+   }
+  },
+  "rare": {
+   "below": 17.3,
+   "above": 57.35,
+   "central": 99,
+   "n": 8381,
+   "source": "nhanes"
+  },
+  "aliases": [
+   "bmi",
+   "body_mass_index"
+  ],
+  "sources": {
+   "heavy": {
+    "title": "List of heaviest people",
+    "url": "https://en.wikipedia.org/wiki/List_of_heaviest_people",
+    "read": "2026-12-24"
+   },
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, BMX",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BMX.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.bmi.child": {
+  "id": "human.bmi.child",
+  "title": "Body mass index, ages 2 to 19",
+  "unit": "kg/m2",
+  "population": "Children and adolescents aged 2 to 19.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A physical amount cannot be negative."
+   },
+   "above": {
+    "limit": 280,
+    "basis": "record",
+    "extreme": 251.1,
+    "why": "Above the highest peak index in the list.",
+    "source": "heavy"
+   }
+  },
+  "rare": {
+   "below": 13.3,
+   "above": 45.6,
+   "central": 99,
+   "n": 4756,
+   "source": "nhanes"
+  },
+  "aliases": [
+   "child_bmi",
+   "bmi_child"
+  ],
+  "sources": {
+   "heavy": {
+    "title": "List of heaviest people",
+    "url": "https://en.wikipedia.org/wiki/List_of_heaviest_people",
+    "read": "2026-12-24"
+   },
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, BMX",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BMX.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.heart_rate.resting": {
+  "id": "human.heart_rate.resting",
+  "title": "Heart rate at rest, adult",
+  "unit": "/min",
+  "population": "Adults aged 20 and over, any health status.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "Asystole is zero and nothing lies below it."
+   },
+   "above": {
+    "limit": 600,
+    "basis": "documented",
+    "extreme": 300,
+    "why": "Twice a ventricular rate of about 300 seen in a fetus.",
+    "source": "svt"
+   }
+  },
+  "rare": {
+   "below": 44.0,
+   "above": 105.0,
+   "central": 99,
+   "n": 6980,
+   "source": "nhanes"
+  },
+  "also_seen_in": [
+   {
+    "unit": "Hz",
+    "factor": 60
+   }
+  ],
+  "aliases": [
+   "heart_rate",
+   "hr",
+   "pulse",
+   "bpm",
+   "nadi"
+  ],
+  "sources": {
+   "svt": {
+    "title": "Fetal supraventricular tachycardia complicated by hydrops",
+    "url": "https://doi.org/10.7759/cureus.117572",
+    "read": "2026-12-24"
+   },
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, BPXO",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BPXO.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.height.adult": {
+  "id": "human.height.adult",
+  "title": "Standing height, adult",
+  "unit": "cm",
+  "population": "Adults aged 20 and over, any health status.",
+  "impossible": {
+   "below": {
+    "limit": 50,
+    "basis": "record",
+    "extreme": 54.6,
+    "why": "Just below the shortest adult ever verified.",
+    "source": "dangi"
+   },
+   "above": {
+    "limit": 290,
+    "basis": "record",
+    "extreme": 272,
+    "why": "Above the tallest person ever verified.",
+    "source": "tall"
+   }
+  },
+  "rare": {
+   "below": 144.8,
+   "above": 193.0,
+   "central": 99,
+   "n": 8395,
+   "source": "nhanes"
+  },
+  "also_seen_in": [
+   {
+    "unit": "m",
+    "factor": 100
+   },
+   {
+    "unit": "[in_i]",
+    "factor": 2.54
+   },
+   {
+    "unit": "mm",
+    "factor": 0.1
+   }
+  ],
+  "aliases": [
+   "height",
+   "ht",
+   "stature",
+   "height_cm",
+   "tinggi"
+  ],
+  "note": "Children belong under human.height.child. A child in an adult column is reported as rare, not impossible.",
+  "sources": {
+   "dangi": {
+    "title": "Chandra Bahadur Dangi, shortest verified adult",
+    "url": "https://en.wikipedia.org/wiki/Chandra_Bahadur_Dangi",
+    "read": "2026-12-24"
+   },
+   "tall": {
+    "title": "List of tallest people, citing Guinness World Records",
+    "url": "https://en.wikipedia.org/wiki/List_of_tallest_people",
+    "read": "2026-12-24"
+   },
+   "nist": {
+    "title": "NIST SP 811 appendix B.8, conversion factors",
+    "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+    "read": "2026-12-24"
+   },
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, BMX",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BMX.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.height.child": {
+  "id": "human.height.child",
+  "title": "Standing height, ages 2 to 19",
+  "unit": "cm",
+  "population": "Children and adolescents aged 2 to 19.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A length cannot be negative."
+   },
+   "above": {
+    "limit": 290,
+    "basis": "record",
+    "extreme": 272,
+    "why": "Above the tallest person ever verified.",
+    "source": "tall"
+   }
+  },
+  "rare": {
+   "below": 85.42,
+   "above": 189.6,
+   "central": 99,
+   "n": 4762,
+   "source": "nhanes"
+  },
+  "also_seen_in": [
+   {
+    "unit": "m",
+    "factor": 100
+   },
+   {
+    "unit": "[in_i]",
+    "factor": 2.54
+   },
+   {
+    "unit": "mm",
+    "factor": 0.1
+   }
+  ],
+  "aliases": [
+   "child_height",
+   "height_child"
+  ],
+  "sources": {
+   "tall": {
+    "title": "List of tallest people, citing Guinness World Records",
+    "url": "https://en.wikipedia.org/wiki/List_of_tallest_people",
+    "read": "2026-12-24"
+   },
+   "nist": {
+    "title": "NIST SP 811 appendix B.8, conversion factors",
+    "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+    "read": "2026-12-24"
+   },
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, BMX",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BMX.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.hip.adult": {
+  "id": "human.hip.adult",
+  "title": "Hip circumference, adult",
+  "unit": "cm",
+  "population": "Adults aged 20 and over, any health status.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A physical amount cannot be negative."
+   },
+   "above": null
+  },
+  "rare": {
+   "below": 83.0,
+   "above": 159.6,
+   "central": 99,
+   "n": 8067,
+   "source": "nhanes"
+  },
+  "also_seen_in": [
+   {
+    "unit": "m",
+    "factor": 100
+   },
+   {
+    "unit": "[in_i]",
+    "factor": 2.54
+   },
+   {
+    "unit": "mm",
+    "factor": 0.1
+   }
+  ],
+  "aliases": [
+   "hip",
+   "hip_circumference"
+  ],
+  "sources": {
+   "nist": {
+    "title": "NIST SP 811 appendix B.8, conversion factors",
+    "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+    "read": "2026-12-24"
+   },
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, BMX",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BMX.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.respiratory_rate.resting": {
+  "id": "human.respiratory_rate.resting",
+  "title": "Respiratory rate at rest, adult",
+  "unit": "/min",
+  "population": "Healthy adults wearing a sensor during sleep.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A rate cannot be negative."
+   },
+   "above": null
+  },
+  "rare": {
+   "below": 11.8,
+   "above": 19.2,
+   "central": 90,
+   "source": "resp"
+  },
+  "aliases": [
+   "respiratory_rate",
+   "resp_rate",
+   "rr"
+  ],
+  "sources": {
+   "resp": {
+    "title": "Measurement of respiratory rate using wearable devices",
+    "url": "https://doi.org/10.1038/s41746-021-00493-6",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.spo2": {
+  "id": "human.spo2",
+  "title": "Oxygen saturation by pulse oximetry",
+  "unit": "%",
+  "population": "People of any age.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A share cannot be negative."
+   },
+   "above": {
+    "limit": 100,
+    "basis": "definition",
+    "why": "A share of the whole cannot exceed 100 percent."
+   }
+  },
+  "rare": null,
+  "also_seen_in": [
+   {
+    "unit": "1",
+    "factor": 100
+   }
+  ],
+  "aliases": [
+   "spo2",
+   "o2sat",
+   "oxygen_saturation",
+   "sao2"
+  ],
+  "note": "No rare band is given because none of the sources read so far reports its percentiles.",
+  "sources": {},
+  "reviewed": "2026-12-24"
+ },
+ "human.temperature.body": {
+  "id": "human.temperature.body",
+  "title": "Core body temperature",
+  "unit": "Cel",
+  "population": "People of any age.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "documented",
+    "extreme": 4.2,
+    "margin": "Four degrees below a person who lived, and the freezing point of water.",
+    "why": "Below the coldest patient reported to survive induced cooling.",
+    "source": "cold"
+   },
+   "above": {
+    "limit": 50,
+    "basis": "documented",
+    "extreme": 46.5,
+    "margin": "A ratio means nothing on this scale, so the margin is 3.5 degrees.",
+    "why": "Above the hottest patient reported to survive.",
+    "source": "hyper"
+   }
+  },
+  "rare": {
+   "below": 35.3,
+   "above": 37.7,
+   "central": 99,
+   "n": 243506,
+   "source": "temp99"
+  },
+  "also_seen_in": [
+   {
+    "unit": "[degF]",
+    "factor": 0.5555555555555556,
+    "offset": -17.77777777777778
+   },
+   {
+    "unit": "K",
+    "factor": 1,
+    "offset": -273.15
+   }
+  ],
+  "aliases": [
+   "temperature",
+   "temp",
+   "body_temperature",
+   "temp_c",
+   "suhu"
+  ],
+  "sources": {
+   "cold": {
+    "title": "Induced hypothermia to 4.2 °C with neurologically intact survival",
+    "url": "https://doi.org/10.1016/j.wem.2020.02.003",
+    "read": "2026-12-24"
+   },
+   "hyper": {
+    "title": "Hyperthermia, highest survived body temperature",
+    "url": "https://en.wikipedia.org/wiki/Hyperthermia",
+    "read": "2026-12-24"
+   },
+   "nist": {
+    "title": "NIST SP 811 appendix B.8, conversion factors",
+    "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+    "read": "2026-12-24"
+   },
+   "temp99": {
+    "title": "Individual differences in normal body temperature",
+    "url": "https://doi.org/10.1136/bmj.j5468",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.upper_leg_length.adult": {
+  "id": "human.upper_leg_length.adult",
+  "title": "Upper leg length, adult",
+  "unit": "cm",
+  "population": "Adults aged 20 and over, any health status.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A physical amount cannot be negative."
+   },
+   "above": {
+    "limit": 290,
+    "basis": "record",
+    "extreme": 272,
+    "why": "A leg is shorter than the tallest person ever verified.",
+    "source": "tall"
+   }
+  },
+  "rare": {
+   "below": 30.3,
+   "above": 48.9,
+   "central": 99,
+   "n": 8012,
+   "source": "nhanes"
+  },
+  "also_seen_in": [
+   {
+    "unit": "m",
+    "factor": 100
+   },
+   {
+    "unit": "[in_i]",
+    "factor": 2.54
+   },
+   {
+    "unit": "mm",
+    "factor": 0.1
+   }
+  ],
+  "aliases": [
+   "leg_length",
+   "upper_leg_length"
+  ],
+  "sources": {
+   "tall": {
+    "title": "List of tallest people, citing Guinness World Records",
+    "url": "https://en.wikipedia.org/wiki/List_of_tallest_people",
+    "read": "2026-12-24"
+   },
+   "nist": {
+    "title": "NIST SP 811 appendix B.8, conversion factors",
+    "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+    "read": "2026-12-24"
+   },
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, BMX",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BMX.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.waist.adult": {
+  "id": "human.waist.adult",
+  "title": "Waist circumference, adult",
+  "unit": "cm",
+  "population": "Adults aged 20 and over, any health status.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A physical amount cannot be negative."
+   },
+   "above": null
+  },
+  "rare": {
+   "below": 67.45,
+   "above": 153.2,
+   "central": 99,
+   "n": 8055,
+   "source": "nhanes"
+  },
+  "also_seen_in": [
+   {
+    "unit": "m",
+    "factor": 100
+   },
+   {
+    "unit": "[in_i]",
+    "factor": 2.54
+   },
+   {
+    "unit": "mm",
+    "factor": 0.1
+   }
+  ],
+  "aliases": [
+   "waist",
+   "waist_circumference"
+  ],
+  "sources": {
+   "nist": {
+    "title": "NIST SP 811 appendix B.8, conversion factors",
+    "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+    "read": "2026-12-24"
+   },
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, BMX",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BMX.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.weight.adult": {
+  "id": "human.weight.adult",
+  "title": "Body weight, adult",
+  "unit": "kg",
+  "population": "Adults aged 20 and over, any health status.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A physical amount cannot be negative."
+   },
+   "above": {
+    "limit": 700,
+    "basis": "record",
+    "extreme": 635,
+    "why": "Above the heaviest person on record.",
+    "source": "heavy"
+   }
+  },
+  "rare": {
+   "below": 44.42,
+   "above": 167.6,
+   "central": 99,
+   "n": 8402,
+   "source": "nhanes"
+  },
+  "also_seen_in": [
+   {
+    "unit": "[lb_av]",
+    "factor": 0.45359237
+   },
+   {
+    "unit": "g",
+    "factor": 0.001
+   }
+  ],
+  "aliases": [
+   "weight",
+   "wt",
+   "body_weight",
+   "weight_kg",
+   "mass",
+   "berat"
+  ],
+  "note": "Pounds and kilograms overlap, so a column in pounds is only noticed when most of it looks heavy.",
+  "sources": {
+   "heavy": {
+    "title": "List of heaviest people",
+    "url": "https://en.wikipedia.org/wiki/List_of_heaviest_people",
+    "read": "2026-12-24"
+   },
+   "nist": {
+    "title": "NIST SP 811 appendix B.8, conversion factors",
+    "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+    "read": "2026-12-24"
+   },
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, BMX",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BMX.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "human.weight.child": {
+  "id": "human.weight.child",
+  "title": "Body weight, ages 2 to 19",
+  "unit": "kg",
+  "population": "Children and adolescents aged 2 to 19.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A physical amount cannot be negative."
+   },
+   "above": {
+    "limit": 700,
+    "basis": "record",
+    "extreme": 635,
+    "why": "Above the heaviest person on record.",
+    "source": "heavy"
+   }
+  },
+  "rare": {
+   "below": 11.3,
+   "above": 126.6,
+   "central": 99,
+   "n": 4795,
+   "source": "nhanes"
+  },
+  "also_seen_in": [
+   {
+    "unit": "[lb_av]",
+    "factor": 0.45359237
+   },
+   {
+    "unit": "g",
+    "factor": 0.001
+   }
+  ],
+  "aliases": [
+   "child_weight",
+   "weight_child"
+  ],
+  "sources": {
+   "heavy": {
+    "title": "List of heaviest people",
+    "url": "https://en.wikipedia.org/wiki/List_of_heaviest_people",
+    "read": "2026-12-24"
+   },
+   "nist": {
+    "title": "NIST SP 811 appendix B.8, conversion factors",
+    "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+    "read": "2026-12-24"
+   },
+   "nhanes": {
+    "title": "NHANES 2017 to March 2020, BMX",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BMX.htm",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "population.fertility_rate": {
+  "id": "population.fertility_rate",
+  "title": "Total fertility rate of a country",
+  "unit": "{births}/{woman}",
+  "population": "Country years from 1990 to 2023 in the World Bank indicators.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A count cannot be negative."
+   },
+   "above": null
+  },
+  "rare": {
+   "below": 0.9758,
+   "above": 7.641,
+   "central": 99,
+   "n": 7378,
+   "source": "worldbank"
+  },
+  "aliases": [
+   "fertility_rate",
+   "tfr",
+   "fertility"
+  ],
+  "sources": {
+   "worldbank": {
+    "title": "World Bank indicator SP.DYN.TFRT.IN",
+    "url": "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "population.infant_mortality": {
+  "id": "population.infant_mortality",
+  "title": "Infant deaths per 1,000 live births",
+  "unit": "/1000",
+  "population": "Country years from 1990 to 2023 in the World Bank indicators.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A count cannot be negative."
+   },
+   "above": {
+    "limit": 1000,
+    "basis": "definition",
+    "why": "Every infant."
+   }
+  },
+  "rare": {
+   "below": 1.9,
+   "above": 145.3,
+   "central": 99,
+   "n": 6664,
+   "source": "worldbank"
+  },
+  "also_seen_in": [
+   {
+    "unit": "%",
+    "factor": 10
+   }
+  ],
+  "aliases": [
+   "infant_mortality",
+   "imr"
+  ],
+  "sources": {
+   "worldbank": {
+    "title": "World Bank indicator SP.DYN.IMRT.IN",
+    "url": "https://data.worldbank.org/indicator/SP.DYN.IMRT.IN",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "population.life_expectancy": {
+  "id": "population.life_expectancy",
+  "title": "Life expectancy at birth of a country",
+  "unit": "a",
+  "population": "Country years from 1990 to 2023 in the World Bank indicators.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A lifetime cannot be negative."
+   },
+   "above": {
+    "limit": 130,
+    "basis": "record",
+    "extreme": 122.45,
+    "why": "An average cannot pass the longest verified life.",
+    "source": "old"
+   }
+  },
+  "rare": {
+   "below": 43.04,
+   "above": 84.36,
+   "central": 99,
+   "n": 7378,
+   "source": "worldbank"
+  },
+  "aliases": [
+   "life_expectancy"
+  ],
+  "sources": {
+   "old": {
+    "title": "List of the verified oldest people",
+    "url": "https://en.wikipedia.org/wiki/Oldest_people",
+    "read": "2026-12-24"
+   },
+   "worldbank": {
+    "title": "World Bank indicator SP.DYN.LE00.IN",
+    "url": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "statistics.correlation": {
+  "id": "statistics.correlation",
+  "title": "Correlation coefficient",
+  "unit": "1",
+  "impossible": {
+   "below": {
+    "limit": -1,
+    "basis": "definition",
+    "why": "A perfect inverse line."
+   },
+   "above": {
+    "limit": 1,
+    "basis": "definition",
+    "why": "A perfect line."
+   }
+  },
+  "rare": null,
+  "also_seen_in": [
+   {
+    "unit": "%",
+    "factor": 0.01
+   }
+  ],
+  "aliases": [
+   "correlation",
+   "corr",
+   "pearson_r"
+  ],
+  "sources": {},
+  "reviewed": "2026-12-24"
+ },
+ "statistics.probability": {
+  "id": "statistics.probability",
+  "title": "Probability",
+  "unit": "1",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "Never."
+   },
+   "above": {
+    "limit": 1,
+    "basis": "definition",
+    "why": "Always."
+   }
+  },
+  "rare": null,
+  "also_seen_in": [
+   {
+    "unit": "%",
+    "factor": 0.01
+   }
+  ],
+  "aliases": [
+   "probability",
+   "prob",
+   "p_value",
+   "pvalue"
+  ],
+  "sources": {},
+  "reviewed": "2026-12-24"
+ },
+ "weather.air_temperature": {
+  "id": "weather.air_temperature",
+  "title": "Air temperature near the ground, daily mean",
+  "unit": "Cel",
+  "population": "Station days in the NOAA Global Summary of the Day.",
+  "impossible": {
+   "below": {
+    "limit": -95,
+    "basis": "record",
+    "extreme": -89.2,
+    "why": "Below the coldest reading at a weather station.",
+    "source": "wx"
+   },
+   "above": {
+    "limit": 60,
+    "basis": "record",
+    "extreme": 56.7,
+    "why": "Above the hottest reading accepted by the WMO.",
+    "source": "wx"
+   }
+  },
+  "rare": {
+   "below": -30.28,
+   "above": 35.11,
+   "central": 99,
+   "n": 408370,
+   "source": "gsod"
+  },
+  "also_seen_in": [
+   {
+    "unit": "[degF]",
+    "factor": 0.5555555555555556,
+    "offset": -17.77777777777778
+   },
+   {
+    "unit": "K",
+    "factor": 1,
+    "offset": -273.15
+   }
+  ],
+  "aliases": [
+   "air_temperature",
+   "air_temp",
+   "temperature_2m",
+   "t2m",
+   "tavg"
+  ],
+  "sources": {
+   "wx": {
+    "title": "List of weather records",
+    "url": "https://en.wikipedia.org/wiki/List_of_weather_records",
+    "read": "2026-12-24"
+   },
+   "nist": {
+    "title": "NIST SP 811 appendix B.8, conversion factors",
+    "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+    "read": "2026-12-24"
+   },
+   "gsod": {
+    "title": "NOAA Global Summary of the Day 2023, one station in ten",
+    "url": "https://www.ncei.noaa.gov/data/global-summary-of-the-day/archive/2023.tar.gz",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "weather.dew_point": {
+  "id": "weather.dew_point",
+  "title": "Dew point near the ground, daily mean",
+  "unit": "Cel",
+  "population": "Station days in the NOAA Global Summary of the Day.",
+  "impossible": {
+   "below": {
+    "limit": -273.15,
+    "basis": "physics",
+    "why": "Absolute zero."
+   },
+   "above": {
+    "limit": 38,
+    "basis": "record",
+    "extreme": 35,
+    "why": "Above the highest dew point observed.",
+    "source": "wx"
+   }
+  },
+  "rare": {
+   "below": -34.44,
+   "above": 26.39,
+   "central": 99,
+   "n": 389162,
+   "source": "gsod"
+  },
+  "also_seen_in": [
+   {
+    "unit": "[degF]",
+    "factor": 0.5555555555555556,
+    "offset": -17.77777777777778
+   },
+   {
+    "unit": "K",
+    "factor": 1,
+    "offset": -273.15
+   }
+  ],
+  "aliases": [
+   "dew_point",
+   "dewpoint",
+   "dewp"
+  ],
+  "sources": {
+   "wx": {
+    "title": "List of weather records",
+    "url": "https://en.wikipedia.org/wiki/List_of_weather_records",
+    "read": "2026-12-24"
+   },
+   "nist": {
+    "title": "NIST SP 811 appendix B.8, conversion factors",
+    "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+    "read": "2026-12-24"
+   },
+   "gsod": {
+    "title": "NOAA Global Summary of the Day 2023, one station in ten",
+    "url": "https://www.ncei.noaa.gov/data/global-summary-of-the-day/archive/2023.tar.gz",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "weather.precipitation.daily": {
+  "id": "weather.precipitation.daily",
+  "title": "Precipitation in 24 hours",
+  "unit": "mm",
+  "population": "Station days in the NOAA Global Summary of the Day.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "Rainfall cannot be negative."
+   },
+   "above": {
+    "limit": 2000,
+    "basis": "record",
+    "extreme": 1825,
+    "why": "Above the wettest day measured, on Réunion.",
+    "source": "wx"
+   }
+  },
+  "rare": {
+   "below": 0.0,
+   "above": 45.97,
+   "central": 99,
+   "n": 374137,
+   "source": "gsod"
+  },
+  "also_seen_in": [
+   {
+    "unit": "[in_i]",
+    "factor": 25.4
+   },
+   {
+    "unit": "cm",
+    "factor": 10
+   },
+   {
+    "unit": "m",
+    "factor": 1000
+   }
+  ],
+  "aliases": [
+   "precipitation",
+   "precip",
+   "rain",
+   "rainfall",
+   "prcp",
+   "curah_hujan"
+  ],
+  "sources": {
+   "wx": {
+    "title": "List of weather records",
+    "url": "https://en.wikipedia.org/wiki/List_of_weather_records",
+    "read": "2026-12-24"
+   },
+   "nist": {
+    "title": "NIST SP 811 appendix B.8, conversion factors",
+    "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+    "read": "2026-12-24"
+   },
+   "gsod": {
+    "title": "NOAA Global Summary of the Day 2023, one station in ten",
+    "url": "https://www.ncei.noaa.gov/data/global-summary-of-the-day/archive/2023.tar.gz",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "weather.pressure.sea_level": {
+  "id": "weather.pressure.sea_level",
+  "title": "Air pressure reduced to sea level",
+  "unit": "hPa",
+  "population": "Station days in the NOAA Global Summary of the Day.",
+  "impossible": {
+   "below": {
+    "limit": 850,
+    "basis": "record",
+    "extreme": 870,
+    "why": "Below the eye of Typhoon Tip.",
+    "source": "wx"
+   },
+   "above": {
+    "limit": 1100,
+    "basis": "record",
+    "extreme": 1084.8,
+    "why": "Above the Mongolian high of December 2001.",
+    "source": "wx"
+   }
+  },
+  "rare": {
+   "below": 981.3,
+   "above": 1044.0,
+   "central": 99,
+   "n": 272515,
+   "source": "gsod"
+  },
+  "also_seen_in": [
+   {
+    "unit": "kPa",
+    "factor": 10
+   },
+   {
+    "unit": "Pa",
+    "factor": 0.01
+   },
+   {
+    "unit": "[in_i'Hg]",
+    "factor": 33.86389
+   },
+   {
+    "unit": "mm[Hg]",
+    "factor": 1.333224
+   }
+  ],
+  "aliases": [
+   "pressure",
+   "slp",
+   "mslp",
+   "sea_level_pressure"
+  ],
+  "note": "Pressure at the station itself can be far lower on a mountain.",
+  "sources": {
+   "wx": {
+    "title": "List of weather records",
+    "url": "https://en.wikipedia.org/wiki/List_of_weather_records",
+    "read": "2026-12-24"
+   },
+   "nist": {
+    "title": "NIST SP 811 appendix B.8, conversion factors",
+    "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+    "read": "2026-12-24"
+   },
+   "gsod": {
+    "title": "NOAA Global Summary of the Day 2023, one station in ten",
+    "url": "https://www.ncei.noaa.gov/data/global-summary-of-the-day/archive/2023.tar.gz",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "weather.relative_humidity": {
+  "id": "weather.relative_humidity",
+  "title": "Relative humidity, from daily mean temperature and dew point",
+  "unit": "%",
+  "population": "Station days in the NOAA Global Summary of the Day.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A share cannot be negative."
+   },
+   "above": null
+  },
+  "rare": {
+   "below": 14.15,
+   "above": 99.6,
+   "central": 99,
+   "n": 389162,
+   "source": "gsod"
+  },
+  "also_seen_in": [
+   {
+    "unit": "1",
+    "factor": 100
+   }
+  ],
+  "aliases": [
+   "relative_humidity",
+   "humidity",
+   "rh",
+   "rhum"
+  ],
+  "note": "Air can be supersaturated, so a reading a little over 100 is not impossible.",
+  "sources": {
+   "rh": {
+    "title": "Relative humidity, supersaturation",
+    "url": "https://en.wikipedia.org/wiki/Relative_humidity",
+    "read": "2026-12-24"
+   },
+   "gsod": {
+    "title": "NOAA Global Summary of the Day 2023, one station in ten",
+    "url": "https://www.ncei.noaa.gov/data/global-summary-of-the-day/archive/2023.tar.gz",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "weather.snow_depth": {
+  "id": "weather.snow_depth",
+  "title": "Snow depth on the ground",
+  "unit": "cm",
+  "population": "Station days with snow reported by NOAA's Global Summary of the Day.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A physical amount cannot be negative."
+   },
+   "above": null
+  },
+  "rare": {
+   "below": 1.016,
+   "above": 182.7,
+   "central": 99,
+   "n": 28749,
+   "source": "gsod"
+  },
+  "also_seen_in": [
+   {
+    "unit": "[in_i]",
+    "factor": 2.54
+   },
+   {
+    "unit": "m",
+    "factor": 100
+   },
+   {
+    "unit": "mm",
+    "factor": 0.1
+   }
+  ],
+  "aliases": [
+   "snow_depth",
+   "sndp"
+  ],
+  "sources": {
+   "nist": {
+    "title": "NIST SP 811 appendix B.8, conversion factors",
+    "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+    "read": "2026-12-24"
+   },
+   "gsod": {
+    "title": "NOAA Global Summary of the Day 2023, one station in ten",
+    "url": "https://www.ncei.noaa.gov/data/global-summary-of-the-day/archive/2023.tar.gz",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "weather.visibility": {
+  "id": "weather.visibility",
+  "title": "Horizontal visibility, daily mean",
+  "unit": "km",
+  "population": "Station days in the NOAA Global Summary of the Day.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A physical amount cannot be negative."
+   },
+   "above": null
+  },
+  "rare": {
+   "below": 1.77,
+   "above": 50.05,
+   "central": 99,
+   "n": 296835,
+   "source": "gsod"
+  },
+  "also_seen_in": [
+   {
+    "unit": "[mi_i]",
+    "factor": 1.609344
+   },
+   {
+    "unit": "m",
+    "factor": 0.001
+   }
+  ],
+  "aliases": [
+   "visibility",
+   "visib"
+  ],
+  "note": "Stations cap what they report, so the upper end reflects the instrument.",
+  "sources": {
+   "nist": {
+    "title": "NIST SP 811 appendix B.8, conversion factors",
+    "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+    "read": "2026-12-24"
+   },
+   "gsod": {
+    "title": "NOAA Global Summary of the Day 2023, one station in ten",
+    "url": "https://www.ncei.noaa.gov/data/global-summary-of-the-day/archive/2023.tar.gz",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "weather.wind_gust": {
+  "id": "weather.wind_gust",
+  "title": "Wind gust, non-tornadic",
+  "unit": "m/s",
+  "population": "Station days in the NOAA Global Summary of the Day.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A speed cannot be negative."
+   },
+   "above": {
+    "limit": 125,
+    "basis": "record",
+    "extreme": 113.33,
+    "why": "Above the 408 km/h gust of Cyclone Olivia.",
+    "source": "wx"
+   }
+  },
+  "rare": {
+   "below": 4.99,
+   "above": 26.29,
+   "central": 99,
+   "n": 104427,
+   "source": "gsod"
+  },
+  "also_seen_in": [
+   {
+    "unit": "km/h",
+    "factor": 0.2777777777777778
+   },
+   {
+    "unit": "[mi_i]/h",
+    "factor": 0.44704
+   },
+   {
+    "unit": "[kn_i]",
+    "factor": 0.5144444444444445
+   }
+  ],
+  "aliases": [
+   "wind_gust",
+   "gust",
+   "wgust"
+  ],
+  "note": "Radar has estimated 484 km/h inside a tornado, which this limit leaves out on purpose.",
+  "sources": {
+   "wx": {
+    "title": "List of weather records",
+    "url": "https://en.wikipedia.org/wiki/List_of_weather_records",
+    "read": "2026-12-24"
+   },
+   "nist": {
+    "title": "NIST SP 811 appendix B.8, conversion factors",
+    "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+    "read": "2026-12-24"
+   },
+   "gsod": {
+    "title": "NOAA Global Summary of the Day 2023, one station in ten",
+    "url": "https://www.ncei.noaa.gov/data/global-summary-of-the-day/archive/2023.tar.gz",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ },
+ "weather.wind_speed": {
+  "id": "weather.wind_speed",
+  "title": "Wind speed, daily mean",
+  "unit": "m/s",
+  "population": "Station days in the NOAA Global Summary of the Day.",
+  "impossible": {
+   "below": {
+    "limit": 0,
+    "basis": "definition",
+    "why": "A speed cannot be negative."
+   },
+   "above": {
+    "limit": 55,
+    "basis": "record",
+    "extreme": 48.33,
+    "why": "Above the windiest day measured, 174 km/h in Antarctica.",
+    "source": "wx"
+   }
+  },
+  "rare": {
+   "below": 0.0,
+   "above": 12.76,
+   "central": 99,
+   "n": 392215,
+   "source": "gsod"
+  },
+  "also_seen_in": [
+   {
+    "unit": "km/h",
+    "factor": 0.2777777777777778
+   },
+   {
+    "unit": "[mi_i]/h",
+    "factor": 0.44704
+   },
+   {
+    "unit": "[kn_i]",
+    "factor": 0.5144444444444445
+   }
+  ],
+  "aliases": [
+   "wind_speed",
+   "wind",
+   "wspd",
+   "ws"
+  ],
+  "sources": {
+   "wx": {
+    "title": "List of weather records",
+    "url": "https://en.wikipedia.org/wiki/List_of_weather_records",
+    "read": "2026-12-24"
+   },
+   "nist": {
+    "title": "NIST SP 811 appendix B.8, conversion factors",
+    "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+    "read": "2026-12-24"
+   },
+   "gsod": {
+    "title": "NOAA Global Summary of the Day 2023, one station in ten",
+    "url": "https://www.ncei.noaa.gov/data/global-summary-of-the-day/archive/2023.tar.gz",
+    "read": "2026-12-24"
+   }
+  },
+  "reviewed": "2026-12-24"
+ }
+}

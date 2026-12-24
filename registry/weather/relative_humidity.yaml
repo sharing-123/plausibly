@@ -1,0 +1,35 @@
+id: weather.relative_humidity
+title: Relative humidity, from daily mean temperature and dew point
+unit: '%'
+population: Station days in the NOAA Global Summary of the Day.
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: A share cannot be negative.
+  above: null
+rare:
+  below: 14.15
+  above: 99.6
+  central: 99
+  n: 389162
+  source: gsod
+also_seen_in:
+- unit: '1'
+  factor: 100
+aliases:
+- relative_humidity
+- humidity
+- rh
+- rhum
+note: Air can be supersaturated, so a reading a little over 100 is not impossible.
+sources:
+  rh:
+    title: Relative humidity, supersaturation
+    url: https://en.wikipedia.org/wiki/Relative_humidity
+    read: '2026-12-24'
+  gsod:
+    title: NOAA Global Summary of the Day 2023, one station in ten
+    url: https://www.ncei.noaa.gov/data/global-summary-of-the-day/archive/2023.tar.gz
+    read: '2026-12-24'
+reviewed: '2026-12-24'

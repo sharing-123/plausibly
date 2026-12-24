@@ -1,0 +1,31 @@
+id: economy.unemployment
+title: Unemployment rate
+unit: '%'
+population: Country years from 1990 to 2023 in the World Bank indicators.
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: A share cannot be negative.
+  above:
+    limit: 100
+    basis: definition
+    why: A share of the whole cannot exceed 100 percent.
+rare:
+  below: 0.4884
+  above: 30.38
+  central: 99
+  n: 6167
+  source: worldbank
+also_seen_in:
+- unit: '1'
+  factor: 100
+aliases:
+- unemployment
+- unemployment_rate
+sources:
+  worldbank:
+    title: World Bank indicator SL.UEM.TOTL.ZS
+    url: https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS
+    read: '2026-12-24'
+reviewed: '2026-12-24'

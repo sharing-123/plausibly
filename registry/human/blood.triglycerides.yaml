@@ -1,0 +1,39 @@
+id: human.blood.triglycerides
+title: Triglycerides, fasting, serum
+unit: mg/dL
+population: Adults aged 20 and over, any health status.
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: A concentration cannot be negative.
+  above:
+    limit: 40000
+    basis: documented
+    extreme: 7157
+    why: More than five times a level reported in one patient, since higher ones have probably gone unread
+      by us.
+    source: tg
+rare:
+  below: 23.0
+  above: 509.2
+  central: 99
+  n: 3934
+  source: nhanes
+also_seen_in:
+- unit: mmol/L
+  factor: 88.574
+aliases:
+- triglycerides
+- tg
+- trig
+sources:
+  tg:
+    title: Severe hypertriglyceridemia presenting as eruptive xanthomatosis
+    url: https://doi.org/10.4103/jfmpc.jfmpc_270_17
+    read: '2026-12-24'
+  nhanes:
+    title: NHANES 2017 to March 2020, TRIGLY
+    url: https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_TRIGLY.htm
+    read: '2026-12-24'
+reviewed: '2026-12-24'

@@ -1,0 +1,25 @@
+id: human.spo2
+title: Oxygen saturation by pulse oximetry
+unit: '%'
+population: People of any age.
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: A share cannot be negative.
+  above:
+    limit: 100
+    basis: definition
+    why: A share of the whole cannot exceed 100 percent.
+rare: null
+also_seen_in:
+- unit: '1'
+  factor: 100
+aliases:
+- spo2
+- o2sat
+- oxygen_saturation
+- sao2
+note: No rare band is given because none of the sources read so far reports its percentiles.
+sources: {}
+reviewed: '2026-12-24'

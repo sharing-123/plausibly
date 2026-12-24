@@ -1,0 +1,31 @@
+id: economy.gini
+title: Gini index
+unit: '%'
+population: Country years from 1990 to 2023 in the World Bank indicators.
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: Everyone earns the same.
+  above:
+    limit: 100
+    basis: definition
+    why: One person earns everything.
+rare:
+  below: 23.8
+  above: 60.67
+  central: 99
+  n: 2215
+  source: worldbank
+also_seen_in:
+- unit: '1'
+  factor: 100
+aliases:
+- gini
+- gini_index
+sources:
+  worldbank:
+    title: World Bank indicator SI.POV.GINI
+    url: https://data.worldbank.org/indicator/SI.POV.GINI
+    read: '2026-12-24'
+reviewed: '2026-12-24'

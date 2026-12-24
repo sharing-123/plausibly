@@ -1,0 +1,26 @@
+id: economy.lending_rate
+title: Bank lending rate, annual
+unit: '%'
+population: Country years from 1990 to 2023 in the World Bank indicators.
+impossible:
+  below: null
+  above: null
+rare:
+  below: 1.624
+  above: 113.3
+  central: 99
+  n: 3892
+  source: worldbank
+also_seen_in:
+- unit: '1'
+  factor: 100
+aliases:
+- lending_rate
+- interest_rate
+note: Neither side has a limit we can defend. Peru reported 4,260 percent in 1990.
+sources:
+  worldbank:
+    title: World Bank indicator FR.INR.LEND
+    url: https://data.worldbank.org/indicator/FR.INR.LEND
+    read: '2026-12-24'
+reviewed: '2026-12-24'

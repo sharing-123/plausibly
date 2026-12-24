@@ -1,0 +1,34 @@
+id: geography.depth.ocean
+title: Ocean depth
+unit: m
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: Depth counts down from the surface.
+  above:
+    limit: 11500
+    basis: record
+    extreme: 10935
+    why: Below the Challenger Deep.
+    source: deep
+rare: null
+also_seen_in:
+- unit: '[ft_i]'
+  factor: 0.3048
+- unit: km
+  factor: 1000
+aliases:
+- depth
+- ocean_depth
+- water_depth
+sources:
+  deep:
+    title: NOAA Ocean Service, how deep is the ocean
+    url: https://oceanservice.noaa.gov/facts/oceandepth.html
+    read: '2026-12-24'
+  nist:
+    title: NIST SP 811 appendix B.8, conversion factors
+    url: https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8
+    read: '2026-12-24'
+reviewed: '2026-12-24'

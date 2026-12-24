@@ -1,0 +1,23 @@
+id: statistics.probability
+title: Probability
+unit: '1'
+impossible:
+  below:
+    limit: 0
+    basis: definition
+    why: Never.
+  above:
+    limit: 1
+    basis: definition
+    why: Always.
+rare: null
+also_seen_in:
+- unit: '%'
+  factor: 0.01
+aliases:
+- probability
+- prob
+- p_value
+- pvalue
+sources: {}
+reviewed: '2026-12-24'

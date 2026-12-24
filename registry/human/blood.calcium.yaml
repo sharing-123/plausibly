@@ -1,0 +1,44 @@
+id: human.blood.calcium
+title: Calcium, total, serum
+unit: mg/dL
+population: Adults aged 20 and over, any health status.
+impossible:
+  below:
+    limit: 1.1
+    basis: documented
+    extreme: 2.24
+    why: Half of 0.56 mmol/L, measured in a child after a phosphate enema.
+    source: phos
+  above:
+    limit: 75
+    basis: documented
+    extreme: 36.8
+    why: Twice the level reported in a newborn.
+    source: ca_hi
+rare:
+  below: 8.4
+  above: 10.38
+  central: 99
+  n: 7880
+  source: nhanes
+also_seen_in:
+- unit: mmol/L
+  factor: 4.0078
+aliases:
+- calcium
+- ca
+- serum_calcium
+sources:
+  phos:
+    title: Enema-induced severe hyperphosphatemia in children
+    url: https://doi.org/10.1007/s00431-008-0705-2
+    read: '2026-12-24'
+  ca_hi:
+    title: Neonatal severe hyperparathyroidism caused by homozygous mutation in CASR
+    url: https://doi.org/10.1016/j.ejmg.2016.02.001
+    read: '2026-12-24'
+  nhanes:
+    title: NHANES 2017 to March 2020, BIOPRO
+    url: https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BIOPRO.htm
+    read: '2026-12-24'
+reviewed: '2026-12-24'
