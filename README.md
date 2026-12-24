@@ -5,13 +5,15 @@
 <p align="center"><em>It knows that nobody is 1.72 centimetres tall, and that 98.6 is a fine temperature in the wrong column.</em></p>
 
 <p align="center">
+  <a href="https://pypi.org/project/plausibly/"><img src="https://img.shields.io/pypi/v/plausibly?style=for-the-badge&label=PyPI&color=dcb06a&labelColor=1a1222" alt="Version on PyPI"></a>
+  <a href="https://colab.research.google.com/github/sharing-123/plausibly/blob/main/plausibly.ipynb"><img src="https://img.shields.io/badge/Open_in-Colab-dcb06a?style=for-the-badge&labelColor=1a1222&logo=googlecolab&logoColor=dcb06a" alt="Open the notebook in Colab"></a>
   <a href="registry"><img src="https://img.shields.io/badge/Quantities-80-dcb06a?style=for-the-badge&labelColor=1a1222" alt="80 quantities"></a>
   <a href="#does-it-cry-wolf"><img src="https://img.shields.io/badge/Called_impossible-0_of_220%2C814-b3123a?style=for-the-badge&labelColor=1a1222" alt="0 of 220,814 genuine values called impossible"></a>
   <a href="pyproject.toml"><img src="https://img.shields.io/badge/Python-3.11_to_3.14-6b4a7a?style=for-the-badge&labelColor=1a1222&logo=python&logoColor=dcb06a" alt="Python 3.11 to 3.14"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-6b4a7a?style=for-the-badge&labelColor=1a1222" alt="MIT licence"></a>
 </p>
 
-<p align="center"><a href="#try-it">Try it</a> &nbsp;·&nbsp; <a href="#impossible-is-not-the-same-as-rare">Impossible and rare</a> &nbsp;·&nbsp; <a href="#does-it-cry-wolf">Evidence</a> &nbsp;·&nbsp; <a href="#where-it-falls-short">Limits</a> &nbsp;·&nbsp; <a href="CONTRIBUTING.md">Add a quantity</a></p>
+<p align="center"><a href="#try-it">How to use it</a> &nbsp;·&nbsp; <a href="https://colab.research.google.com/github/sharing-123/plausibly/blob/main/plausibly.ipynb">Notebook</a> &nbsp;·&nbsp; <a href="#impossible-is-not-the-same-as-rare">Impossible and rare</a> &nbsp;·&nbsp; <a href="#does-it-cry-wolf">Evidence</a> &nbsp;·&nbsp; <a href="#where-it-falls-short">Limits</a> &nbsp;·&nbsp; <a href="CONTRIBUTING.md">Add a quantity</a></p>
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg">
@@ -23,8 +25,27 @@
 
 ## Try it
 
+The [notebook](https://colab.research.google.com/github/sharing-123/plausibly/blob/main/plausibly.ipynb) runs in your browser and shows every step below with its output.
+
+### 1. Install
+
 ```bash
-pip install git+https://github.com/sharing-123/plausibly
+pip install plausibly
+```
+
+### 2. Find the names
+
+Every quantity has a name such as `human.height.adult`. Ask for the ones that fit your columns.
+
+```bash
+plausibly suggest patients.csv
+```
+
+It says how sure it is about each one, and you decide which to use.
+
+### 3. Check the file
+
+```bash
 plausibly check patients.csv height=human.height.adult temperature=human.temperature.body
 ```
 
@@ -47,17 +68,31 @@ temperature  (Core body temperature, °C)
 Rare but possible, so not counted as errors: 1 in height, 1 in temperature.
 ```
 
-The exit code is 1 when something is impossible, 0 when nothing is and 2 when the command itself is wrong. Add `--json` for a machine. In Python the same check takes a mapping and never touches your data.
+The exit code is 1 when something is impossible, 0 when nothing is and 2 when the command itself is wrong. Add `--json` for a machine.
+
+### 4. Or do it in Python
+
+The same check takes a mapping from column to quantity and never touches your data.
 
 ```python
+import pandas as pd
 import plausibly
 
-report = plausibly.check(df, {"height": "human.height.adult", "glucose": "human.blood.glucose.random@mmol/L"})
+df = pd.read_csv("patients.csv")
+report = plausibly.check(df, {"height": "human.height.adult", "glucose": "human.blood.glucose.random"})
+
+print(report)  # the text above
 report.ok  # False when anything is impossible
-report.to_frame()  # one line per value, with the likely unit and what it would read
+report.to_frame()  # one line per finding, with the likely unit and what it would read
 ```
 
-If you would rather not look up names, `plausibly suggest patients.csv` proposes a quantity for every column it recognises and says how sure it is. You decide whether to use them.
+If a whole column is written in another unit, add it after an `@`, as in `human.height.adult@m`.
+
+| Finding | What it means | What to do |
+|---|---|---|
+| impossible | It breaks a definition, a law of physics or a published record. | Treat it as an error. |
+| the unit looks wrong | It could exist, but it fits another unit much better. | Look at the source. |
+| rare | It lies outside the central 99 percent of a named population. | Leave it in. |
 
 <table>
 <tr>
@@ -152,7 +187,7 @@ flowchart LR
 
 ## Where it falls short
 
-This is a data quality tool and not a diagnosis. The rare band is not a clinical reference interval, and a value inside it can still belong to somebody who is very ill.
+This is a data quality tool and not a diagnosis. The rare band is not a clinical reference interval, and a value inside it can still belong to somebody who is very ill. No clinician has reviewed the medical limits yet, so read the sources of an entry before you rely on it.
 
 The body and laboratory bands describe people living at home in the United States. A ward full of dialysis patients, an athletics squad or a village at 4,000 metres will have more rare values, and that is a fact about them and not a mistake. Children have their own entries for height, weight and body mass index only. The case reports were read as abstracts, not in full, and a few records are cited through Wikipedia.
 

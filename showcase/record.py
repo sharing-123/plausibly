@@ -50,10 +50,12 @@ def grab(page, script):
     return Image.open(io.BytesIO(page.screenshot(type="jpeg", quality=96))).convert("RGB")
 
 
-def film(page, name, script, seconds, quality=74):
+def film(page, name, script, seconds, quality=74, width=None):
     """`script` contains %s, the position in the loop from 0 to 1."""
     count = round(seconds * FPS)
     frames = [grab(page, script % (i / count)) for i in range(count)]
+    if width:  # PyPI refuses to show a picture above 5 MB
+        frames = [f.resize((width, width * f.height // f.width), Image.LANCZOS) for f in frames]
     path = ASSETS / f"{name}.webp"
     frames[0].save(
         path, save_all=True, append_images=frames[1:], duration=round(1000 / FPS), loop=0, quality=quality, method=4
@@ -96,7 +98,7 @@ def record(name):
         elif name == "banner":
             film(open_page(browser, 1600, 600), name, "shot.banner(%s)", 8)
         elif name == "journey":
-            film(open_page(browser, 1280, 640), name, "shot.journey(%s)", 20, 66)
+            film(open_page(browser, 1280, 640), name, "shot.journey(%s)", 20, 60, width=1120)
         elif name == "phone":
             film(open_page(browser, 390, 780), name, "shot.journey(%s)", 16, 70)
         else:
