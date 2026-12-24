@@ -19,7 +19,7 @@
 </picture>
 
 <p align="center"><img src="assets/journey.webp" width="100%" alt="A walk through a dark hall of brass and glass instruments, each showing one measurement of this project"></p>
-<p align="center"><sub>One walk past all seven instruments. The beads and rods are drawn from the measurements in <a href="docs/evidence.json">evidence.json</a>.</sub></p>
+<p align="center"><sub>One walk past all seven instruments. The beads and rods are drawn from the measurements in <a href="docs/evidence.json">evidence.json</a>. <a href="https://sharing-123.github.io/plausibly/">Walk it yourself</a>.</sub></p>
 
 ## Try it
 
