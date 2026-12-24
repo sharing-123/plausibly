@@ -31,7 +31,7 @@ plausibly = "plausibly.cli:main"
 test = ["pytest", "pytest-xdist", "pyyaml", "pandera[pandas]", "jsonschema"]
 
 [tool.hatch.build.targets.sdist]
-exclude = ["/assets", "/docs", "/showcase", "/design", "/.github", "/.cache"]
+exclude = ["/assets", "/tests/test_readme.py", "/docs", "/showcase", "/design", "/.github", "/.cache"]
 
 # PyPI cannot resolve relative links, so they are made absolute at build time.
 [tool.hatch.metadata.hooks.fancy-pypi-readme]

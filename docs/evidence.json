@@ -1948,7 +1948,7 @@
   ],
   "glucose_changed": 0
  },
- "seconds_per_million": 0.205,
+ "seconds_per_million": 0.074,
  "bands": {
   "economy.fico_score": {
    "title": "Base FICO score",

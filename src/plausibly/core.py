@@ -10,6 +10,7 @@ from .registry import plain, resolve
 
 FAR = 3  # how many times past the rare band a possible value must lie before its unit is questioned
 CROWD = 0.025  # or the share of a column beyond one end of the band, where one value in 200 is expected
+SHOWN = 5  # rows listed per line of the printed report
 STEP = 2.5  # a crowd says little about units closer than this, since illness moves values that far
 
 
@@ -68,8 +69,8 @@ def _guess(q, unit, raw, rows):
     for band in bands:
         fits = {u: left[_inside(q.convert(raw[left], u), *band)] for u in others}
         if band != bands[0]:  # a possible reading is weak evidence, so accept it only when no other unit competes
-            taken = np.concatenate([*fits.values(), []])
-            fits = {u: np.array([r for r in rows if (taken == r).sum() == 1], int) for u, rows in fits.items()}
+            claimed, times = np.unique(np.concatenate([*fits.values(), left[:0]]), return_counts=True)
+            fits = {u: np.intersect1d(hit, claimed[times == 1]) for u, hit in fits.items()}
         for u in sorted(fits, key=lambda u: -len(fits[u])):
             hit = np.intersect1d(fits[u], left)
             if len(hit):
@@ -98,9 +99,11 @@ def _check(name, series, spec):
     )
     out.values = dict(zip(out.impossible + out.rare, raw[out.impossible + out.rare].tolist(), strict=True))
     out.guesses = _guess(q, unit, raw, out.impossible)
-    if q.rare_low is None:
-        return out
     finite = raw[present & np.isfinite(raw)]
+    if q.rare_low is None:
+        if unit == "%" and "1" in q.units and len(finite) >= 5 and 0 < finite.max() <= 1:
+            out.whole_column = "1"
+        return out
     if len(finite) >= 5 and usual[present].mean() < 0.5:
         shares = {u: _inside(q.convert(finite, u), q.rare_low, q.rare_high).mean() for u in q.units if u != unit}
         best = max(shares, key=shares.get, default=None)
@@ -247,7 +250,8 @@ class Report:
         return "\n".join([f"{c.column}  ({q.title}, {unit})", *lines]) if lines else ""
 
     def _where(self, rows, word):
-        return f"{word}{'s' if len(rows) > 1 else ''} {_some([self._label(r) for r in rows])}"
+        more = f" and {len(rows) - SHOWN:,} more" if len(rows) > SHOWN else ""
+        return f"{word}{'s' if len(rows) > 1 else ''} {', '.join(str(self._label(r)) for r in rows[:SHOWN])}{more}"
 
     def _line(self, g, where, q):
         cause = f"if written in {plain(g.unit)}" if g.unit else "if the decimal point slipped"
@@ -256,9 +260,8 @@ class Report:
         )
 
 
-def _some(items, most=5):
-    text = [f"{x:.4g}" if isinstance(x, float) else str(x) for x in items[:most]]
-    return ", ".join(text) + (f" and {len(items) - most:,} more" if len(items) > most else "")
+def _some(values):
+    return ", ".join(f"{x:.4g}" for x in values[:SHOWN]) + (" ..." if len(values) > SHOWN else "")
 
 
 def _finite(x):

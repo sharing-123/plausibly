@@ -173,3 +173,18 @@ def test_an_anaemic_ward_is_not_mistaken_for_another_unit():
 def test_ifcc_units_among_ngsp_percent():
     c = only(check(frame(5.4, 6.1, 53, 48, name="a"), {"a": "human.blood.hba1c"}))
     assert [g.unit for g in c.questioned] == ["mmol/mol"]
+
+
+def test_fractions_in_a_percent_column():
+    assert only(check(frame(0.98, 0.97, 0.99, 0.95, 0.96, name="s"), {"s": "human.spo2"})).whole_column == "1"
+    assert only(check(frame(98, 97, 99, 1, 96, name="s"), {"s": "human.spo2"})).whole_column is None
+
+
+@pytest.mark.parametrize("quantity, centre", [("human.temperature.body", 103), ("human.height.adult", 1.7)])
+def test_a_large_column_that_is_wrong_throughout_is_still_quick(quantity, centre):
+    import time
+
+    df = frame(*np.random.default_rng(1).normal(centre, centre / 40, 200_000), name="x")
+    start = time.perf_counter()
+    assert len(str(check(df, {"x": quantity}))) < 1200
+    assert time.perf_counter() - start < 10
