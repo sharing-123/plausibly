@@ -2,6 +2,7 @@ name: Release
 
 # Push a tag such as v0.2.0 to test and build that version, create its GitHub
 # release and, once the pypi environment is approved, publish it to PyPI.
+# A version that is already on PyPI is not uploaded again.
 on:
   push:
     tags: ["v*"]
@@ -12,6 +13,8 @@ permissions:
 jobs:
   check-version:
     runs-on: ubuntu-latest
+    outputs:
+      on-pypi: ${{ steps.pypi.outputs.status }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: The tag must match the package version
@@ -23,6 +26,11 @@ jobs:
           tag = os.environ["GITHUB_REF_NAME"]
           assert tag == f"v{version}" == f"v{code}", (tag, version, code)
           PY
+      - name: Look for this version on PyPI
+        id: pypi
+        run: |
+          status=$(curl -s --retry 3 -o /dev/null -w '%{http_code}' "https://pypi.org/pypi/plausibly/${GITHUB_REF_NAME#v}/json")
+          echo "status=$status" | tee -a "$GITHUB_OUTPUT"
 
   ci:
     needs: check-version
@@ -48,7 +56,8 @@ jobs:
           gh release create "$GITHUB_REF_NAME" dist/* --title "plausibly ${GITHUB_REF_NAME#v}" --notes-file notes.md --verify-tag
 
   publish:
-    needs: ci
+    needs: [check-version, ci]
+    if: needs.check-version.outputs.on-pypi == '404'
     runs-on: ubuntu-latest
     environment: pypi
     permissions:
