@@ -9,9 +9,11 @@ impossible:
     why: A physical amount cannot be negative.
   above:
     limit: 280
-    basis: record
-    extreme: 251.1
-    why: Above the highest peak index in the list.
+    basis: documented
+    extreme: 185.5
+    margin: Press reports of a patient near 250 could not be traced to a medical source, so the limit
+      leaves room for one.
+    why: Above the index of the heaviest person on record, 635 kg at 185 cm.
     source: heavy
 rare:
   below: 17.3
@@ -24,11 +26,11 @@ aliases:
 - body_mass_index
 sources:
   heavy:
-    title: List of heaviest people
-    url: https://en.wikipedia.org/wiki/List_of_heaviest_people
-    read: '2026-12-24'
+    title: Guinness World Records, heaviest man ever, Jon Brower Minnoch
+    url: https://www.guinnessworldrecords.com/world-records/heaviest-man
+    read: '2026-12-25'
   nhanes:
     title: NHANES 2017 to March 2020, BMX
     url: https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BMX.htm
     read: '2026-12-24'
-reviewed: '2026-12-24'
+reviewed: '2026-12-25'

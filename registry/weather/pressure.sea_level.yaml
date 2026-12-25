@@ -12,8 +12,8 @@ impossible:
   above:
     limit: 1100
     basis: record
-    extreme: 1084.8
-    why: Above the Mongolian high of December 2001.
+    extreme: 1089.1
+    why: Above the Mongolian high of December 2004.
     source: wx
 rare:
   below: 981.3
@@ -38,9 +38,9 @@ aliases:
 note: Pressure at the station itself can be far lower on a mountain.
 sources:
   wx:
-    title: List of weather records
-    url: https://en.wikipedia.org/wiki/List_of_weather_records
-    read: '2026-12-24'
+    title: WMO records of weather and climate extremes, table of 31 July 2025
+    url: https://public.wmo.int/sites/default/files/2025-07/Table_Records_25Jul2025.pdf
+    read: '2026-12-25'
   nist:
     title: NIST SP 811 appendix B.8, conversion factors
     url: https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8
@@ -49,4 +49,4 @@ sources:
     title: NOAA Global Summary of the Day 2023, one station in ten
     url: https://www.ncei.noaa.gov/data/global-summary-of-the-day/archive/2023.tar.gz
     read: '2026-12-24'
-reviewed: '2026-12-24'
+reviewed: '2026-12-25'

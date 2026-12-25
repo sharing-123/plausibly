@@ -66,7 +66,7 @@ def test_cli(capsys):
     assert main(["suggest", PATIENTS]) == 0
     assert "height=human.height.adult" in capsys.readouterr().out
     assert main(["show", "human.height.adult"]) == 0
-    assert "Dangi" in capsys.readouterr().out
+    assert "shortest-man-ever" in capsys.readouterr().out
     assert main(["list", "blood.gl"]) == 0
     assert len(capsys.readouterr().out.splitlines()) == 2
     assert main(["export", "sql", "h=human.height.adult"]) == 0

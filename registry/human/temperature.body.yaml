@@ -42,9 +42,10 @@ sources:
     url: https://doi.org/10.1016/j.wem.2020.02.003
     read: '2026-12-24'
   hyper:
-    title: Hyperthermia, highest survived body temperature
-    url: https://en.wikipedia.org/wiki/Hyperthermia
-    read: '2026-12-24'
+    title: Slovis and others 1982, Survival in a heat stroke victim with a core temperature in excess
+      of 46.5 C
+    url: https://doi.org/10.1016/S0196-0644(82)80099-1
+    read: '2026-12-25'
   nist:
     title: NIST SP 811 appendix B.8, conversion factors
     url: https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8
@@ -53,4 +54,4 @@ sources:
     title: Individual differences in normal body temperature
     url: https://doi.org/10.1136/bmj.j5468
     read: '2026-12-24'
-reviewed: '2026-12-24'
+reviewed: '2026-12-25'

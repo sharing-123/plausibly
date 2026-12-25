@@ -443,7 +443,7 @@
    "below": {
     "limit": -480,
     "basis": "record",
-    "extreme": -439.78,
+    "extreme": -441.58,
     "why": "Below the shore of the Dead Sea.",
     "source": "dead"
    },
@@ -478,14 +478,14 @@
   ],
   "sources": {
    "dead": {
-    "title": "Dead Sea",
-    "url": "https://en.wikipedia.org/wiki/Dead_Sea",
-    "read": "2026-12-24"
+    "title": "Israeli government data, monthly Dead Sea level since 1976",
+    "url": "https://data.gov.il/dataset/https-www-data-gov-il-dataset-683/resource/823479b4-4771-43d8-9189-6a2a1dcaaf10",
+    "read": "2026-12-25"
    },
    "everest": {
-    "title": "Mount Everest",
-    "url": "https://en.wikipedia.org/wiki/Mount_Everest",
-    "read": "2026-12-24"
+    "title": "Dang and others 2022, Determining the new height of Mount Qomolangma",
+    "url": "https://doi.org/10.1080/10095020.2022.2128901",
+    "read": "2026-12-25"
    },
    "nist": {
     "title": "NIST SP 811 appendix B.8, conversion factors",
@@ -498,7 +498,7 @@
     "read": "2026-12-24"
    }
   },
-  "reviewed": "2026-12-24"
+  "reviewed": "2026-12-25"
  },
  "geography.elevation.land": {
   "id": "geography.elevation.land",
@@ -508,7 +508,7 @@
    "below": {
     "limit": -480,
     "basis": "record",
-    "extreme": -439.78,
+    "extreme": -441.58,
     "why": "Below the shore of the Dead Sea.",
     "source": "dead"
    },
@@ -540,14 +540,14 @@
   "note": "Mines and drained excavations can sit lower.",
   "sources": {
    "dead": {
-    "title": "Dead Sea",
-    "url": "https://en.wikipedia.org/wiki/Dead_Sea",
-    "read": "2026-12-24"
+    "title": "Israeli government data, monthly Dead Sea level since 1976",
+    "url": "https://data.gov.il/dataset/https-www-data-gov-il-dataset-683/resource/823479b4-4771-43d8-9189-6a2a1dcaaf10",
+    "read": "2026-12-25"
    },
    "everest": {
-    "title": "Mount Everest",
-    "url": "https://en.wikipedia.org/wiki/Mount_Everest",
-    "read": "2026-12-24"
+    "title": "Dang and others 2022, Determining the new height of Mount Qomolangma",
+    "url": "https://doi.org/10.1080/10095020.2022.2128901",
+    "read": "2026-12-25"
    },
    "nist": {
     "title": "NIST SP 811 appendix B.8, conversion factors",
@@ -555,7 +555,7 @@
     "read": "2026-12-24"
    }
   },
-  "reviewed": "2026-12-24"
+  "reviewed": "2026-12-25"
  },
  "geography.latitude": {
   "id": "geography.latitude",
@@ -706,12 +706,12 @@
   ],
   "sources": {
    "old": {
-    "title": "List of the verified oldest people",
-    "url": "https://en.wikipedia.org/wiki/Oldest_people",
-    "read": "2026-12-24"
+    "title": "Robine and others 2019, The real facts supporting Jeanne Calment as the oldest ever human",
+    "url": "https://doi.org/10.1093/gerona/glz198",
+    "read": "2026-12-25"
    }
   },
-  "reviewed": "2026-12-24"
+  "reviewed": "2026-12-25"
  },
  "human.arm_circumference.adult": {
   "id": "human.arm_circumference.adult",
@@ -2354,9 +2354,10 @@
    },
    "above": {
     "limit": 280,
-    "basis": "record",
-    "extreme": 251.1,
-    "why": "Above the highest peak index in the list.",
+    "basis": "documented",
+    "extreme": 185.5,
+    "margin": "Press reports of a patient near 250 could not be traced to a medical source, so the limit leaves room for one.",
+    "why": "Above the index of the heaviest person on record, 635 kg at 185 cm.",
     "source": "heavy"
    }
   },
@@ -2373,9 +2374,9 @@
   ],
   "sources": {
    "heavy": {
-    "title": "List of heaviest people",
-    "url": "https://en.wikipedia.org/wiki/List_of_heaviest_people",
-    "read": "2026-12-24"
+    "title": "Guinness World Records, heaviest man ever, Jon Brower Minnoch",
+    "url": "https://www.guinnessworldrecords.com/world-records/heaviest-man",
+    "read": "2026-12-25"
    },
    "nhanes": {
     "title": "NHANES 2017 to March 2020, BMX",
@@ -2383,7 +2384,7 @@
     "read": "2026-12-24"
    }
   },
-  "reviewed": "2026-12-24"
+  "reviewed": "2026-12-25"
  },
  "human.bmi.child": {
   "id": "human.bmi.child",
@@ -2398,9 +2399,10 @@
    },
    "above": {
     "limit": 280,
-    "basis": "record",
-    "extreme": 251.1,
-    "why": "Above the highest peak index in the list.",
+    "basis": "documented",
+    "extreme": 185.5,
+    "margin": "Press reports of a patient near 250 could not be traced to a medical source, so the limit leaves room for one.",
+    "why": "Above the index of the heaviest person on record, 635 kg at 185 cm.",
     "source": "heavy"
    }
   },
@@ -2417,9 +2419,9 @@
   ],
   "sources": {
    "heavy": {
-    "title": "List of heaviest people",
-    "url": "https://en.wikipedia.org/wiki/List_of_heaviest_people",
-    "read": "2026-12-24"
+    "title": "Guinness World Records, heaviest man ever, Jon Brower Minnoch",
+    "url": "https://www.guinnessworldrecords.com/world-records/heaviest-man",
+    "read": "2026-12-25"
    },
    "nhanes": {
     "title": "NHANES 2017 to March 2020, BMX",
@@ -2427,7 +2429,7 @@
     "read": "2026-12-24"
    }
   },
-  "reviewed": "2026-12-24"
+  "reviewed": "2026-12-25"
  },
  "human.heart_rate.resting": {
   "id": "human.heart_rate.resting",
@@ -2534,14 +2536,14 @@
   "note": "Children belong under human.height.child. A child in an adult column is reported as rare, not impossible.",
   "sources": {
    "dangi": {
-    "title": "Chandra Bahadur Dangi, shortest verified adult",
-    "url": "https://en.wikipedia.org/wiki/Chandra_Bahadur_Dangi",
-    "read": "2026-12-24"
+    "title": "Guinness World Records, shortest man ever, Chandra Bahadur Dangi",
+    "url": "https://www.guinnessworldrecords.com/world-records/67521-shortest-man-ever",
+    "read": "2026-12-25"
    },
    "tall": {
-    "title": "List of tallest people, citing Guinness World Records",
-    "url": "https://en.wikipedia.org/wiki/List_of_tallest_people",
-    "read": "2026-12-24"
+    "title": "Guinness World Records, tallest man ever, Robert Wadlow",
+    "url": "https://www.guinnessworldrecords.com/world-records/tallest-man-ever",
+    "read": "2026-12-25"
    },
    "nist": {
     "title": "NIST SP 811 appendix B.8, conversion factors",
@@ -2554,7 +2556,7 @@
     "read": "2026-12-24"
    }
   },
-  "reviewed": "2026-12-24"
+  "reviewed": "2026-12-25"
  },
  "human.height.child": {
   "id": "human.height.child",
@@ -2602,9 +2604,9 @@
   ],
   "sources": {
    "tall": {
-    "title": "List of tallest people, citing Guinness World Records",
-    "url": "https://en.wikipedia.org/wiki/List_of_tallest_people",
-    "read": "2026-12-24"
+    "title": "Guinness World Records, tallest man ever, Robert Wadlow",
+    "url": "https://www.guinnessworldrecords.com/world-records/tallest-man-ever",
+    "read": "2026-12-25"
    },
    "nist": {
     "title": "NIST SP 811 appendix B.8, conversion factors",
@@ -2617,7 +2619,7 @@
     "read": "2026-12-24"
    }
   },
-  "reviewed": "2026-12-24"
+  "reviewed": "2026-12-25"
  },
  "human.hip.adult": {
   "id": "human.hip.adult",
@@ -2794,9 +2796,9 @@
     "read": "2026-12-24"
    },
    "hyper": {
-    "title": "Hyperthermia, highest survived body temperature",
-    "url": "https://en.wikipedia.org/wiki/Hyperthermia",
-    "read": "2026-12-24"
+    "title": "Slovis and others 1982, Survival in a heat stroke victim with a core temperature in excess of 46.5 C",
+    "url": "https://doi.org/10.1016/S0196-0644(82)80099-1",
+    "read": "2026-12-25"
    },
    "nist": {
     "title": "NIST SP 811 appendix B.8, conversion factors",
@@ -2809,7 +2811,7 @@
     "read": "2026-12-24"
    }
   },
-  "reviewed": "2026-12-24"
+  "reviewed": "2026-12-25"
  },
  "human.upper_leg_length.adult": {
   "id": "human.upper_leg_length.adult",
@@ -2857,9 +2859,9 @@
   ],
   "sources": {
    "tall": {
-    "title": "List of tallest people, citing Guinness World Records",
-    "url": "https://en.wikipedia.org/wiki/List_of_tallest_people",
-    "read": "2026-12-24"
+    "title": "Guinness World Records, tallest man ever, Robert Wadlow",
+    "url": "https://www.guinnessworldrecords.com/world-records/tallest-man-ever",
+    "read": "2026-12-25"
    },
    "nist": {
     "title": "NIST SP 811 appendix B.8, conversion factors",
@@ -2872,7 +2874,7 @@
     "read": "2026-12-24"
    }
   },
-  "reviewed": "2026-12-24"
+  "reviewed": "2026-12-25"
  },
  "human.waist.adult": {
   "id": "human.waist.adult",
@@ -2973,9 +2975,9 @@
   "note": "Pounds and kilograms overlap, so a column in pounds is only noticed when most of it looks heavy.",
   "sources": {
    "heavy": {
-    "title": "List of heaviest people",
-    "url": "https://en.wikipedia.org/wiki/List_of_heaviest_people",
-    "read": "2026-12-24"
+    "title": "Guinness World Records, heaviest man ever, Jon Brower Minnoch",
+    "url": "https://www.guinnessworldrecords.com/world-records/heaviest-man",
+    "read": "2026-12-25"
    },
    "nist": {
     "title": "NIST SP 811 appendix B.8, conversion factors",
@@ -2988,7 +2990,7 @@
     "read": "2026-12-24"
    }
   },
-  "reviewed": "2026-12-24"
+  "reviewed": "2026-12-25"
  },
  "human.weight.child": {
   "id": "human.weight.child",
@@ -3032,9 +3034,9 @@
   ],
   "sources": {
    "heavy": {
-    "title": "List of heaviest people",
-    "url": "https://en.wikipedia.org/wiki/List_of_heaviest_people",
-    "read": "2026-12-24"
+    "title": "Guinness World Records, heaviest man ever, Jon Brower Minnoch",
+    "url": "https://www.guinnessworldrecords.com/world-records/heaviest-man",
+    "read": "2026-12-25"
    },
    "nist": {
     "title": "NIST SP 811 appendix B.8, conversion factors",
@@ -3047,7 +3049,7 @@
     "read": "2026-12-24"
    }
   },
-  "reviewed": "2026-12-24"
+  "reviewed": "2026-12-25"
  },
  "population.fertility_rate": {
   "id": "population.fertility_rate",
@@ -3157,9 +3159,9 @@
   ],
   "sources": {
    "old": {
-    "title": "List of the verified oldest people",
-    "url": "https://en.wikipedia.org/wiki/Oldest_people",
-    "read": "2026-12-24"
+    "title": "Robine and others 2019, The real facts supporting Jeanne Calment as the oldest ever human",
+    "url": "https://doi.org/10.1093/gerona/glz198",
+    "read": "2026-12-25"
    },
    "worldbank": {
     "title": "World Bank indicator SP.DYN.LE00.IN",
@@ -3167,7 +3169,7 @@
     "read": "2026-12-24"
    }
   },
-  "reviewed": "2026-12-24"
+  "reviewed": "2026-12-25"
  },
  "statistics.correlation": {
   "id": "statistics.correlation",
@@ -3281,9 +3283,9 @@
   ],
   "sources": {
    "wx": {
-    "title": "List of weather records",
-    "url": "https://en.wikipedia.org/wiki/List_of_weather_records",
-    "read": "2026-12-24"
+    "title": "WMO records of weather and climate extremes, table of 31 July 2025",
+    "url": "https://public.wmo.int/sites/default/files/2025-07/Table_Records_25Jul2025.pdf",
+    "read": "2026-12-25"
    },
    "nist": {
     "title": "NIST SP 811 appendix B.8, conversion factors",
@@ -3296,7 +3298,7 @@
     "read": "2026-12-24"
    }
   },
-  "reviewed": "2026-12-24"
+  "reviewed": "2026-12-25"
  },
  "weather.dew_point": {
   "id": "weather.dew_point",
@@ -3313,7 +3315,7 @@
     "limit": 38,
     "basis": "record",
     "extreme": 35,
-    "why": "Above the highest dew point observed.",
+    "why": "Above the dew point observed at Dhahran on 8 July 2003.",
     "source": "wx"
    }
   },
@@ -3343,9 +3345,9 @@
   ],
   "sources": {
    "wx": {
-    "title": "List of weather records",
-    "url": "https://en.wikipedia.org/wiki/List_of_weather_records",
-    "read": "2026-12-24"
+    "title": "NOAA Integrated Surface Database, Dhahran 2003",
+    "url": "https://www.ncei.noaa.gov/pub/data/noaa/2003/404160-99999-2003.gz",
+    "read": "2026-12-25"
    },
    "nist": {
     "title": "NIST SP 811 appendix B.8, conversion factors",
@@ -3358,7 +3360,7 @@
     "read": "2026-12-24"
    }
   },
-  "reviewed": "2026-12-24"
+  "reviewed": "2026-12-25"
  },
  "weather.precipitation.daily": {
   "id": "weather.precipitation.daily",
@@ -3410,9 +3412,9 @@
   ],
   "sources": {
    "wx": {
-    "title": "List of weather records",
-    "url": "https://en.wikipedia.org/wiki/List_of_weather_records",
-    "read": "2026-12-24"
+    "title": "WMO records of weather and climate extremes, table of 31 July 2025",
+    "url": "https://public.wmo.int/sites/default/files/2025-07/Table_Records_25Jul2025.pdf",
+    "read": "2026-12-25"
    },
    "nist": {
     "title": "NIST SP 811 appendix B.8, conversion factors",
@@ -3425,7 +3427,7 @@
     "read": "2026-12-24"
    }
   },
-  "reviewed": "2026-12-24"
+  "reviewed": "2026-12-25"
  },
  "weather.pressure.sea_level": {
   "id": "weather.pressure.sea_level",
@@ -3443,8 +3445,8 @@
    "above": {
     "limit": 1100,
     "basis": "record",
-    "extreme": 1084.8,
-    "why": "Above the Mongolian high of December 2001.",
+    "extreme": 1089.1,
+    "why": "Above the Mongolian high of December 2004.",
     "source": "wx"
    }
   },
@@ -3482,9 +3484,9 @@
   "note": "Pressure at the station itself can be far lower on a mountain.",
   "sources": {
    "wx": {
-    "title": "List of weather records",
-    "url": "https://en.wikipedia.org/wiki/List_of_weather_records",
-    "read": "2026-12-24"
+    "title": "WMO records of weather and climate extremes, table of 31 July 2025",
+    "url": "https://public.wmo.int/sites/default/files/2025-07/Table_Records_25Jul2025.pdf",
+    "read": "2026-12-25"
    },
    "nist": {
     "title": "NIST SP 811 appendix B.8, conversion factors",
@@ -3497,7 +3499,7 @@
     "read": "2026-12-24"
    }
   },
-  "reviewed": "2026-12-24"
+  "reviewed": "2026-12-25"
  },
  "weather.relative_humidity": {
   "id": "weather.relative_humidity",
@@ -3534,9 +3536,9 @@
   "note": "Air can be supersaturated, so a reading a little over 100 is not impossible.",
   "sources": {
    "rh": {
-    "title": "Relative humidity, supersaturation",
-    "url": "https://en.wikipedia.org/wiki/Relative_humidity",
-    "read": "2026-12-24"
+    "title": "Siebert and Shaw 2017, Supersaturation fluctuations during the early stage of cumulus formation",
+    "url": "https://doi.org/10.1175/JAS-D-16-0115.1",
+    "read": "2026-12-25"
    },
    "gsod": {
     "title": "NOAA Global Summary of the Day 2023, one station in ten",
@@ -3544,7 +3546,7 @@
     "read": "2026-12-24"
    }
   },
-  "reviewed": "2026-12-24"
+  "reviewed": "2026-12-25"
  },
  "weather.snow_depth": {
   "id": "weather.snow_depth",
@@ -3661,7 +3663,7 @@
    "above": {
     "limit": 125,
     "basis": "record",
-    "extreme": 113.33,
+    "extreme": 113.2,
     "why": "Above the 408 km/h gust of Cyclone Olivia.",
     "source": "wx"
    }
@@ -3695,9 +3697,9 @@
   "note": "Radar has estimated 484 km/h inside a tornado, which this limit leaves out on purpose.",
   "sources": {
    "wx": {
-    "title": "List of weather records",
-    "url": "https://en.wikipedia.org/wiki/List_of_weather_records",
-    "read": "2026-12-24"
+    "title": "WMO records of weather and climate extremes, table of 31 July 2025",
+    "url": "https://public.wmo.int/sites/default/files/2025-07/Table_Records_25Jul2025.pdf",
+    "read": "2026-12-25"
    },
    "nist": {
     "title": "NIST SP 811 appendix B.8, conversion factors",
@@ -3710,7 +3712,7 @@
     "read": "2026-12-24"
    }
   },
-  "reviewed": "2026-12-24"
+  "reviewed": "2026-12-25"
  },
  "weather.wind_speed": {
   "id": "weather.wind_speed",
@@ -3724,10 +3726,10 @@
     "why": "A speed cannot be negative."
    },
    "above": {
-    "limit": 55,
-    "basis": "record",
-    "extreme": 48.33,
-    "why": "Above the windiest day measured, 174 km/h in Antarctica.",
+    "limit": 100,
+    "basis": "documented",
+    "extreme": 49.2,
+    "why": "Twice the windiest day in the Mount Washington file since 1984, 25 February 2019.",
     "source": "wx"
    }
   },
@@ -3760,9 +3762,9 @@
   ],
   "sources": {
    "wx": {
-    "title": "List of weather records",
-    "url": "https://en.wikipedia.org/wiki/List_of_weather_records",
-    "read": "2026-12-24"
+    "title": "NOAA GHCN daily, Mount Washington",
+    "url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00014755.dly",
+    "read": "2026-12-25"
    },
    "nist": {
     "title": "NIST SP 811 appendix B.8, conversion factors",
@@ -3775,6 +3777,6 @@
     "read": "2026-12-24"
    }
   },
-  "reviewed": "2026-12-24"
+  "reviewed": "2026-12-25"
  }
 }

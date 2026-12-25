@@ -8,10 +8,10 @@ impossible:
     basis: definition
     why: A speed cannot be negative.
   above:
-    limit: 55
-    basis: record
-    extreme: 48.33
-    why: Above the windiest day measured, 174 km/h in Antarctica.
+    limit: 100
+    basis: documented
+    extreme: 49.2
+    why: Twice the windiest day in the Mount Washington file since 1984, 25 February 2019.
     source: wx
 rare:
   below: 0.0
@@ -33,9 +33,9 @@ aliases:
 - ws
 sources:
   wx:
-    title: List of weather records
-    url: https://en.wikipedia.org/wiki/List_of_weather_records
-    read: '2026-12-24'
+    title: NOAA GHCN daily, Mount Washington
+    url: https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00014755.dly
+    read: '2026-12-25'
   nist:
     title: NIST SP 811 appendix B.8, conversion factors
     url: https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8
@@ -44,4 +44,4 @@ sources:
     title: NOAA Global Summary of the Day 2023, one station in ten
     url: https://www.ncei.noaa.gov/data/global-summary-of-the-day/archive/2023.tar.gz
     read: '2026-12-24'
-reviewed: '2026-12-24'
+reviewed: '2026-12-25'

@@ -14,13 +14,13 @@
   "limits_by_basis": {
    "definition": 79,
    "physics": 2,
-   "record": 26,
-   "documented": 24
+   "record": 23,
+   "documented": 27
   },
   "limits_with_a_publication": 52,
   "rare_bands": 67,
   "open_ends": 29,
-  "sources": 62
+  "sources": 64
  },
  "people": {
   "data": "NHANES August 2021 to August 2023",
@@ -1246,7 +1246,7 @@
   "each_kind": 200,
   "kinds": 73,
   "planted": 14600,
-  "noticed": 10673,
+  "noticed": 10672,
   "named": 10671,
   "each": [
    {
@@ -1659,7 +1659,7 @@
     "quantity": "weather.wind_speed",
     "unit": "km/h",
     "planted": 200,
-    "noticed": 1,
+    "noticed": 0,
     "named": 0
    },
    {
@@ -1924,7 +1924,7 @@
     ]
    }
   ],
-  "text": "height  (Standing height, adult, cm)\n  3 of 7 values are impossible, meaning below 50 or above 290 cm\n    rows 1, 3  1.72, 1.58 would be 172, 158 cm if written in m\n    row 6  17.8 would be 178 cm if the decimal point slipped\n    limit from https://en.wikipedia.org/wiki/Chandra_Bahadur_Dangi\n    limit from https://en.wikipedia.org/wiki/List_of_tallest_people\n\ntemperature  (Core body temperature, °C)\n  2 of 7 values are impossible, meaning below 0 or above 50 °C\n    rows 2, 4  98.6, 99.1 would be 37, 37.28 °C if written in °F\n    limit from https://doi.org/10.1016/j.wem.2020.02.003\n    limit from https://en.wikipedia.org/wiki/Hyperthermia\n\nph  (Arterial blood pH, pH)\n  1 of 7 values is impossible, meaning below 6.2 or above 8.2 pH\n    row 6  74.1, no unit explains it\n    limit from https://pubmed.ncbi.nlm.nih.gov/9201536/\n    limit from https://doi.org/10.1136/bcr-2022-251421\n\nglucose  (Glucose, serum, any time of day, mg/dL)\n  2 of 7 values are possible, but the unit looks wrong\n    rows 2, 4  5.4, 5.9 would be 97.28, 106.3 mg/dL if written in mmol/L\n\nRare but possible, so not counted as errors: 1 in height, 1 in temperature, 1 in glucose."
+  "text": "height  (Standing height, adult, cm)\n  3 of 7 values are impossible, meaning below 50 or above 290 cm\n    rows 1, 3  1.72, 1.58 would be 172, 158 cm if written in m\n    row 6  17.8 would be 178 cm if the decimal point slipped\n    limit from https://www.guinnessworldrecords.com/world-records/67521-shortest-man-ever\n    limit from https://www.guinnessworldrecords.com/world-records/tallest-man-ever\n\ntemperature  (Core body temperature, °C)\n  2 of 7 values are impossible, meaning below 0 or above 50 °C\n    rows 2, 4  98.6, 99.1 would be 37, 37.28 °C if written in °F\n    limit from https://doi.org/10.1016/j.wem.2020.02.003\n    limit from https://doi.org/10.1016/S0196-0644(82)80099-1\n\nph  (Arterial blood pH, pH)\n  1 of 7 values is impossible, meaning below 6.2 or above 8.2 pH\n    row 6  74.1, no unit explains it\n    limit from https://pubmed.ncbi.nlm.nih.gov/9201536/\n    limit from https://doi.org/10.1136/bcr-2022-251421\n\nglucose  (Glucose, serum, any time of day, mg/dL)\n  2 of 7 values are possible, but the unit looks wrong\n    rows 2, 4  5.4, 5.9 would be 97.28, 106.3 mg/dL if written in mmol/L\n\nRare but possible, so not counted as errors: 1 in height, 1 in temperature, 1 in glucose."
  },
  "clinops": {
   "version": "0.7.1",
@@ -2588,7 +2588,7 @@
    "low": 0,
    "rare_low": 0.0,
    "rare_high": 12.76,
-   "high": 55
+   "high": 100
   }
  },
  "beads": {

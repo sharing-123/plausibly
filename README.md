@@ -56,14 +56,14 @@ height  (Standing height, adult, cm)
   3 of 7 values are impossible, meaning below 50 or above 290 cm
     lines 3, 5  1.72, 1.58 would be 172, 158 cm if written in m
     line 8  17.8 would be 178 cm if the decimal point slipped
-    limit from https://en.wikipedia.org/wiki/Chandra_Bahadur_Dangi
-    limit from https://en.wikipedia.org/wiki/List_of_tallest_people
+    limit from https://www.guinnessworldrecords.com/world-records/67521-shortest-man-ever
+    limit from https://www.guinnessworldrecords.com/world-records/tallest-man-ever
 
 temperature  (Core body temperature, °C)
   2 of 7 values are impossible, meaning below 0 or above 50 °C
     lines 4, 6  98.6, 99.1 would be 37, 37.28 °C if written in °F
     limit from https://doi.org/10.1016/j.wem.2020.02.003
-    limit from https://en.wikipedia.org/wiki/Hyperthermia
+    limit from https://doi.org/10.1016/S0196-0644(82)80099-1
 
 Rare but possible, so not counted as errors: 1 in height, 1 in temperature.
 ```
@@ -122,7 +122,7 @@ rare:
   source: nhanes
 ```
 
-Of the 131 impossible limits on file, 81 follow from a definition or from physics and need no citation. A record fixes another 26. The remaining 24 rest on an extreme case report that nobody calls the maximum, so they leave a factor of two beyond it or explain a smaller margin. On 29 sides we found nothing we could defend and left the limit open.
+Of the 131 impossible limits on file, 81 follow from a definition or from physics and need no citation. A record fixes another 23. The remaining 27 rest on an extreme case report that nobody calls the maximum, so they leave a factor of two beyond it or explain a smaller margin. On 29 sides we found nothing we could defend and left the limit open.
 
 The rare bands for the body and the laboratory come from the American NHANES survey, with its sampling weights. Those for weather come from NOAA station days, and those for countries from the World Bank. `python tools/derive.py --check` recomputes them from the raw files. `plausibly show human.blood.sodium` prints the reasoning behind any entry.
 
@@ -189,7 +189,7 @@ flowchart LR
 
 This is a data quality tool and not a diagnosis. The rare band is not a clinical reference interval, and a value inside it can still belong to somebody who is very ill. No clinician has reviewed the medical limits yet, so read the sources of an entry before you rely on it.
 
-The body and laboratory bands describe people living at home in the United States. A ward full of dialysis patients, an athletics squad or a village at 4,000 metres will have more rare values, and that is a fact about them and not a mistake. Children have their own entries for height, weight and body mass index only. The case reports were read as abstracts, not in full, and a few records are cited through Wikipedia.
+The body and laboratory bands describe people living at home in the United States. A ward full of dialysis patients, an athletics squad or a village at 4,000 metres will have more rare values, and that is a fact about them and not a mistake. Children have their own entries for height, weight and body mass index only. The case reports were read as abstracts, not in full, and for the hottest survivor we could read only the title. The records for height and weight are those of Guinness World Records.
 
 Two bands reach further than you might like. An adult height of 60 cm passes as rare because a man of 54.6 cm has lived, and a potassium of 20 passes because our limit is twice the most extreme case we read. We would sooner miss an error than accuse a patient of not existing.
 

@@ -25,11 +25,11 @@ aliases:
 note: Air can be supersaturated, so a reading a little over 100 is not impossible.
 sources:
   rh:
-    title: Relative humidity, supersaturation
-    url: https://en.wikipedia.org/wiki/Relative_humidity
-    read: '2026-12-24'
+    title: Siebert and Shaw 2017, Supersaturation fluctuations during the early stage of cumulus formation
+    url: https://doi.org/10.1175/JAS-D-16-0115.1
+    read: '2026-12-25'
   gsod:
     title: NOAA Global Summary of the Day 2023, one station in ten
     url: https://www.ncei.noaa.gov/data/global-summary-of-the-day/archive/2023.tar.gz
     read: '2026-12-24'
-reviewed: '2026-12-24'
+reviewed: '2026-12-25'

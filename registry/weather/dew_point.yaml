@@ -11,7 +11,7 @@ impossible:
     limit: 38
     basis: record
     extreme: 35
-    why: Above the highest dew point observed.
+    why: Above the dew point observed at Dhahran on 8 July 2003.
     source: wx
 rare:
   below: -34.44
@@ -32,9 +32,9 @@ aliases:
 - dewp
 sources:
   wx:
-    title: List of weather records
-    url: https://en.wikipedia.org/wiki/List_of_weather_records
-    read: '2026-12-24'
+    title: NOAA Integrated Surface Database, Dhahran 2003
+    url: https://www.ncei.noaa.gov/pub/data/noaa/2003/404160-99999-2003.gz
+    read: '2026-12-25'
   nist:
     title: NIST SP 811 appendix B.8, conversion factors
     url: https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8
@@ -43,4 +43,4 @@ sources:
     title: NOAA Global Summary of the Day 2023, one station in ten
     url: https://www.ncei.noaa.gov/data/global-summary-of-the-day/archive/2023.tar.gz
     read: '2026-12-24'
-reviewed: '2026-12-24'
+reviewed: '2026-12-25'
