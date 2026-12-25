@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "plausibly"
-version = "0.1.0"
+version = "0.1.1"
 description = "Published limits for heights, blood tests, weather and money, with a check that tells impossible from rare."
 dynamic = ["readme"]
 requires-python = ">=3.11"

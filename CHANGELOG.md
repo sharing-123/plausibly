@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.1.1
 
 No limit cites Wikipedia any more. Each of those entries now points to the agency, the data file or the paper behind the number, and a few numbers moved with it.
 
